@@ -1,5 +1,5 @@
-\chapter{Rigid analytic geometry and construction of drinfeld upper half plan}
-Most of the rigid analytic geometry notion needed for the core computation and proof in this thesis are in the non-archimedian field analysis section but we still need the rigid alaytic geometry section to formally define and construct the geometric object we will work on and ensure that our theory is coherent .While we won't give most of the proof for the general rigid analytic geometry ,we will reference them.
+\chapter{Rigid analytic geometry and construction of Drinfeld upper half plan}
+Most of the rigid analytic geometry notion needed for the core computation and proof in this thesis are in the non-archimedian field analysis section but we still need the rigid alaytic geometry section to formally define and construct the geometric object we will work on and ensure that our theory is coherent .While we won't give most of the proof for the general rigid analytic geometry and the Newton polygon Theorem ,we will reference them.
 
 \section{Non-archimedian analysis}
 In this section . We will build a metric and a structure on $\mathbb{F}_q(T)$ , which will allow us later to define concept analogue to holomorphicity/series in $\mathbb{C}$
@@ -21,7 +21,7 @@ In this section . We will build a metric and a structure on $\mathbb{F}_q(T)$ , 
 \begin{exa}
     $|.|_\infty$ defined as $|\frac{P}{Q}|_\infty=q^{-(\deg(Q)-\deg(P))}$ for some power of a prime $q$ and $P,Q\in\mathbb{F}_q[T]$ is an ultra-metric norm on $\mathbb{F}_q(T)$
 \end{exa}
-\begin{pro}
+\begin{pro}\label{pro:rigid-convergence}
     Let $(F,|.|)$ be a complete (with respect to the norm) non-archimedian valued field then the series $\sum\limits_{n=0}^\infty a_n$ converge if and only if $a_n \to 0$ 
 \end{pro}
 
@@ -36,7 +36,7 @@ In this section . We will build a metric and a structure on $\mathbb{F}_q(T)$ , 
 Let $K$ be a field endowed with a non-archimedian valuation $v$ and $f\in K[X]$ such that $f=\sum\limits_{i=0}^{n}a_iX^i$ the Newton's polygon of $f$ is defined to be the lower boundary of the convex hull of the sets of points $P_i=(i,v_K(a_i))$ , ignoring the point $a_i=0$
     
 \end{defn}
-\begin{thm}
+\begin{thm}\label{pro:polygon}
     With de above notation , let $\mu_1,...,\mu_r$ be the slopes of the line segments of the newton's polygon of $f$ arranged in increasing order and let $\lambda_1,...,\lambda_r$ be the corresponding lenght of line segments projected onto the x- axis then we have :
     
     (i) the $u_i$ are distinct ;
@@ -47,9 +47,12 @@ Let $K$ be a field endowed with a non-archimedian valuation $v$ and $f\in K[X]$ 
 
     (iv) for every $i$ the number of roots whose valuation is equal to $-\mu_i$ is at most $\lambda_i$ with equality if $f$ split into the product of linear factor over $K$
 \end{thm}
+\begin{proof}
+    \cite[Chapter 6 , section 3  ]{Cassels1986LocalFields}
+\end{proof}
 
 \begin{rem}
-    Proposition 2.1.4 ensure that , to rigorously define and verify convergence of power series in complete valued field it is sufficient to show the convergence to $0$ of the general term of the power series .
+    Proposition \ref{pro:rigid-convergence} ensure that , to rigorously define and verify convergence of power series in complete valued field it is sufficient to show the convergence to $0$ of the general term of the power series .
 \end{rem}
 \begin{comment}
     
@@ -79,7 +82,7 @@ In this section , we will try make the definition as simple and intuitive as pos
 \end{defn}
 
 \begin{rem}
-    As a subset of prime ideal , just like in classical algebraic geometry , $X$ can be endowed with the Zariski topology where the "function" are element of $A$ (so the "analytic function") and for $(X_i-a_i,...,X_n-a_n) \in X$ ,that we will associate with $a=(a_1,...,a_n)$, $f$ evaluated at $a$ ($f(a)$) is the class of $f$ ($\bar{f}$)  in the residue field $A/(a)$ and the closed subset of the topology are defined as the set of zero of a set of analytic function which means that they are of the from $\{a\in X | \exists f_1,...,f_m   \, , \forall i \in \{1,...,m\} \, ,  f_i(a)=0\}$ . In this thesis the only use of grothendieck topology will be to define What kind of space the the drinfeld upper half plan is and to define 
+    As a subset of prime ideal , just like in classical algebraic geometry , $X$ can be endowed with the Zariski topology where the "function" are element of $A$ (so the "analytic function") and for $(X_i-a_i,...,X_n-a_n) \in X$ ,that we will associate with $a=(a_1,...,a_n)$, $f$ evaluated at $a$ ($f(a)$) is the class of $f$ ($\bar{f}$)  in the residue field $A/(a)$ and the closed subset of the topology are defined as the set of zero of a set of analytic function which means that they are of the from $\{a\in X | \exists f_1,...,f_m   \, , \forall i \in \{1,...,m\} \, ,  f_i(a)=0\}$ . In this thesis the only use of grothendieck topology will be to define What kind of space the the Drinfeld upper half plan is and to define 
 \end{rem}
 
 \begin{defn}
@@ -89,26 +92,27 @@ In this section , we will try make the definition as simple and intuitive as pos
 
 \begin{defn}$T_n$ is defined as $||f||_{\sup}=\sup\limits_{x\in X}|f(x)|$
 \end{defn}
-\begin{pro}
+\begin{pro}\label{pro:banach_tate}
     \cite[(corollary   chapter 5)]{BGR84} $T_n$ is a Banach algebra Satisfying the maximum modulus principle and the gauss norm $||.||$ and the supremum norm $||.||_{\sup}$ coincide  on $T_n$
 \end{pro}
 \liam{math mode for $f$}
 
 \tommy{fixed}
 
-\begin{pro}(Riemann extension theorem \cite{Cherry2009}(proposistion 2.2.7))
+\begin{pro}\label{pro:Riemann_extension_theorem}
+(Riemann extension theorem \cite{Cherry2009}(proposistion 2.2.7))
     If $f$ is analytic on $\mathcal{A}(c,\infty)=\{z\in||z|>c\}$ (so $\Omega_c$ in our case) and the set $\{|f|_r:r\geq r_1\}$ is bounded in $\mathcal{A}$ ($\Omega$ in Our case) then f is analytic at infinity
 \end{pro}
 
 
-\section{Construction of drinfeld upper-half plane}
+\section{Construction of Drinfeld upper-half plane}
 
-To define the drinfeld upper half plan  , we have to use some notion of function field arithmetic.
+To define the Drinfeld upper half plan  , we have to use some notion of function field arithmetic.
 Let $F$ be a function field over $\mathbb{F}_q$, which is a finite extension of a transcendental extension of $\mathbb{F}_q$ , (for example the field $K=\mathbb{F}_q(T)$ is a function field over $\mathbb{F}_q$). Let $v_\infty$ be a valuation of $\mathbb{F}_q(T)$ such that $v_\infty\left(\frac{f}{g}\right)=\deg(g)-\deg(f)$ and $|.|_\infty$ be the associated norm defined in example  2.1.3 .Denote $\mathcal{O}_{\infty}$ the valuation ring associated with $v_\infty$ (i.e $\{x \in\mathbb{F}_q(T)|(v_{\infty}(x)\geq 0)\Leftrightarrow(|x|_{\infty}\leq1)\}$). Let $\pi$ be an uniformizer (i.e $v_{\infty}(\pi)=1$ , for example $\pi = T^{-1}$) and denote $\frak{m}_{\infty}=(\pi)=\{x \in\mathbb{F}_q(T)|(v_{\infty}(x)> 0)\Leftrightarrow(|x|_{\infty}<1)\}$ the place at infinity (i.e the maximal ideal of $\mathcal{O}_{\infty}$). We can associate the valuation with it's corresponding place and intuitively directly call the place $\infty$.
 We can now evaluate function of $\mathbb{F}_q(T)$ at "infinity" :$\infty$ by defining for $x \in \mathbb{F}_q(T)$ , $x(\infty)$ to be the value of $x$ in the residual field $\frac{\mathcal{O}_{\infty}}{\frak{m_{\infty}}}$ if $x \in \mathcal{O_{\infty}}$ and $x(\infty)=\infty$ otherwise.
 We can intuitively see and define the element which are "regular away from infinity" (i.e don't blow up expect at infinity ) that ring is $A=\mathbb{F}_q[T]$ if $K=\mathbb{F}_q(T)$,$A$ will the be analogue to $\mathbb{Z}$.
 Now we want to define something equivalent to $\mathbb{C}$ in function field setting to get a complete algebraically closed complete field , which means , we need to complete $K=\mathbb{F}_q(T)$ with respect to $|.|_\infty$ let that completion be $K_\infty$ which is $\mathbb{F}_q((\pi))=\{\sum\limits_{k=n}^{\infty}a_k\pi^k \mid a_k\in\mathbb{F}_q,n\in\mathbb{Z}\}$ the field of Laurent series in $\pi$ if $K=\mathbb{F}_q(T)$ (analogue to $\mathbb{R}$) and denote $C_{\infty}$ the completion of an algebraic closure of $K_\infty$ , ($C_{\infty}$ id analogue to $\mathbb{C}$.
-Now the drinfeld upper half plan is $\Omega=C_\infty-K_\infty$.
+Now the Drinfeld upper half plan is $\Omega=C_\infty-K_\infty$.
 \begin{rem}
     From now on our function field will be $\mathbb{F}_q(T)$ and we will denote $|.|_\infty$ by $|.|$
 \end{rem}
@@ -116,7 +120,7 @@ Now the drinfeld upper half plan is $\Omega=C_\infty-K_\infty$.
 \begin{rem}
 As we saw before we can evaluate function at the place $\infty$ and we can have other place than $\infty$ by using different valuation or corresponding norm like in example in a similar way we did for $\infty$ and evaluate function at those places. therefore each place correspond to point of $\mathbb{F}_q\cup \{\infty\}=\mathbb{P}^1(\mathbb{F}_q)$
 \end{rem}
-\begin{pro}
+\begin{pro}\label{pro:bounded_subconverge}
     Let $(u_n)_n$ be a bounded sequence in $K_\infty$ then $(u_n)_n$ have a convergent subsequence
 \end{pro}
 \begin{proof}

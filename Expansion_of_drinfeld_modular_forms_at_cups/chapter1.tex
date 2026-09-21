@@ -2,11 +2,11 @@
 \section{Notation}
 \begin{itemize}
   \item $\mathbb{F}_p$ : Finite field of size $q$.
-  \item $A=\mathbb{F}_q[T]$ : ring of polynomial over $\mathbb{F}_p$.
+  \item $A=\mathbb{F}_q[T]$ : ring of polynomial over $\mathbb{F}_q$.
   \item $K=\mathbb{F}_q(t):$ Fraction field of $\mathbb{F}_q[T]$.
   \item $[i]=X^{q^i}-X$.
   \item $D_i=\prod\limits_{j=0}^i[j]^{q^{i-j}}$
-  \item $L_i=\prod\limits_{j=1}^i[j]$ for$i>0$ and $L_0=1$
+  \item $L_i=\prod\limits_{j=1}^i[j]$ for $i>0$ and $L_0=1$
   \item $\sum' ,\prod'$: respectively sum and product without the element that make the denominator vanish 
   \item $\mathbb{P}^1(K):$ projective line over $K$.
   \item $\tau:$ froebenius morphism from$\mathbb{F}_q$ to $\mathbb{F}_q$ defined by $\tau(x)=x^q$
@@ -58,8 +58,8 @@
 
 
 \section{Drinfeld setting}
-In drinfeld setting we are working over the function field $\mathbb{F}_q(T)$ (as analogue to $\mathbb{Q}$) for some power of prime $p$ ,therefore we are working on a field of positive characteristic and it is necessary to build theory similar to the analytic and algebraic structure of $\mathbb{C}$ to define and do computation on drinfeld upper half plan (analogue to $\mathbb{H})$.
-Before elaborating on what are the drinfeld modular form and their properties we to review and construct some tools and structures necessary for their definition .
+In Drinfeld setting we are working over the function field $\mathbb{F}_q(T)$ (as analogue to $\mathbb{Q}$) for some power of prime $p$ ,therefore we are working on a field of positive characteristic and it is necessary to build theory similar to the analytic and algebraic structure of $\mathbb{C}$ to define and do computation on Drinfeld upper half plan (analogue to $\mathbb{H})$.
+Before elaborating on what are the Drinfeld modular form and their properties we to review and construct some tools and structures necessary for their definition .
 
 \subsection*{Review on function field and formal series}
 \begin{defn}
@@ -77,7 +77,7 @@ Before elaborating on what are the drinfeld modular form and their properties we
     (ii) $\forall x \in F$ , we have $x\in \mathcal{O}$ or $x^{-1}\in\mathcal{O}$
 \end{defn}
 
-\begin{pro}
+\begin{pro}\label{pro:valuation}
     Let $\mathcal{O}$ be a valuation ring of $F/K$ $\mathcal{O}$ is a local ring of maximal ideal $\frak{p}=\mathcal{O}\setminus \mathcal{O^*}$
 \end{pro}
 \begin{proof}
@@ -87,7 +87,7 @@ Before elaborating on what are the drinfeld modular form and their properties we
 \begin{rem}
     we will call the maximal ideal of a valuation ring it's place and denote $\mathcal{O}_{\frak{p}}$ the valuation ring associated to the place $\frak{p}$ 
 \end{rem}
-\begin{pro}
+\begin{pro}\label{pro:principal}
     $\mathcal{O}_\frak{p}$ is a principal ideal
 \end{pro}
 \begin{proof}
@@ -122,7 +122,7 @@ Before elaborating on what are the drinfeld modular form and their properties we
 \begin{rem}
     We can generalize projective line into projective space by taking the coordinate $(x_1:...:x_{n+1})$ instead of $(x_1:x_2)$ for the projective space of dimenstion $n$ over some field $F$ $\mathbb{P}^{n}(F)$
 \end{rem}
-\begin{pro}
+\begin{pro}\label{pro:F_q_linear}
     Let $f$ be a formal series such that $f$ is $\mathbb{F}_q$-linear as a map. then $f=\sum\limits_{i\geq 0}a_iX^{q^i}$ where $q=p^n$ and $n$ prime .
 \end{pro}
 \begin{proof}
@@ -170,7 +170,7 @@ Before elaborating on what are the drinfeld modular form and their properties we
 
 \end{comment}
 
-\begin{pro}
+\begin{pro}\label{pro:formal_inverse}
     Let $f(X)$ be formal series over some field $\mathbb{F}$ , if $f(0)=0$ and $f'(0)\neq 0 $  then there exist a formal series $g(X)\in \mathbb{F}[[X]]$ such that $g(f(X))$ (i.e $g$ in the inverse of $f$
 \end{pro}
 \begin{proof}
@@ -182,26 +182,43 @@ $f(g(X))= g(X) + a_2g(X)^2+...+a_ng(X)^n+...=X$
 
 we can see that the only term which contribute to the coefficient of  $X$(on the right side of the equation) is the first $g(X)$ since $X^2|(g(X))^n \,\forall n\geq2$ so we can determine $b_1$
 
-now the term that contribute to the coefficient of $X^n$ are at most the first $n-i$ coefficient of the $(g(X))^{i}$ (which only depend on $b_1,...,b_{n-i} $ it is like we are only truncating $g(X)$ up to the coefficient need and then taking the power) so we get $P(b_1,...,b_n)=0X^n=0$ where $P$ is a finite degree polynomial which is also a polynomial of degree $1$ in $b_n$ (since $b_n$ appear only on the coefficient we get from $g(X)$ and not in the coefficient we get from the $g(X)^{n-i}$ with $i\neq 0$ since we only need the $n-i$ term from them ) so we can compute $b_n$ by knowing $b_1,...,b_n-1$ hence we can compute all the coefficient $b_i$ recursively thus the construction of the inverse $g$ such that $g(f(X))=X$
+now the term that contribute to the coefficient of $X^n$ are at most the first $n-i$ coefficient of the $(g(X))^{i}$ (which only depend on $b_1,...,b_{n-i} $ it is like we are only truncating $g(X)$ up to the coefficient need and then taking the power) so we get $P(b_1,...,b_n)=0 X^n=0$ where $P$ is a finite degree polynomial which is also a polynomial of degree $1$ in $b_n$ (since $b_n$ appear only on the coefficient we get from $g(X)$ and not in the coefficient we get from the $g(X)^{n-i}$ with $i\neq 0$ since we only need the $n-i$ term from them ) so we can compute $b_n$ by knowing $b_1,...,b_n-1$ hence we can compute all the coefficient $b_i$ recursively thus the construction of the inverse $g$ such that $g(f(X))=X$
 $g(f(X))=f(g(X))$ is immediate by composition law .
 \end{proof}
-\begin{rem}
-     In characteristic $p$ where $q=p^n$ for some $n\in \mathbb{N}$ $f$ is of the from $f(x)=\sum\limits_{i\geq 0}b_iz^{q^i}$ and $g(x)=\sum\limits_{j\geq 0}a_iz^j$ , we have : $x=f(g(x))=\sum\limits_{i\geq 0}b_i\left( g(x)\right)^{q^i}=\sum\limits_{i\geq 0}b_i\sum\limits_{j\geq 0}a_j^{q^i}z^{jq^i}=\sum\limits_{j,i\geq 0}b_ia_j^{q^i}z^{jq^i}$ so $a_j=0$ if $j$ is not of the form $q^{k}$ for some $k\in\mathbb{N}$ hence $g$ is also of the form $\sum\limits_{i\geq 0}\beta_iz^{q^i}$
+\begin{rem}\label{rem:Fq_sum_q^i}
+     we can easily verify that $g$ the inverse of $f$ above is $\mathbb{F}_q$-linear hence from proposition \ref{pro:F_q_linear} $g$ is also of the form $\sum\limits_{i\geq 0}\beta_iz^{q^i}$
 \end{rem}
-\begin{pro}
+\begin{pro}\label{pro:group}
     We have the following equality :
     
     (i) $\sum\limits_{s\in \mathbb{F}_q}s^{l}=\begin{cases}
-        -1 \text{   if }l\nmid q-1 \\
-        0 \text{    if }l| q-1
+        -1 \text{   if } q-1| l \\
+        0 \text{    if } q-1 \nmid l
     \end{cases}$
     
-    (ii) $\prod\limits_{\substack{c\in \mathbb{F}_q\\c\neq s}}\left( X-cY \right)$
+    (ii) $\prod\limits_{\substack{c\in \mathbb{F}^*_q\\c\neq s}}\left( X-cY \right)=\sum\limits_{i=0}^{q-2}(s)^{i}Y^iX^{q-2-i}$
 \end{pro}
 \begin{proof}
-For (i) if 
 
-  
+
+For (i) ,first we can assume that $l<q-1$ since $l$ can be written as $(q-1)l'+l_0$ by euclidean division and we will get $s^{l}=s^{l_0}$ 
+
+Now supoose $q-1 \nmid l$ then $l$ can be written as $l=rd$ where $\gcd(r,q-1)=1$ , since $\mathbb{F}_q^*$ is a cyclic group , there is a $g\in \mathbb{F}_q$ such that for all $s\in \mathbb{F}_q$ and $g^l\neq 1$, there is a $i\in\mathbb{N}_0$ such that $s=g^i$ so $\sum\limits_{s\in \mathbb{F}_q}s^{l}=\sum\limits_{i=0}^{q-2}(g^{l})^i=\frac{1-g^{l(q-1)}}{1-g^l}=\frac{1-1}{1-g^l}=0$
+
+Now suppose $q-1|l$ , we have $l=0$ , and $\sum\limits_{i=0}^{q-2}=1+...+1=-1$ ($q-1$ times the sum of $1$)
+
+  Proving (i)
+
+  FOr (ii)
+
+  $\prod\limits_{\substack{c\in \mathbb{F}^*_q\\c\neq s}}\left( X-cY \right)=\frac{\prod\limits_{\substack{c\in \mathbb{F}_q}}\left( X-cY \right)}{X(X-sY)}$
+
+  but we know that $\prod\limits_{\substack{c\in \mathbb{F}_q}}\left( X-cY \right)=Y^q\prod\limits_{\substack{c\in \mathbb{F}_q}}\left( \frac{X}{Y}-c \right)=Y^q\left( \frac{X^q}{Y^q}-\frac{X}{Y}\right)=X^q-XY^{q-1}=X(X^{q-1}-Y^{q-1})$
+
+  so $\prod\limits_{\substack{c\in \mathbb{F}_q}}\left( X-cY \right)=X(X^{q-1}-(sY)^{q-1})=X(X-sY)\sum\limits_{i=0}^{q-2}(s)^{i}Y^iX^{q-2-i}$
+hence
+
+$\prod\limits_{\substack{c\in \mathbb{F}_q\\c\neq s}}\left( X-cY \right)=\frac{X(X-sY)\sum\limits_{i=0}^{q-2}(s)^{i}Y^iX^{q-2-i}}{X(X-sY)}=\sum\limits_{i=0}^{q-2}(s)^{i}Y^iX^{q-2-i}$
 \end{proof}
 \begin{comment}
 

@@ -58,10 +58,10 @@ So we define $S_{k,\Lambda}=\sum\limits_{\lambda \in \Lambda}\frac{1}{(z+\lambda
     $S_{1,\Lambda}=\frac{1}{e_\Lambda(z)}$
 \end{pro}
 \begin{proof}
-follow from proposition 3.2.4
+follow from proposition \ref{pro:e_propreties}
 \end{proof}    
 
-\begin{pro}\cite[proposition 3.4]{Gekeler1988}
+\begin{pro}\label{pro:goss}\cite[proposition 3.4]{Gekeler1988}
     Let $\Lambda$ be a $\mathbb{F}_q$-lattice in $C$ , there exist a polynomial $G_k=G_{k,\Lambda}$ with the followings properties : 
     
     (i)   $S_k(z)=G_k(t)$ , where $t=t_{\lambda}=S_{1,\lambda}$
@@ -94,7 +94,7 @@ We first assume that the lattice is finite
 
     now for a general $\mathbb{F}_q$-lattice if we take $(\Lambda_i)_i$ such that $\Lambda_i\subset\Lambda_j$ if $i\leq j$ and $\cup \Lambda_i=\Lambda$ more precisely we will define $\Lambda_i=\{\lambda \in\ \Lambda | \deg \lambda \leq i\}$ ($\deg=-v_\infty=\log_q$)
 
-    Let $e_{\Lambda_i},t_{\Lambda_i},S_{k,\Lambda_i},{G_k}_i$ be the object associated to $\Lambda_i$ we know from proposisition 3.2.4 that $e_{\Lambda_i}\to e_\Lambda$ locally unifomrally hence $t_{\Lambda_i}\to t_\Lambda$ and $S_{\Lambda_i}\to S_\Lambda$
+    Let $e_{\Lambda_i},t_{\Lambda_i},S_{k,\Lambda_i},{G_k}_i$ be the object associated to $\Lambda_i$ we know from proposisition \ref{pro:e_propreties} that $e_{\Lambda_i}\to e_\Lambda$ locally unifomrally hence $t_{\Lambda_i}\to t_\Lambda$ and $S_{\Lambda_i}\to S_\Lambda$
     by taking the limit $G_{k,\Lambda}(S_{1,\Lambda})=\lim\limits_{i\to\infty}G_{k,\Lambda_i}(S_{1,\Lambda_i})=\lim\limits_{i\to \infty}S_{k,\lambda_i}=S_{k,\Lambda}$
     so we get he same proprety as in the finite case
      
@@ -151,7 +151,7 @@ The following proposition is essential , it guaranties that the analytic paramet
 
     the last term in the bracket being bounded regardless of $z$ we have , that there is a $c_0$ such that $|z|_i\leq-\log(t(z)\leq c_0|z|_i$    
 \end{proof}
-we are now ready to construct the t-expansion of the drinfeld modular from at the at infinity , first denote by $f(a)=\rho_a(X^{-1})X^{|a|}$ , and denote $t_a(z)=t(az)=e_{L}^{-1}(\tilde{\pi}az).$ , we have $t_a(z)=\frac{t^{|a|}}{f_a(t)}$ is a power series in $t$
+we are now ready to construct the t-expansion of the Drinfeld modular from at the at infinity , first denote by $f(a)=\rho_a(X^{-1})X^{|a|}$ , and denote $t_a(z)=t(az)=e_{L}^{-1}(\tilde{\pi}az).$ , we have $t_a(z)=\frac{t^{|a|}}{f_a(t)}$ is a power series in $t$
 
 \begin{defn}
 Denote $\mathcal{F}=\{z\in \Omega | |z|=|z|_i\geq1\}$ $\mathcal{F}$ is a fundamental domain and denote  $\mathcal{F}_s=\{z\in \Omega | |z|=|z|_i=q^s\}$
@@ -159,7 +159,7 @@ Denote $\mathcal{F}=\{z\in \Omega | |z|=|z|_i\geq1\}$ $\mathcal{F}$ is a fundame
 \begin{defn}
     Let $f:C_\infty\to C_\infty$ , the spectral norm on $\mathcal{F}_s$ is defined by $||f||_s=\sup\limits_{z\in\mathcal{F}_s}||f(z)||=\max\limits_{z\in\mathcal{F}_s}||f(z)||$ (the maximum exist by compacity)
 \end{defn}
-\begin{pro}
+\begin{pro}\label{pro:e_inequalities}
     Let $z\in C_\infty$ such that $|z|=|z|_i>1$ and $x,y \in \mathbb{F}_q(T)$ such that $|x|<|y|$ then , there exist a constant $c>1$ such that have $|e_A(xz)|<|e_A(yz)|$
 \end{pro}
 \begin{proof}
@@ -235,7 +235,7 @@ we have $\tilde{\pi}^{k} S_{k,\Lambda}(z)=\tilde{\pi}^{k}\sum\limits_{a_2\in A}'
      
      then $\tilde{\pi}^k\sum \limits_{a_1\in A}'S_{k,\Lambda}(\tilde{\pi}(a_1z))=\sum\limits_{(a_1,a_2)\in A^2}'\frac{1}{(a_1z+a_2)^k}=\tilde{\pi}^{-k}E_k(z)$
 
-     but from proposition 4.1.4 we get $S_k(\tilde{\pi}x)=G_{k,\Lambda}(t(x))$ , 
+     but from proposition \ref{pro:goss} we get $S_k(\tilde{\pi}x)=G_{k,\Lambda}(t(x))$ , 
      
      so $S_k(\tilde{\pi}(a_1z))=G_{k,\Lambda}(t(a_1z))$ 
      
@@ -283,7 +283,7 @@ $\tilde{\pi}^{-k}E_k(z)=E_k(L)-\sum\limits_{\substack{\textbf{ a monic }\\deg(a)
 \end{defn}
 
 \begin{pro}
-    with the same notation as in definition 4.3.1 , the $t$-expansion of the partial eisenstein series is given by
+    with the same notation as in the above , the $t$-expansion of the partial eisenstein series is given by
     $\tilde{\pi}^{-k}e_u^{-k}(z)=\sum\limits_{a \in A}G_k(t((\frac{u_2}{N}+(\frac{u_1}{N}+a)z))$
 \end{pro}
 
@@ -298,19 +298,19 @@ $\tilde{\pi}^{-k}E_k(z)=E_k(L)-\sum\limits_{\substack{\textbf{ a monic }\\deg(a)
      
      then $\tilde{\pi}^k\sum \limits_{a_1\in A}S_{k,\Lambda}(\tilde{\pi}((a_1+\frac{u_1}{N})z+\frac{u_2}{N}))=\sum\limits_{(b_1,b_2)\in A^2}\frac{1}{((b_1+\frac{u_1}{N})z+\frac{u_2}{N}-b_2)^k}=e_u^{-k}(z)$
 
-     but from proposition 4.1.4 we get $S_k(x)=G_{k,\Lambda}(t(x))$ , 
+     but from proposition \ref{pro:goss} we get $S_k(x)=G_{k,\Lambda}(t(x))$ , 
      
      so $S_k(\tilde{\pi}((a_1+\frac{u_1}{N})z+\frac{u_2}{N}))=G_{k,\Lambda}(t(((a_1+\frac{u_1}{N})z+\frac{u_2}{N}))$
      
      hence $\tilde{\pi}^{-k}e_u^{-k}(z)=\sum\limits_{a \in A}G_k(t((\frac{u_2}{N}+(\frac{u_1}{N}+a)z))$
 \end{proof}
-\begin{rem}
+\begin{rem}\label{rem:partial}
     Since $t(z)=\frac{1}{e_c(\tilde\pi z)}=\frac{\tilde\pi}{e_A(z)}=\tilde\pi t_A(z)$ we also have
 
     $G_{k,L}\left( t(z) \right)=G_{k,L}\left( \frac{1}{e_c(\tilde\pi z)} \right)=\sum\limits_{b\in A}\frac{1}{(\tilde\pi z-\tilde \pi b)^k}=\tilde\pi^{-k}\sum\limits_{b\in A}\frac{1}{( z- b)^k}=\tilde\pi^{-k}G_{k,A}\left(t_A(z) \right)$
     $$e_u^{-k}(z)=\sum\limits_{a \in A}G_{k,A}(t_A((\frac{u_2}{N}+(\frac{u_1}{N}+a)z))$$
 \end{rem}
-\begin{lem}
+\begin{lem}\label{lem:partial_form}
     Let $0\neq n_1,n_2\in \frak{n}$ and $a_1',a_1'' \in A$ and $a_2',a_2'' \in A$ such that $a_1'\equiv a_1'' \mod n_1$ and $a_2'\equiv a_2'' \mod n_2$ and pose $u'=\left(\frac{a_1'}{n_1},\frac{a_2'}{n_2}\right)$ and ${u}''=\left(\frac{a_1''}{n_1},\frac{a_2''}{n_2}\right)$  then we have $e_{u'}^{-k}(z)=e_{u''}^{-k}(z)$
 \end{lem}
 \begin{proof}
@@ -326,15 +326,15 @@ but we know that $a_1'=m_1n_1+a_1''$ and $a_2'=m_2n_2+a_2''$ so $\frac{a_1'}{n_1
 % $$e_{u'}^{-k}(z)=\sum\limits_{\substack{(b_1,b_2)\in A^2 }}\frac{1}{((b_1+\frac{a_1''}{n_1})z+(b_2+\frac{a_2''}{n_2}))^k}=e_{u''}^{-k}(z)$$
     
 \end{proof}
-\begin{pro}
+\begin{pro}\label{pro:partial_form}
     for a fixed ideal ${\frak{n}}$ there are finitely many partial eisenstein series of weight $k$ 
 \end{pro}
 \begin{proof}
-    the results is immediate from lemma 4.3.4 since there are finitely many element in $A$ modulo $n'$ for a fixed $n'$ and since $\frak{n}$ is principal there exist a unique $n$ up to invertible element such that $\frak{n}=(n)$ so the only possible choice for $n'$ are of the form $an$ where $a\in\mathbb{F}_q$ of finite cardinality
+    the results is immediate from lemma \ref{lem:partial_form} since there are finitely many element in $A$ modulo $n'$ for a fixed $n'$ and since $\frak{n}$ is principal there exist a unique $n$ up to invertible element such that $\frak{n}=(n)$ so the only possible choice for $n'$ are of the form $an$ where $a\in\mathbb{F}_q$ of finite cardinality
 \end{proof} 
 
-\begin{rem}
-    Lemma 4.3.3 and proposition 4.3.4 implies that for the choice of partial eisenstein series , we only need to choose $u\in\frak{n^{-1}}A^2-A$ such that $u$ is a representative of a class in $\frak{n^{-1}}\left( A/\frak{n} \right)^2-\left( A/\frak{n} \right)$ and $\deg(u) \leq0$
+\begin{rem}\label{rem:finite_paetial}
+    Lemmma \ref{lem:partial_form} and proposition \ref{pro:partial_form} implies that for the choice of partial eisenstein series , we only need to choose $u\in\frak{n^{-1}}A^2-A$ such that $u$ is a representative of a class in $\frak{n^{-1}}\left( A/\frak{n} \right)^2-\left( A/\frak{n} \right)$ and $\deg(u) \leq0$
 \end{rem}
 
 \begin{pro}
@@ -347,7 +347,7 @@ but we know that $a_1'=m_1n_1+a_1''$ and $a_2'=m_2n_2+a_2''$ so $\frac{a_1'}{n_1
     
     so $\tilde{\pi}^{-k}e_{(\frac{a_1}{n},u_2)}^{-k}(z)=\sum\limits_{\substack{b \in A\\ b \equiv a_1 \mod{n} }}G_k(t((u_2+\frac{b}{n}z))$
 \end{proof}
-\begin{lem}\cite[lemma 3.2]{Gekeler2012}
+\begin{lem}\label{lem:log_valuation}\cite[lemma 3.2]{Gekeler2012}
 We have 
 
 $\log_q|e_A(\frac{u_1}{N}z)|$=$\begin{cases}
@@ -356,7 +356,7 @@ $\log_q|e_A(\frac{u_1}{N}z)|$=$\begin{cases}
 \end{cases}$
 
 \end{lem}
-\begin{lem}
+\begin{lem}\label{lem:zeroes}
     \cite[Lemma 3.5]{Gekeler2012}
     Suppose that $f$ may be written as $f=f_p+f_c$ with a holomorphic function $f$ on $\mathcal{F}_s$ and and a complementary term $f_c$ that satisfy $||f||_s=||f_p||_s>||f_c||_s$ . then the number of zeroes of $f$ on $\mathcal{F}_s$ (counted with multiplicity) agrees with the number of zeroes of $f_p$ on $\mathcal{F}_s$.
 \end{lem}
@@ -426,7 +426,7 @@ $e^{-k}_{\left(s\frac{u_1}{N},\frac{u_2}{N}\right)}(\gamma\cdot z)=(cz+d)^k\sum\
 
 For $q=2$, these becomes normal partial eisenstein series.
 
-For these kind of series , we can assume that $|u_1|,|u_2|<|N|$ (Remark 4.3.5)
+For these kind of series , we can assume that $|u_1|,|u_2|<|N|$ (Remark \ref{rem:finite_paetial})
 
 We can easily see that $S^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)=\sum\limits_{s \in \mathbb{F}_q^*} \sum\limits_{a \in A}G_k(t_A((\frac{u_2}{N}+(s\frac{u_1}{N}+a)z))$
 
@@ -502,7 +502,7 @@ so we just have to compute the coefficient of:
 $$
 R(X)=\sum\limits_{s \in \mathbb{F}_q^*}\prod\limits_{\substack{c\in \mathbb{F}_q^*\\c\neq s}}\left(b_a(z)^{q^h}+cY^{q^h} \right)\sum\limits_{i=0}^{h-1}\beta_i \left(b_a(z)^{q^i}+sY^{q^i} \right)$$ 
 \vspace{-0.05cm}
-but we know that$\prod\limits_{\substack{c\in \mathbb{F}_q^*\\c\neq s}}\left(b_a(z)^{q^h}+cY^{q^h} \right) =\sum\limits_{l=0}^{q-2}(-1)^ls^{l}b_a(z)^{q^h(q-2-l)}Y^{q^hl} $  so 
+but we know from proposition \ref{pro:group} that$\prod\limits_{\substack{c\in \mathbb{F}_q^*\\c\neq s}}\left(b_a(z)^{q^h}+cY^{q^h} \right) =\sum\limits_{l=0}^{q-2}(-1)^ls^{l}b_a(z)^{q^h(q-2-l)}Y^{q^hl} $  so 
 \begin{align*}
 R(X)&=\sum\limits_{s \in \mathbb{F}_q^*}\left( \sum\limits_{l=0}^{q-2}(-1)^ls^{l}b_a(z)^{q^h(q-2-l)}Y^{q^hl} \right)\sum\limits_{i=0}^{h-1}\beta_i \left(b_a(z)^{q^i}+sY^{q^i} \right)\\
 &=\sum\limits_{i=0}^{h-1}\sum\limits_{s \in \mathbb{F}_q^*}\left( \sum\limits_{l=0}^{q-2}(-1)^ls^{l}b_a(z)^{q^h(q-2-l)}Y^{q^hl} \right)\beta_i \left(b_a(z)^{q^i}+sY^{q^i} \right)\\
@@ -514,12 +514,12 @@ R(X)&=\sum\limits_{s \in \mathbb{F}_q^*}\left( \sum\limits_{l=0}^{q-2}(-1)^ls^{l
 \end{align*}
 
 
-but we know that $\sum\limits_{s \in \mathbb{F}_q^*}s^{l}=\begin{cases}
+but we know from proposition \ref{pro:group} that $\sum\limits_{s \in \mathbb{F}_q^*}s^{l}=\begin{cases}
 0 \,\text{   if } q-1\nmid l \\
 -1 \,\text{  otherwise}
 \end{cases}$
 
-therefore , we have only the sum over $l=0$ and $l+1=q-1$ doesn't cancel out , therefore :
+therefore , we have only the sum over $l=0$ and $l+1=q-1$ that doesn't cancel out , therefore :
 
 
 \begin{align*}
@@ -538,7 +538,7 @@ we now have to analyse the norm of $B_a(e\left(\frac{u_1}{N}\right))$
 $B_a(e_{A}\left(\frac{u_1}{N}z\right))=-\frac{\left( \sum\limits_{i=0}^{h-1}\beta_i  \left( e_{A}\left(\frac{u_2}{N}\right)+e_{A}(az) \right)^{q^h(q-2)+q^i}-\sum\limits_{i=0}^{h-1}\beta_i Y^{q^{h}(q-2)+q^i} \right)}{\left( e_{A}\left(\frac{u_2}{N}\right)+e_{A}(az) \right)^{q^h(q-1)}-Y^{q^h(q-1)}}$
 
 if $a\neq0$
-Since  $|u_1|,|u_2|<|N|$ and since $|z|_i>1$ , we get from proposition 4.4.2 that 
+Since  $|u_1|,|u_2|<|N|$ and since $|z|_i>1$ , we getfrom \ref{pro:e_inequalities} that 
 
 $|e_{A}\left(\frac{u_1}{N}z\right)|,|e_{A}\left(\frac{u_2}{N}\right)|<|e_{A}(az)|$
 
@@ -592,7 +592,7 @@ we just have to take $z_1=\alpha\frac{N}{u_1}$ and $\alpha \in \bar{\mathbb{F}}_
 
 $\sum\limits_{i=0}^{h-1}\beta_i e_{A}\left(\frac{u_1}{N}z_1\right)^{q^{h}(q-2)+q^i}=\sum\limits_{i=0}^{h-1}\beta_i\left(\left(\alpha\right)+\frac{\tilde\pi^{q-1}}{T^q-T}\alpha^{q}\right)^{q^{h}(q-2)+q^i}+o(1)$
 
-and since $\tilde \pi$ is transcendental over $\mathbb{F}_q(T)$ and in particular $\tilde\pi=\left(-\left(T^q-T\right)\sum\limits_{\substack{P\in A\\P\neq 0}}\frac{1}{P^{q-1}}\right)^{\frac{1}{q-1}} $ (proposistion 3.2.8), which make it's power to the $q-1$ or more generally $q^i-1$ : $\tilde\pi^{q^i-1}$ to be $K_\infty$ rational , so the only non $K_\infty$ rational element in the expression of $B_0$ is $\alpha$ and by developping the power of $q^h(q-2)+q^i$ , we get 
+and since $\tilde \pi$ is transcendental over $\mathbb{F}_q(T)$ and in particular $\tilde\pi=\left(-\left(T^q-T\right)\sum\limits_{\substack{P\in A\\P\neq 0}}\frac{1}{P^{q-1}}\right)^{\frac{1}{q-1}} $ (proposistion \ref{pro:pi}), which make it's power to the $q-1$ or more generally $q^i-1$ : $\tilde\pi^{q^i-1}$ to be $K_\infty$ rational , so the only non $K_\infty$ rational element in the expression of $B_0$ is $\alpha$ and by developping the power of $q^h(q-2)+q^i$ , we get 
 
 $B_0=\sum\limits_{i=0}^{h-1}\sum\limits_{j=0}^{q^h(q-2)+q^i}\beta_i\binom{q^h(q-2)+q^i}{j}\left(\left(\alpha\right)^{q^h(q-2)+q^i-j}\left(\frac{\tilde\pi^{q-1}}{T^q-T}\alpha^{q}\right)^j\right)+o(1)$
 
@@ -655,7 +655,7 @@ $||\sum\limits_{s \in \mathbb{F}_q^*}G_k(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z))|
 
 on some $\mathcal{F}_x$
 
-Now for the zeroes loation , by Lemma 4.3.9 , Finding the zero of $\sum\limits_{s \in \mathbb{F}_q^*}G_k(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z))$ is equivalent to finding the zero of 
+Now for the zeroes loation , by Lemma \ref{lem:zeroes} , Finding the zero of $\sum\limits_{s \in \mathbb{F}_q^*}G_k(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z))$ is equivalent to finding the zero of 
 
 $$R_0(Y)=\sum\limits_{i=0}^{h-1}\beta_i  e_{A}\left(\frac{u_2}{N}\right)^{q^h(q-2)+q^i}-\sum\limits_{i=0}^{h-1}\beta_i Y^{q^{h}(q-2)+q^i}$$
 
@@ -693,7 +693,7 @@ $$m=0$$
 therefore the convex hull exist only if $m_0\leq m$ which is equivalent to $-v_\infty(e(\frac{u_2}{P}))\leq 0$
 
 
-so we have , by Newton's polygon theorem Theorem 2.1.7
+so we have , by Newton's polygon Theorem \ref{pro:polygon} 
 
 $$v(Y)=v_\infty(e(\frac{u_2}{N})) \text{   or  } v_\infty(Y)=0$$
 
@@ -703,7 +703,7 @@ and since  $\deg(u_2)<\deg(N)$ therefore $v(e\left(\frac{u_2}{N}\right))=\delta-
 so we have $$|Y|=q^{d_2-\delta} \text{   or   }|Y|=1$$
 for $s\in \mathcal{F}_s$(i.e $|z|=|z|_i=s$) , with $d_1=\deg(u_1)$
 
-Now from lemma 4.3.8 , we have :
+Now from lemma \ref{lem:log_valuation} , we have :
 
 $\log_q|Y|=\log_q|e_A(\frac{u_1}{N}z)|$=$\begin{cases}
     (d_1+s-\delta),\,\,\,\,\,\,\ s<\delta-d_1,\,\,\,\,\,\,\cr
