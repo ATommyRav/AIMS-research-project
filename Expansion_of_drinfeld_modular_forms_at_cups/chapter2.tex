@@ -1,43 +1,43 @@
-\chapter{Rigid analytic geometry and construction of Drinfeld upper half plan}
-Most of the rigid analytic geometry notion needed for the core computation and proof in this thesis are in the non-archimedian field analysis section but we still need the rigid alaytic geometry section to formally define and construct the geometric object we will work on and ensure that our theory is coherent .While we won't give most of the proof for the general rigid analytic geometry and the Newton polygon Theorem ,we will reference them.
+\chapter{Rigid analytic geometry and construction of Drinfeld upper half plane}
+Most of the rigid analytic geometry notions needed for the core computation and proof in this thesis are in the non-Archimedian field analysis section but we still need the rigid analytic geometry section to formally define and construct the geometric object we will work on and ensure that our theory is coherent .While we  will not give most of the proof for the general rigid analytic geometry and the Newton's polygon Theorem ,we will reference them.
 
-\section{Non-archimedian analysis}
+\section{Non-Archimedian analysis}
 In this section . We will build a metric and a structure on $\mathbb{F}_q(T)$ , which will allow us later to define concept analogue to holomorphicity/series in $\mathbb{C}$
 
 \begin{defn}
-    Let $K$ be a field , an ultra-metric norm $|.|$ on $K$ is a norm which verify that for all $(x,y)\in K^2 $ , $|x+y|\leq \max(|x|,|y|)$ , in that context , $K$ is called a non archimedian valued field.
+    Let $K$ be a field , an ultrametric norm $|.|$ on $K$ is a norm which verify that for all $(x,y)\in K^2 $ , $|x+y|\leq \max(|x|,|y|)$ , in that context , $K$ is called a non Archimedian valued field.
 \end{defn}
 \begin{pro}
     If $|x| \neq |y|$ then $|x+y|=\max(|x|,|y|)$    
 \end{pro}
 \begin{proof}
     Since $|x|\neq|y|$We can assume without loss of generality that $|x|<|y|$.
-    We have $|x+y|\leq \max(|x|,|y|)=|y|$ , we also have that $|y|=|y+x-x|\leq \max(|x+y|,|-y|)= \max(|x+y|,|y|)$ and since $|x|<|y|$ we can't have $|y|\leq|x|$ so $|y|\leq|x+y|$ hence the equality $|x+y|=|y|$
+    We have $|x+y|\leq \max(|x|,|y|)=|y|$ , we also have that $|y|=|y+x-x|\leq \max(|x+y|,|-x|)= \max(|x+y|,|x|)$ and since $|x|<|y|$ we cannot have $|y|\leq|x|$ so $|y|\leq|x+y|$ hence the equality $|x+y|=|y|$
     thus $|x+y|=\max(|x|,|y|)$
 \end{proof}
 \begin{exa}
-    $|.|_p$ defined as $|a|_\frak{p}=p^{-v_p(a)}$ over a number field $K$ (like $\mathbb{Q}$ for example) for some prime ideal $\frak{p}=(p)$ of $\mathcal{O}_K$ the ring of integer of $K$ (for example $\mathbb{Z})$ is an ultra-metric norm .
+    $|.|_p=|.|_\frak{p}$ defined as $|a|_\frak{p}=p^{-v_p(a)}$ over a number field $K$ (like $\mathbb{Q}$ for example) for some prime ideals $\frak{p}=(p)$ of $\mathcal{O}_K$ the ring of integers of $K$ (for example $\mathbb{Z})$ defines an ultrametric norm .
 \end{exa}
-\begin{exa}
-    $|.|_\infty$ defined as $|\frac{P}{Q}|_\infty=q^{-(\deg(Q)-\deg(P))}$ for some power of a prime $q$ and $P,Q\in\mathbb{F}_q[T]$ is an ultra-metric norm on $\mathbb{F}_q(T)$
+\begin{exa}\label{exa:infinity}
+    $|.|_\infty$ defined as $|\frac{P}{Q}|_\infty=q^{-(\deg(Q)-\deg(P))}$ for some power of a prime $q$ and $P,Q\in\mathbb{F}_q[T]$ is an ultrametric norm on $\mathbb{F}_q(T)$
 \end{exa}
 \begin{pro}\label{pro:rigid-convergence}
-    Let $(F,|.|)$ be a complete (with respect to the norm) non-archimedian valued field then the series $\sum\limits_{n=0}^\infty a_n$ converge if and only if $a_n \to 0$ 
+    Let $(F,|.|)$ be a complete (with respect to the norm) non-Archimedian valued field then the series $\sum\limits_{n=0}^\infty a_n$ converges if and only if $a_n \to 0$ 
 \end{pro}
 
 \begin{proof}
-    The first implication is obvious since an ultra-metric norm is still a norm.
-    Now suppose that $a_k\to 0 $ as $k$ tend to infinity and pose $ S_n= \sum\limits_{k=0}^n a_k$ , and $ S_m= \sum\limits_{k=0}^m a_k$
+    The first implication is obvious since an ultrametric norm is still a norm.
+    Now suppose that $a_k\to 0 $ as $k$ tends to infinity and set $ S_n= \sum\limits_{k=0}^n a_k$ , and $ S_m= \sum\limits_{k=0}^m a_k$
     such that $m>n$
     we have $S_m - S_n= \sum\limits_{k=n+1}^m a_k$
-    but since $|.|$ is ultra-metric , we can easily show that we have $|S_m-S_n|\leq \max\limits_{n\leq k\leq m}\{ |a_k|\}$ so in particular $|S_m-S_n|\leq \max\limits_{n\leq k}\{ |a_k|\}$ and since $a_n \to 0 $ , that maximum exist and in particular it attained be an element of the sequence that we will note $a_{\phi(n)}$ , therefore $|S_m-S_n|\leq |a_{\phi(n)}|$ and since $a_{\phi(n)}\in (a_n)_n$ we have $a_{\phi(n)}\to 0$ as $n \to \infty$ therefore $S_n$ is of Cauchy and since $K$ is complete , $S_n$ converge hence the series $S$ converge.
+    but since $|.|$ is ultrametric , we can easily show that we have $|S_m-S_n|\leq \max\limits_{n\leq k\leq m}\{ |a_k|\}$ so in particular $|S_m-S_n|\leq \max\limits_{n\leq k}\{ |a_k|\}$ and since $a_n \to 0 $ , that maximum exists and it is attained be an element of the sequence that we will note $a_{\phi(n)}$ , therefore $|S_m-S_n|\leq |a_{\phi(n)}|$ and since $a_{\phi(n)}\in (a_n)_n$ we have $a_{\phi(n)}\to 0$ as $n \to \infty$ therefore $S_n$ is Cauchy and since $K$ is complete , $S_n$ converges hence the series $S$ converges.
 \end{proof}
 \begin{defn}(Newton's polygon)
-Let $K$ be a field endowed with a non-archimedian valuation $v$ and $f\in K[X]$ such that $f=\sum\limits_{i=0}^{n}a_iX^i$ the Newton's polygon of $f$ is defined to be the lower boundary of the convex hull of the sets of points $P_i=(i,v_K(a_i))$ , ignoring the point $a_i=0$
+Let $K$ be a field endowed with a non-Archimedian valuation $v$ and $f\in K[X]$ such that $f=\sum\limits_{i=0}^{n}a_iX^i$ the Newton's polygon of $f$ is defined to be the lower boundary of the convex hull of the set of points $P_i=(i,v_K(a_i))$ , ignoring the points $a_i=0$
     
 \end{defn}
 \begin{thm}\label{pro:polygon}
-    With de above notation , let $\mu_1,...,\mu_r$ be the slopes of the line segments of the newton's polygon of $f$ arranged in increasing order and let $\lambda_1,...,\lambda_r$ be the corresponding lenght of line segments projected onto the x- axis then we have :
+    With the above notation , let $\mu_1,...,\mu_r$ be the slopes of the line segments of the newton's polygon of $f$ arranged in increasing order and let $\lambda_1,...,\lambda_r$ be the corresponding lenght of line segments projected onto the x- axis then we have :
     
     (i) the $u_i$ are distinct ;
 
@@ -52,48 +52,48 @@ Let $K$ be a field endowed with a non-archimedian valuation $v$ and $f\in K[X]$ 
 \end{proof}
 
 \begin{rem}
-    Proposition \ref{pro:rigid-convergence} ensure that , to rigorously define and verify convergence of power series in complete valued field it is sufficient to show the convergence to $0$ of the general term of the power series .
+    Proposition \ref{pro:rigid-convergence} ensures that , to rigorously define and verify convergence of power series in complete valued field it is sufficient to show the convergence to $0$ of the general term of the power series .
 \end{rem}
 \begin{comment}
     
 \begin{thm}
-    Let $(K,|.|)$ be a non-archimedian Banach-space , let $(f_n)_n$ be a sequence of analytic function (respc. analytic at infinity) on some open subset such that $f_n\to f$ uniformally for some function $f$ then $f$ is analytic (respc. analytic at infinity) on that open.
+    Let $(K,|.|)$ be a non-Archimedian Banach-space , let $(f_n)_n$ be a sequence of analytic function (respc. analytic at infinity) on some open subset such that $f_n\to f$ uniformally for some function $f$ then $f$ is analytic (respc. analytic at infinity) on that open.
 \end{thm}
 \end{comment}
 
 \section{Rigid analytic geometry}
 In this section , we will try make the definition as simple and intuitive as possible , but for a more precised and general definition , we strongly advise the reader to look in the document
 \begin{defn}
-    A Tate algebra $T$ over some algebraic closed field $\bar{K}$ is denoted as $\bar{K}<X_1,...,X_n>=\{\sum\limits_{i\in \mathbb{Z}^n}a_iX^i|a_i\in \bar{K} \,, |a_i| \to 0\} $ where $X^{(i_1,..i_n)}:=\prod\limits_{j=1}^n X_j^{i_j}$      
+    A Tate algebra $T$ over some algebraically closed field $\bar{K}$ is denoted as $\bar{K}<X_1,...,X_n>=\{\sum\limits_{i\in \mathbb{N}^n}a_iX^i|a_i\in \bar{K} \,, |a_i| \to 0\} $ where $X^{(i_1,..i_n)}:=\prod\limits_{j=1}^n X_j^{i_j}$      
     The Tate algebra for the disk$D(0,r)$ is defined as $T_r=\{\sum\limits_{i\in \mathbb{Z}^n}a_iX^i|a_i\in \bar{K} \,, |a_ix^i| \to 0 \, \forall x \in D(0,r)\} $
 \end{defn}
 
 \begin{rem}
-    Just like for complex valued function are said to be holomorphic/analytic at a point if they can be written as a convergent power series in some neighbourhood of that point . function over a rigid analytic space are said to be holomorphic at a point if they are element of some quotient of a tate algebra , in other words , if they can be written as power series in some neighbourhood of that point .
+    Just like for complex-valued function are said to be holomorphic/analytic at a point if they can be written as a convergent power series in some neighborhood of that point .A function over a rigid analytic space are said to be holomorphic at a point if they are elements of some quotient of a Tate algebra , in other words , if they can be written as power series in some neighborhood of that point .
 \end{rem}
 
 
 
 \begin{defn}
-    A K-algebra $A$ is called affinoid if there is a surjective morphism of K=algebra from a tate algebra $T_n$ into $A$
+    A K-algebra $A$ is called affinoid if there is a surjective morphism of K=algebra from a Tate algebra $T_n$ into $A$ , in other words an affinoid is a quotient of a Tate algebra
 \end{defn}
 \begin{defn}
-    An affinoid space $X$ the spaces of maximal ideal of a Affinoid Algebra $A$ which means $X=Sp_m(A)$ 
+    An affinoid space $X$ is the spaces of maximal ideals of an Affinoid Algebra $A$ which means $X=Sp_m(A)$ 
 \end{defn}
 
 \begin{rem}
-    As a subset of prime ideal , just like in classical algebraic geometry , $X$ can be endowed with the Zariski topology where the "function" are element of $A$ (so the "analytic function") and for $(X_i-a_i,...,X_n-a_n) \in X$ ,that we will associate with $a=(a_1,...,a_n)$, $f$ evaluated at $a$ ($f(a)$) is the class of $f$ ($\bar{f}$)  in the residue field $A/(a)$ and the closed subset of the topology are defined as the set of zero of a set of analytic function which means that they are of the from $\{a\in X | \exists f_1,...,f_m   \, , \forall i \in \{1,...,m\} \, ,  f_i(a)=0\}$ . In this thesis the only use of grothendieck topology will be to define What kind of space the the Drinfeld upper half plan is and to define 
+    As a subset of prime ideals , just like in classical algebraic geometry , $X$ can be endowed with the Zariski topology where the "functions" are elements of $A$ (so the "analytic function") and for $(X_i-a_i,...,X_n-a_n) \in X$ ,that we will associate with $a=(a_1,...,a_n)$, $f$ evaluated at $a$ ($f(a)$) is the class of $f$ ($\bar{f}$)  in the residue field $A/(a)$ and the closed subset of the topology are defined as the set of zeros of a set of analytic functions which means that they are of the form $\{a\in X | \exists f_1,...,f_m   \, , \forall i \in \{1,...,m\} \, ,  f_i(a)=0\}$ . In this thesis the only use of Grothendieck topology will be to define What kind of space the the Drinfeld upper half plane is and to define 
 \end{rem}
 
 \begin{defn}
-    The gauss norm on $T_n$ is defined by $||f||=\sup\{|a_i| | \forall a_i \in \{\text{coefficient of f}\}\}$
-    The gauss norm on a affinoid algebra is defined the same way.
+    The Gauss norm on $T_n$ is defined by $||f||=\sup\{|a_i| | \forall a_i \in \{\text{coefficients of f}\}\}$
+    The Gauss norm on an affinoid algebra is defined the same way.
 \end{defn}
 
-\begin{defn}$T_n$ is defined as $||f||_{\sup}=\sup\limits_{x\in X}|f(x)|$
+\begin{defn}The supremum norm is defined as $||f||_{\sup}=\sup\limits_{x\in X}|f(x)|$
 \end{defn}
 \begin{pro}\label{pro:banach_tate}
-    \cite[(corollary   chapter 5)]{BGR84} $T_n$ is a Banach algebra Satisfying the maximum modulus principle and the gauss norm $||.||$ and the supremum norm $||.||_{\sup}$ coincide  on $T_n$
+    \cite[(corollary   chapter 5)]{BGR84} $T_n$ is a Banach algebra satisfying the maximum modulus principle and the Gauss norm $||.||$ and the supremum norm $||.||_{\sup}$ coincide  on $T_n$
 \end{pro}
 \liam{math mode for $f$}
 
@@ -101,30 +101,30 @@ In this section , we will try make the definition as simple and intuitive as pos
 
 \begin{pro}\label{pro:Riemann_extension_theorem}
 (Riemann extension theorem \cite{Cherry2009}(proposistion 2.2.7))
-    If $f$ is analytic on $\mathcal{A}(c,\infty)=\{z\in||z|>c\}$ (so $\Omega_c$ in our case) and the set $\{|f|_r:r\geq r_1\}$ is bounded in $\mathcal{A}$ ($\Omega$ in Our case) then f is analytic at infinity
+    If $f$ is analytic on $\mathcal{A}(c,\infty)=\{z:|z|>c\}$ (so $\Omega_c$ in our case) and the set $\{|f|_r:r\geq r_1\}$ is bounded in $\mathcal{A}$ ($\Omega$ in Our case) then f is analytic at infinity
 \end{pro}
 
 
 \section{Construction of Drinfeld upper-half plane}
 
-To define the Drinfeld upper half plan  , we have to use some notion of function field arithmetic.
-Let $F$ be a function field over $\mathbb{F}_q$, which is a finite extension of a transcendental extension of $\mathbb{F}_q$ , (for example the field $K=\mathbb{F}_q(T)$ is a function field over $\mathbb{F}_q$). Let $v_\infty$ be a valuation of $\mathbb{F}_q(T)$ such that $v_\infty\left(\frac{f}{g}\right)=\deg(g)-\deg(f)$ and $|.|_\infty$ be the associated norm defined in example  2.1.3 .Denote $\mathcal{O}_{\infty}$ the valuation ring associated with $v_\infty$ (i.e $\{x \in\mathbb{F}_q(T)|(v_{\infty}(x)\geq 0)\Leftrightarrow(|x|_{\infty}\leq1)\}$). Let $\pi$ be an uniformizer (i.e $v_{\infty}(\pi)=1$ , for example $\pi = T^{-1}$) and denote $\frak{m}_{\infty}=(\pi)=\{x \in\mathbb{F}_q(T)|(v_{\infty}(x)> 0)\Leftrightarrow(|x|_{\infty}<1)\}$ the place at infinity (i.e the maximal ideal of $\mathcal{O}_{\infty}$). We can associate the valuation with it's corresponding place and intuitively directly call the place $\infty$.
-We can now evaluate function of $\mathbb{F}_q(T)$ at "infinity" :$\infty$ by defining for $x \in \mathbb{F}_q(T)$ , $x(\infty)$ to be the value of $x$ in the residual field $\frac{\mathcal{O}_{\infty}}{\frak{m_{\infty}}}$ if $x \in \mathcal{O_{\infty}}$ and $x(\infty)=\infty$ otherwise.
-We can intuitively see and define the element which are "regular away from infinity" (i.e don't blow up expect at infinity ) that ring is $A=\mathbb{F}_q[T]$ if $K=\mathbb{F}_q(T)$,$A$ will the be analogue to $\mathbb{Z}$.
-Now we want to define something equivalent to $\mathbb{C}$ in function field setting to get a complete algebraically closed complete field , which means , we need to complete $K=\mathbb{F}_q(T)$ with respect to $|.|_\infty$ let that completion be $K_\infty$ which is $\mathbb{F}_q((\pi))=\{\sum\limits_{k=n}^{\infty}a_k\pi^k \mid a_k\in\mathbb{F}_q,n\in\mathbb{Z}\}$ the field of Laurent series in $\pi$ if $K=\mathbb{F}_q(T)$ (analogue to $\mathbb{R}$) and denote $C_{\infty}$ the completion of an algebraic closure of $K_\infty$ , ($C_{\infty}$ id analogue to $\mathbb{C}$.
-Now the Drinfeld upper half plan is $\Omega=C_\infty-K_\infty$.
+To define the Drinfeld upper half plane  , we have to use some notion of function field arithmetic.
+Let $F$ be a function field over $\mathbb{F}_q$, which is a finite extension of a transcendental extension of $\mathbb{F}_q$ , (for example the field $K=\mathbb{F}_q(T)$ is a function field over $\mathbb{F}_q$). Let $v_\infty$ be a valuation of $\mathbb{F}_q(T)$ such that $v_\infty\left(\frac{f}{g}\right)=\deg(g)-\deg(f)$ and $|.|_\infty$ be the associated norm defined in example  \ref{exa:infinity} .Denote $\mathcal{O}_{\infty}$ the valuation ring associated with $v_\infty$ (i.e $\{x \in\mathbb{F}_q(T)|(v_{\infty}(x)\geq 0)\Leftrightarrow(|x|_{\infty}\leq1)\}$). Let $\pi$ be a uniformizer (i.e $v_{\infty}(\pi)=1$ , for example $\pi = T^{-1}$) and denote $\frak{m}_{\infty}=(\pi)=\{x \in\mathbb{F}_q(T)|(v_{\infty}(x)> 0)\Leftrightarrow(|x|_{\infty}<1)\}$ the place at infinity (i.e the maximal ideal of $\mathcal{O}_{\infty}$). We can associate the valuation with its corresponding place and intuitively directly call the place $\infty$.
+We can now evaluate functions of $\mathbb{F}_q(T)$ at "infinity" :$\infty$ by defining for $x \in \mathbb{F}_q(T)$ , $x(\infty)$ to be the value of $x$ in the residue field $\frac{\mathcal{O}_{\infty}}{\frak{m_{\infty}}}$ if $x \in \mathcal{O_{\infty}}$ and $x(\infty)=\infty$ otherwise.
+We can intuitively see and define the elements which are "regular away from infinity" (i.e don't blow up except at infinity ) that ring is $A=\mathbb{F}_q[T]$ if $K=\mathbb{F}_q(T)$,$A$ will the be analogue to $\mathbb{Z}$.
+Now we want to define something equivalent to $\mathbb{C}$ in function field setting to get a complete algebraically closed field , which means , we need to complete $K=\mathbb{F}_q(T)$ with respect to $|.|_\infty$ let that completion be $K_\infty$ which is $\mathbb{F}_q((\pi))=\{\sum\limits_{k=n}^{\infty}a_k\pi^k \mid a_k\in\mathbb{F}_q,n\in\mathbb{Z}\}$ the field of Laurent series in $\pi$ if $K=\mathbb{F}_q(T)$ (analogue to $\mathbb{R}$) and denote $C_{\infty}$ the completion of an algebraic closure of $K_\infty$ , ($C_{\infty}$ is analogue to $\mathbb{C}$.
+Now the Drinfeld upper half plane is $\Omega=C_\infty-K_\infty$.
 \begin{rem}
     From now on our function field will be $\mathbb{F}_q(T)$ and we will denote $|.|_\infty$ by $|.|$
 \end{rem}
 
 \begin{rem}
-As we saw before we can evaluate function at the place $\infty$ and we can have other place than $\infty$ by using different valuation or corresponding norm like in example in a similar way we did for $\infty$ and evaluate function at those places. therefore each place correspond to point of $\mathbb{F}_q\cup \{\infty\}=\mathbb{P}^1(\mathbb{F}_q)$
+As we saw before we can evaluate functions at the place $\infty$ and we can have other places than $\infty$ by using different valuation or corresponding norm like in example in a similar way we did for $\infty$ and evaluate functions at those places. therefore each place corresponds to point of $\mathbb{F}_q\cup \{\infty\}=\mathbb{P}^1(\mathbb{F}_q)$
 \end{rem}
 \begin{pro}\label{pro:bounded_subconverge}
-    Let $(u_n)_n$ be a bounded sequence in $K_\infty$ then $(u_n)_n$ have a convergent subsequence
+    Let $(u_n)_n$ be a bounded sequence in $K_\infty$ then $(u_n)_n$ has a convergent subsequence
 \end{pro}
 \begin{proof}
-    since $(u_n)_n\subset K_\infty$ is bounded then there is a $k_0$ such that $u_n=\sum\limits_{k=k_0}^\infty w_{n,k}(\pi)^k$ where $\pi$ is the unformizer of the place of $\mathcal{O}_\infty$ for example $\pi=\frac{1}{T}$ and $w_{n,k}\in \mathbb{F}_q$ , so each $(w_{n,k})_n$ are subsequence of $\mathbb{F}_q$ which is finite so for any adherence value $v_0$ of $w_{n,k_0}$ there are infinitely subsequence $u_{n_0}=\sum\limits_{k=k_0}^\infty w_{n_0,k}(\pi)^k$ such that $w_{n_{(0)},k_0}=v_0$ now if we take $(u_{n_0,k})_{n_0}$ we get that the $k_0$ coefficient of each element of the sequence is constant and if apply the same construction we did for the $k_0$ coefficient of $(u_{n,k})_n$ to the $k_0+1$ coefficient of $(u_{n_0,k})_n$ we get  subsequence of $(u_{n,k})_n$ where the $k_0$ and $k_0+1$ coefficient of each element of the subsequence are constant by doing the same reasoning we can construct subsequence of $(u_{n,k})_n$ whose coefficient stabilize one after another hence that sequence admit a convergent subsequence.
+    since $(u_n)_n\subset K_\infty$ is bounded then there is a $k_0$ such that $u_n=\sum\limits_{k=k_0}^\infty w_{n,k}(\pi)^k$ where $\pi$ is the unformizer of the place of $\mathcal{O}_\infty$ for example $\pi=\frac{1}{T}$ and $w_{n,k}\in \mathbb{F}_q$ , so each $(w_{n,k})_n$ are subsequence of $\mathbb{F}_q$ which is finite so for any adherent value $v_0$ of $w_{n,k_0}$ there are infinitely many subsequence $u_{n_0}=\sum\limits_{k=k_0}^\infty w_{n_0,k}(\pi)^k$ such that $w_{n_{(0)},k_0}=v_0$ now if we take $(u_{n_0,k})_{n_0}$ we get that the $k_0$ coefficient of each element of the sequence is constant and if apply the same construction we did for the $k_0$ coefficient of $(u_{n,k})_n$ to the $k_0+1$ coefficient of $(u_{n_0,k})_n$ we get  subsequence of $(u_{n,k})_n$ where the $k_0$ and $k_0+1$ coefficient of each element of the subsequence are constant by doing the same reasoning we can construct subsequence of $(u_{n,k})_n$ whose coefficient stabilize one after another hence that sequence admits a convergent subsequence.
 \end{proof}
 \begin{defn}
     Let $\Gamma \in GL(2,A)$ an congruence subgroup, a modular curve for $\Gamma$ is defined as $X(\Gamma)=\Gamma/\Omega$
