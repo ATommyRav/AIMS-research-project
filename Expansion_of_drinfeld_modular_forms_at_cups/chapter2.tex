@@ -5,7 +5,7 @@ Most of the rigid analytic geometry notions needed for the core computation and 
 In this section . We will build a metric and a structure on $\mathbb{F}_q(T)$ , which will allow us later to define concept analogue to holomorphicity/series in $\mathbb{C}$
 
 \begin{defn}
-    Let $K$ be a field , an ultrametric norm $|.|$ on $K$ is a norm which verify that for all $(x,y)\in K^2 $ , $|x+y|\leq \max(|x|,|y|)$ , in that context , $K$ is called a non Archimedian valued field.
+    Let $K$ be a field , an ultrametric norm $|.|$ on $K$ is a norm which verify that for all $(x,y)\in K^2 $ , $|x+y|\leq \max(|x|,|y|)$ , in that context , $K$ is called a non-Archimedian valued field.
 \end{defn}
 \begin{pro}
     If $|x| \neq |y|$ then $|x+y|=\max(|x|,|y|)$    
@@ -124,7 +124,7 @@ As we saw before we can evaluate functions at the place $\infty$ and we can have
     Let $(u_n)_n$ be a bounded sequence in $K_\infty$ then $(u_n)_n$ has a convergent subsequence
 \end{pro}
 \begin{proof}
-    since $(u_n)_n\subset K_\infty$ is bounded then there is a $k_0$ such that $u_n=\sum\limits_{k=k_0}^\infty w_{n,k}(\pi)^k$ where $\pi$ is the unformizer of the place of $\mathcal{O}_\infty$ for example $\pi=\frac{1}{T}$ and $w_{n,k}\in \mathbb{F}_q$ , so each $(w_{n,k})_n$ are subsequence of $\mathbb{F}_q$ which is finite so for any adherent value $v_0$ of $w_{n,k_0}$ there are infinitely many subsequence $u_{n_0}=\sum\limits_{k=k_0}^\infty w_{n_0,k}(\pi)^k$ such that $w_{n_{(0)},k_0}=v_0$ now if we take $(u_{n_0,k})_{n_0}$ we get that the $k_0$ coefficient of each element of the sequence is constant and if apply the same construction we did for the $k_0$ coefficient of $(u_{n,k})_n$ to the $k_0+1$ coefficient of $(u_{n_0,k})_n$ we get  subsequence of $(u_{n,k})_n$ where the $k_0$ and $k_0+1$ coefficient of each element of the subsequence are constant by doing the same reasoning we can construct subsequence of $(u_{n,k})_n$ whose coefficient stabilize one after another hence that sequence admits a convergent subsequence.
+    since $(u_n)_n\subset K_\infty$ is bounded then there is a $k_0$ such that $u_n=\sum\limits_{k=k_0}^\infty w_{n,k}(\pi)^k$ where $\pi$ is the uniformizer of the place of $\mathcal{O}_\infty$ for example $\pi=\frac{1}{T}$ and $w_{n,k}\in \mathbb{F}_q$ , so each $(w_{n,k})_n$ are subsequence of $\mathbb{F}_q$ which is finite so for any adherent value $v_0$ of $w_{n,k_0}$ there are infinitely many subsequence $u_{n_0}=\sum\limits_{k=k_0}^\infty w_{n_0,k}(\pi)^k$ such that $w_{n_{(0)},k_0}=v_0$ now if we take $(u_{n_0,k})_{n_0}$ we get that the $k_0$ coefficient of each element of the sequence is constant and if apply the same construction we did for the $k_0$ coefficient of $(u_{n,k})_n$ to the $k_0+1$ coefficient of $(u_{n_0,k})_n$ we get  subsequence of $(u_{n,k})_n$ where the $k_0$ and $k_0+1$ coefficient of each element of the subsequence are constant by doing the same reasoning we can construct subsequence of $(u_{n,k})_n$ whose coefficient stabilize one after another hence that sequence admits a convergent subsequence.
 \end{proof}
 \begin{defn}
     Let $\Gamma \in GL(2,A)$ an congruence subgroup, a modular curve for $\Gamma$ is defined as $X(\Gamma)=\Gamma/\Omega$
