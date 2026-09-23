@@ -5,21 +5,21 @@
   \item $A=\mathbb{F}_q[T]$ : ring of polynomials over $\mathbb{F}_q$.
   \item $K=\mathbb{F}_q(T):$ Fraction field of $\mathbb{F}_q[T]$.
   \item $[i]=T^{q^i}-T$.
-  \item $D_i=\prod\limits_{j=0}^i[j]^{q^{i-j}}$ for $i>0$ and $D_0=1$
+  \item $D_i=\prod\limits_{j=1}^i[j]^{q^{i-j}}$ for $i>0$ and $D_0=1$
   \item $L_i=\prod\limits_{j=1}^i[j]$ for $i>0$ and $L_0=1$
-  \item $\sum' ,\prod'$: respectively sum and product without the elements that make the denominator vanish 
+  \item $\sum',\prod'$: respectively sum and product without the elements that make the denominator vanish 
   \item $\mathbb{P}^1(K):$ projective line over $K$.
   \item $\tau:$ Frobenius morphism from$\mathbb{F}_q$ to $\mathbb{F}_q$ defined by $\tau(x)=x^q$
-  \item $\Gamma{\frak(n)=\{\gamma \in GL(2,A) |\gamma \equiv\begin{pmatrix} 1 & 0 \\0 & 1      
+  \item $\Gamma{\frak{(n)}=\{\gamma \in \operatorname{GL}(2,A) |\gamma \equiv\begin{pmatrix} 1 & 0 \\0 & 1      
   \end{pmatrix}} \text{ mod } \frak{n}\}$ for some ideal $\frak{n}$
-  \item $\Gamma_0{\frak(n)=\{\gamma \in GL(2,A) |\gamma \equiv\begin{pmatrix} * & *\\ 0 & *      
+  \item $\Gamma_0{\frak{(n)}=\{\gamma \in \operatorname{GL}(2,A) |\gamma \equiv\begin{pmatrix} * & *\\ 0 & *      
   \end{pmatrix}} \text{ mod } \frak{n}\}$ for some ideal $\frak{n}$
   \item $y=o(x)$ means $|y|<|x|$ 
 \end{itemize}
 
 \liam{General comments: right now there are lots of spelling and grammar issues throughout the paper. If you need help fixing those, I recommend asking someone more familiar with English to help or using AI to help with editing (I'm not usre what the AIMS policy on AI usage is).}
 
-\tommy{I'll try to get suggestions from AI for the grammar and the phrasing As for AIMS policy , i think it should be fine as long as I don't copy the output directly into the file and use my own explanations and ideas.}
+\tommy{I'll try to get suggestions from AI for the grammar and the phrasing As for AIMS policy, i think it should be fine as long as I don't copy the output directly into the file and use my own explanations and ideas.}
 
 \section{Classical Modular form}
 \subsection{modular form}
@@ -29,14 +29,14 @@
 \tommy{fixed}
 
 \begin{defn}
-    Let $\Gamma' < SL_2(\mathbb{Z})$ , a modular form of weight $k$ is a holomorphic function $f : \mathbb{H} \to \mathbb{C}$ , where $\mathbb{H}=\{z\in \mathbb{C}|\mathcal{I}m(z)>0\}$ , such that $f\left( \begin{pmatrix}
+    Let $\Gamma' < SL_2(\mathbb{Z})$, a modular form of weight $k$ is a holomorphic function $f : \mathbb{H} \to \mathbb{C}$, where $\mathbb{H}=\{z\in \mathbb{C}|\mathcal{I}m(z)>0\}$, such that $f\left( \begin{pmatrix}
         a & b\\ c & d
-    \end{pmatrix}\cdot z  \right)= (cz +d)^kf(z)$ , where $\begin{pmatrix}
+    \end{pmatrix}\cdot z  \right)= (cz +d)^kf(z)$, where $\begin{pmatrix}
         a & b\\ c & d
     \end{pmatrix}$ $\in \Gamma'$ and $\begin{pmatrix}
         a & b\\ c & d
     \end{pmatrix}\cdot z= \dfrac{az+b}{cz+d}$ 
-    that action is called the Möbius transformation and $f$ is also holomorophic at all cusps
+    that action is called the Möbius transformation and $f$ is also holomorphic at all cusps
 \end{defn}
 \begin{rem}
     An intuitive way to see the Möbius transformation is to  see it as the normalized action of a matrix on the projective line $\mathbb{P}^1(\mathbb{C})$ (definition \ref{def:projetcive_line}):
@@ -58,15 +58,15 @@
 
 
 \section{Drinfeld setting}
-In Drinfeld setting we are working over the function field $\mathbb{F}_q(T)$ (as analogue to $\mathbb{Q}$) for some prime power $q$ ,therefore we are working on a field of positive characteristic and it is necessary to build theory similar to the analytic and algebraic structure of $\mathbb{C}$ to define and do computation on Drinfeld upper half plane (analogue to $\mathbb{H})$.
-Before elaborating on what are the Drinfeld modular form and their properties we need to review and construct some tools and structures necessary for their definition .
+In Drinfeld setting, we are working over the function field $\mathbb{F}_q(T)$ (the analogue to $\mathbb{Q}$) for some prime power $q$, Consequently we in a field of positive characteristic and it is necessary to develop analytic and algebraic theory analogous to $\mathbb{C}$ in order to define the Drinfeld upper half plane (analogue to $\mathbb{H})$ and perform computation on it.
+Before elaborating on what are the Drinfeld modular form are and their properties we need to review and construct some tools and structures necessary for their definition .
 
 \subsection*{Review on function fields and formal series}
 \begin{defn}
-    Let $K$ be a field , a function field $F/K$ is a finite extension of $K(\omega_1,...,\omega_n)$ such that the $\omega_i$ are transcendental over $K$ , the maximal cardinality of of subset of algebraically independent element of $F$ over $K$ is called its transcendence degree.
+    Let $K$ be a field, a function field $F/K$ is a finite extension of $K(\omega_1,...,\omega_n)$ such that the $\omega_i$ are transcendental over $K$, the maximal cardinality of subset of algebraically independent elements of $F$ over $K$ is called its transcendence degree.
 \end{defn}
 \begin{exa}
-    For some prime power $q$ ,the fraction field $\mathbb{F}_q(T)$ of the ring of polynomial in $T$ over the field $\mathbb{F}_q$ is a function field
+    For some prime power $q$,the fraction field $\mathbb{F}_q(T)$ of the ring of polynomial in $T$ over the field $\mathbb{F}_q$ is a function field
 \end{exa}
 
 \begin{defn}
@@ -74,15 +74,15 @@ Before elaborating on what are the Drinfeld modular form and their properties we
     
     (i) $K\subsetneq\mathcal{O}\subsetneq F$
 
-    (ii) $\forall x \in F$ , we have $x\in \mathcal{O}$ or $x^{-1}\in\mathcal{O}$
+    (ii) $\forall x \in F$, we have $x\in \mathcal{O}$ or $x^{-1}\in\mathcal{O}$
 \end{defn}
 
 \begin{pro}\label{pro:valuation}
     Let $\mathcal{O}$ be a valuation ring of $F/K$ $\mathcal{O}$ is a local ring of maximal ideal $\frak{p}=\mathcal{O}\setminus \mathcal{O^*}$
 \end{pro}
 \begin{proof}
-    We just have to prove that $\mathcal{O}\setminus \mathcal{O}^*$ is an group since it already has the multiplicative property of an ideal and every ideal is included in that set.
-    Let $x,y \in \mathcal{O}\setminus \mathcal{O}^*$ we have $\frac{x}{y}\in \mathcal{O}$ or $\frac{y}{x}\in \mathcal{O}$ , suppose $\frac{y}{x}\in \mathcal{O}$ we have $x+y = x(1+\frac{y}{x})$ and since $x\in \mathcal{O}\setminus \mathcal{O}^{*}$ and $1+\frac{y}{x} \in \mathcal{O}$ we have $x+y \in \mathcal{O}\setminus \mathcal{O}^{*}$ thus $\frak{p}=\mathcal{O}\setminus\mathcal{O}^{*}$ is the maximal ideal
+    We just have to prove that $\mathcal{O}\setminus \mathcal{O}^*$ is a group since it already has the multiplicative property of an ideal and every ideal is included in that set.
+    Let $x,y \in \mathcal{O}\setminus \mathcal{O}^*$ we have $\frac{x}{y}\in \mathcal{O}$ or $\frac{y}{x}\in \mathcal{O}$, suppose $\frac{y}{x}\in \mathcal{O}$ we have $x+y = x(1+\frac{y}{x})$ and since $x\in \mathcal{O}\setminus \mathcal{O}^{*}$ and $1+\frac{y}{x} \in \mathcal{O}$ we have $x+y \in \mathcal{O}\setminus \mathcal{O}^{*}$ thus $\frak{p}=\mathcal{O}\setminus\mathcal{O}^{*}$ is the maximal ideal
 \end{proof}
 \begin{rem}
     we will call the maximal ideal of a valuation ring its place and denote $\mathcal{O}_{\frak{p}}$ the valuation ring associated to the place $\frak{p}$ 
@@ -91,13 +91,13 @@ Before elaborating on what are the Drinfeld modular form and their properties we
     A discrete valuation ring $\mathcal{O}_\frak{p}$ is a principal ideal domain
 \end{pro}
 \begin{proof}
-    suppose we have an ideal generated by two element : $I=(x,y)$ then we have $\frac{x}{y}\in \mathcal{O}_\frak{p}$ or $\frac{y}{x}\in \mathcal{O}_\frak{p}$ as it is a valuation ring so if we suppose that $\frac{y}{x}\in \mathcal{O}_\frak{p}$ , we have $y=\frac{y}{x}x$ therefore $I=(x)$ so $\mathcal{O}_\frak{p}$ must be principal
+    suppose we have an ideal generated by two elements : $I=(x,y)$ then we have $\frac{x}{y}\in \mathcal{O}_\frak{p}$ or $\frac{y}{x}\in \mathcal{O}_\frak{p}$ as it is a valuation ring so if we suppose that $\frac{y}{x}\in \mathcal{O}_\frak{p}$, we have $y=\frac{y}{x}x$ therefore $I=(x)$ so $\mathcal{O}_\frak{p}$ must be principal
 \end{proof}
 \begin{rem}
-    For the maximal ideal $\frak{p}$ of a valuation ring $\mathcal{O}_\frak{p}$ we call $\pi \in \mathcal{O}_\frak{p}$ the uniformizer such that $(\pi)=\frak{p}$.  
+    For the maximal ideal $\frak{p}$ of a valuation ring $\mathcal{O}_\frak{p}$ we call $\pi \in \mathcal{O}_\frak{p}$ a uniformizer such that $(\pi)=\frak{p}$.  
 \end{rem}
 \begin{defn}
-    Let $R$ be a ring , a discrete valuation of a ring is a map $v_\frak{p}:R\to \mathbb{Z} \cup \infty$ such that :
+    Let $R$ be a ring, a discrete valuation of a ring is a map $v_\frak{p}:R\to \mathbb{Z} \cup \infty$ such that :
 
     (i) $v_{\frak{p}}(xy)=v_{\frak{p}}(x)+v_{\frak{p}}(y)$
     
@@ -111,12 +111,12 @@ Before elaborating on what are the Drinfeld modular form and their properties we
 \end{rem}
 
 \begin{defn}\label{def:projetcive_line}
-    Let $K$ be a field , the projective line $\mathbb{P}^1(K)$ over $K$ is defined as the quotient set $({K\setminus \{0\}})^2/\sim$ where $(x_1,y_1)\sim (x_2,y_2)$ if there exists a $k\in K$ such that $(x_1,y_1)=k(x_2,y_2)$ (homogeneous coordinate , we use $(x:y)$ in general as notation to not get confused with the element of $K^2$. In some way two points of the projective line are the same if they are part of the same line that passes through the origin so the point can be viewed as lines in $K^2$.
-    the homogeneous coordinate $(x:y)$ can be "normalised" by scaling the last coordinate as one : $(x:y)=y(\frac{x}{y}:1)=(\frac{x}{y}:1)$ ,if we embedded ourself in $K^2$ this can intuitively seen as "projecting" the point which are line passing through the origin , to the intersection of those line with the line defined as $\{(x,y)\in K^2|y=1\}$ 
+    Let $K$ be a field, the projective line $\mathbb{P}^1(K)$ over $K$ is defined as the quotient set ${K^2\setminus \{(0,0)\}}/\sim$ where $(x_1,y_1)\sim (x_2,y_2)$ if there exists a $k\in K$ such that $(x_1,y_1)=k(x_2,y_2)$ (homogeneous coordinate, we use $(x:y)$ in general as notation to not get confused with the elements of $K^2$. In some way two points of the projective line are the same if they are part of the same line that passes through the origin so the points can be viewed as lines in $K^2$.
+    the homogeneous coordinate $(x:y)$ can be "normalised" by scaling the last coordinate as one :for $y\neq 0$ ,  $(x:y)=y(\frac{x}{y}:1)=(\frac{x}{y}:1)$ ,for $y=0$ $(y:0)=(1:0)$ is called the point at infinity, if we embed ourselves in $K^2$ this can intuitively be seen as "projecting" the point which are line passing through the origin, to the intersection of those line with the line defined as $\{(x,y)\in K^2|y=1\}$ 
 \end{defn}
 
 \begin{rem}
-    Since a place is generated by only one element , we can associate a place to  a polynomial or inverse of polynomial in T in particular we can associate a place to the zero of such polynomial which lies in $\mathbb{F}_q\cup\infty=\mathbb{P}^1(\mathbb{F}_q)$ (the projective line ).
+    Since a place is generated by only one element, we can associate a place to  a polynomial or inverse of polynomial in $T$ in particular we can associate a place to the zero of such polynomial which lies in $\mathbb{F}_q\cup\infty=\mathbb{P}^1(\mathbb{F}_q)$ (the projective line ).
     In that context we say that $\mathbb{F}_q(T)$ is the field of functions over the projective line $\mathbb{F}_q\cup\infty=\mathbb{P}^1(\mathbb{F}_q)$ .
 \end{rem}
 \begin{rem}
@@ -126,29 +126,29 @@ Before elaborating on what are the Drinfeld modular form and their properties we
     Let $f$ be a formal series such that $f$ is $\mathbb{F}_q$-linear as a map. then $f=\sum\limits_{i\geq 0}a_iX^{q^i}$ where $q=p^n$ and $p$ prime .
 \end{pro}
 \begin{proof}
-    we have $f(X+Y)=f(X)+f(Y)$ ,so $f=\sum\limits_{i\geq 0}a_i(X+Y)^{k_i}=\sum\limits_{i\geq 0}a_i(X)^{k_i}+\sum\limits_{i\geq 0}a_i(Y)^{k_i}$ such that $a_i\neq 0$ from that , we have that $(X+Y)^{k_i}=X^{k_i}+Y^{k_i}$ since the monomial of degree $k_i$ can only come from $(X+Y)^{k_i}$
-    therefore $\binom{k_i}{j}=0$ for $j\neq i,0$ therefore we have $k_i=0$ hence $k_i=pr_1$ hence $(X+Y)^{pr_1}=(X^p+Y^p)^r_1$ by doing the same reasoning , we get $p^2r_2=k_i$ and  by repeating the same reasoning again , at the end we get $p^m=k_i$
+    we have $f(X+Y)=f(X)+f(Y)$,so $f=\sum\limits_{i\geq 0}a_i(X+Y)^{k_i}=\sum\limits_{i\geq 0}a_i(X)^{k_i}+\sum\limits_{i\geq 0}a_i(Y)^{k_i}$ such that $a_i\neq 0$ from that, we have that $(X+Y)^{k_i}=X^{k_i}+Y^{k_i}$ since the monomial of degree $k_i$ can only come from $(X+Y)^{k_i}$
+    therefore $\binom{k_i}{j}=0$ for $j\neq i,0$ therefore we have $k_i=0$ hence $k_i=pr_1$ hence $(X+Y)^{pr_1}=(X^p+Y^p)^r_1$ by doing the same reasoning, we get $p^2r_2=k_i$ and  by repeating the same reasoning again, at the end we get $p^m=k_i$
 
-    and now since $f$ is $\mathbb{F}_q$ linera , we get $\lambda X^{p^m}=\lambda^{p^m}X^{p^m}$ for $\lambda \in \mathbb{F}_q$ so $\lambda$ is a root of $P=X^{p^m}-X$ so from finite field extension theory we get $\mathbb{F}_q=\mathbb{F}_{p^{n}}\subset \mathbb{F}_{p^m}$ and in particular $n|m$ this $k_i$ is of the form $p^{nt}=q^t$ proving the proposition .    
+    and now since $f$ is $\mathbb{F}_q$ linear, we get $\lambda X^{p^m}=\lambda^{p^m}X^{p^m}$ for $\lambda \in \mathbb{F}_q$ so $\lambda$ is a root of $P=X^{p^m}-X$ so from finite field extension theory we get $\mathbb{F}_q=\mathbb{F}_{p^{n}}\subset \mathbb{F}_{p^m}$ and in particular $n|m$ this $k_i$ is of the form $p^{nt}=q^t$ proving the proposition .    
 \end{proof}
 \begin{rem}
-    The field extension theory result used in the proof of the above proposition is an elementary result in Finite field extension theory , the argument of the proof use uniqueness of root of polynomial in algebraic closure for the inclusion $\mathbb{F}_{p^{n}}\subset \mathbb{F}_{p^m}$ and field extension being vector space over the base field for $m|n$ , from more details of the proof we strongly advise the reader to consult \cite{LidlNiederreiter1997}
+    The field extension theory result used in the proof of the above proposition is an elementary result in Finite field extension theory, the argument of the proof uses uniqueness of root of polynomial in algebraic closure for the inclusion $\mathbb{F}_{p^{n}}\subset \mathbb{F}_{p^m}$ and field extension being vector space over the base field for $m|n$, for more details of the proof we strongly advise the reader to consult \cite{LidlNiederreiter1997}
 \end{rem}
 \begin{comment}
 \begin{pro}
     We have $\prod\limits_{\substack{a\in A \\\deg(a)\leq n}}(a-X)=\sum\limits_{i=0}^{n+1}\ d_iX^{q^i}$
 \end{pro}
 \begin{proof}
-    by induction,Let us pose $P_n(X)=\prod\limits_{\deg(a)\leq n}(a-X)$ , 
+    by induction,Let us pose $P_n(X)=\prod\limits_{\deg(a)\leq n}(a-X)$, 
     
     we have 
-    $P_0(X)=\prod\limits_{\deg(a)\leq 0}(a-X)=\prod\limits_{a\in\mathbb{F}_q}(a-X)$ , since the roots of this polynomial all verify $a^q-a=0$ they are all roots of the polynomial $X^q-X$ therefore $P_0|X^q-X$ and since they have the same degree , we have $P_0=X^q-X$
+    $P_0(X)=\prod\limits_{\deg(a)\leq 0}(a-X)=\prod\limits_{a\in\mathbb{F}_q}(a-X)$, since the roots of this polynomial all verify $a^q-a=0$ they are all roots of the polynomial $X^q-X$ therefore $P_0|X^q-X$ and since they have the same degree, we have $P_0=X^q-X$
 
-    now suppose $P_{n-1}(X)=\prod\limits_{\substack{a\in A \\\deg(a)\leq n-1}}(a-X)=\sum\limits_{i=0}^{n-1}\ d_iX^{q^i}$ ,
+    now suppose $P_{n-1}(X)=\prod\limits_{\substack{a\in A \\\deg(a)\leq n-1}}(a-X)=\sum\limits_{i=0}^{n-1}\ d_iX^{q^i}$,
     
     we have  $P_{n}(X)=\prod\limits_{\substack{a\in A \\\deg(a)\leq n\\}}(a-X)=\prod\limits_{c\in\mathbb{F}_q}\prod\limits_{\substack{a\in A \\\deg(b)\leq {n-1}}}(cT^{n}+b-X)$ 
     
-    and since $\prod\limits_{\substack{a\in A \\\deg(b)\leq {n-1}}}(cT^n+b-X)=P_{n-1}(X-cT^n)$ ,
+    and since $\prod\limits_{\substack{a\in A \\\deg(b)\leq {n-1}}}(cT^n+b-X)=P_{n-1}(X-cT^n)$,
     
     we have $P_n(X)=\prod\limits_{c\in\mathbb{F}_q}P_{n-1}(X-cT^n)$ and by our induction hypothesis we have the power of $X$ in $P_{n-1}$ are of the form $q^i$ so $P_{n-1}$ is $\mathbb{F_q}$ linear so $P_{n-1}(X-cT^n)=P_{n-1}(X)-cP_{n-1}(T^{n})$ then we have
 
@@ -171,12 +171,12 @@ Before elaborating on what are the Drinfeld modular form and their properties we
 \end{comment}
 
 \begin{pro}\label{pro:formal_inverse}
-    Let $f(X)$ be formal series over some field $\mathbb{F}$ , if $f(0)=0$ and $f'(0)\neq 0 $  then there exists a formal series $g(X)\in \mathbb{F}[[X]]$ such that $g(f(X))=f(g(X))=X$ (i.e $g$ in the inverse of $f$
+    Let $f(X)$ be formal series over some field $\mathbb{F}$, if $f(0)=0$ and $f'(0)\neq 0 $  then there exists a formal series $g(X)\in \mathbb{F}[[X]]$ such that $g(f(X))=f(g(X))=X$ (i.e $g$ is the inverse of $f$
 \end{pro}
 \begin{proof}
-since $f(0)=0\neq f'(0)$ , we have :
-$f(X)=\sum\limits_{n\geq1} a_nX^n$ (we can assume wlog that $a_1=1$)
-Now let us construct the inverse $g(X)$ such that $g(f(X))=X$ , if we pose $g(X)=\sum\limits_{n\geq1} b_nX^n$ , we have  :
+since $f(0)=0\neq f'(0)$, we have :
+$f(X)=\sum\limits_{n\geq1} a_nX^n$ (we can assume without loss of generality that $a_1=1$)
+Now let us construct the inverse $g(X)$ such that $g(f(X))=X$, if we pose $g(X)=\sum\limits_{n\geq1} b_nX^n$, we have  :
 
 $f(g(X))= g(X) + a_2g(X)^2+...+a_ng(X)^n+...=X$
 
@@ -201,20 +201,15 @@ $g(f(X))=f(g(X))$ is immediate by composition law .
 \begin{proof}
 
 
-For (i) ,first we can assume that $l<q-1$ since $l$ can be written as $(q-1)l'+l_0$ by euclidean division and we will get $s^{l}=s^{l_0}$ 
+For (i),first we can assume that $l<q-1$ since $l$ can be written as $(q-1)l'+l_0$ by euclidean division and we will get $s^{l}=s^{l_0}$ 
 
-Now supoose $q-1 \nmid l$ then $l$ can be written as $l=rd$ where $\gcd(r,q-1)=1$ , since $\mathbb{F}_q^*$ is a cyclic group , there is a $g\in \mathbb{F}_q$ such that for all $s\in \mathbb{F}_q$ and $g^l\neq 1$, there is a $i\in\mathbb{N}_0$ such that $s=g^i$ so $\sum\limits_{s\in \mathbb{F}_q}s^{l}=\sum\limits_{i=0}^{q-2}(g^{l})^i=\frac{1-g^{l(q-1)}}{1-g^l}=\frac{1-1}{1-g^l}=0$
+Now suppose $q-1 \nmid l$ then $l$ can be written as $l=rd$ where $\gcd(r,q-1)=1$, since $\mathbb{F}_q^*$ is a cyclic group, there is a $g\in \mathbb{F}_q$ such that for all $s\in \mathbb{F}_q$ and $g^l\neq 1$, there is a $i\in\mathbb{N}_0$ such that $s=g^i$ so $\sum\limits_{s\in \mathbb{F}_q}s^{l}=\sum\limits_{i=0}^{q-2}(g^{l})^i=\frac{1-g^{l(q-1)}}{1-g^l}=\frac{1-1}{1-g^l}=0$
 
-Now suppose $q-1|l$ , we have $l=0$ , and $\sum\limits_{i=0}^{q-2}=1+...+1=-1$ ($q-1$ times the sum of $1$)
+Now suppose $q-1|l$, we have $l=0$, and $\sum\limits_{i=0}^{q-2}=1+...+1=-1$ ($q-1$ times the sum of $1$) Proving (i)
 
-  Proving (i)
-
-  For (ii)
-
-  $\prod\limits_{\substack{c\in \mathbb{F}^*_q\\c\neq s}}\left( X-cY \right)=\frac{\prod\limits_{\substack{c\in \mathbb{F}_q}}\left( X-cY \right)}{X(X-sY)}$
-
-  but we know that $\prod\limits_{\substack{c\in \mathbb{F}_q^*}}\left( X-cY \right)=Y^q\prod\limits_{\substack{c\in \mathbb{F}_q^*}}\left( \frac{X}{Y}-c \right)=Y^q\left( \frac{X^q}{Y^q}-\frac{X}{Y}\right)=X^q-XY^{q-1}=X(X^{q-1}-Y^{q-1})$
-
+  For (ii) ,$\prod\limits_{\substack{c\in \mathbb{F}^*_q\\c\neq s}}\left( X-cY \right)=\frac{\prod\limits_{\substack{c\in \mathbb{F}_q}}\left( X-cY \right)}{X(X-sY)}$ but  we know that : 
+  $\prod\limits_{\substack{c\in \mathbb{F}_q^*}}\left( X-cY \right)=Y^q\prod\limits_{\substack{c\in \mathbb{F}_q^*}}\left( \frac{X}{Y}-c \right)=Y^q\left( \frac{X^q}{Y^q}-\frac{X}{Y}\right)=X^q-XY^{q-1}=X(X^{q-1}-Y^{q-1})$ 
+  
   so $\prod\limits_{\substack{c\in \mathbb{F}_q^*}}\left( X-cY \right)=X(X^{q-1}-(sY)^{q-1})=X(X-sY)\sum\limits_{i=0}^{q-2}(s)^{i}Y^iX^{q-2-i}$
 hence
 
