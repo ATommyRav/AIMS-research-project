@@ -1,6 +1,5 @@
 \chapter{Rigid analytic geometry and construction of Drinfeld upper half plane}
-Most of the rigid analytic geometry notions needed for the core computation and proof in this thesis are in the non-Archimedian field analysis section but we still need the rigid analytic geometry section to formally define and construct the geometric object we will work on and ensure that our theory is coherent .While we  will not give most of the proof for the general rigid analytic geometry and the Newton's polygon Theorem,we will reference them.
-
+The core analytic arguments of this thesis need for the result in Chaprter 4 rely on non-Archimedean analysis (Section 2.1). The present section supplies only the minimal rigid-analytic language needed to define the Drinfeld upper half-plane and to make the subsequent constructions coherent; proofs of the general theory are omitted and standard references are given instead
 \section{Non-Archimedian analysis}
 In this section . We will build a metric and a structure on $\mathbb{F}_q(T)$, which will allow us later to define concept analogue to holomorphicity/series in $\mathbb{C}$
 
@@ -15,9 +14,11 @@ In this section . We will build a metric and a structure on $\mathbb{F}_q(T)$, w
     We have $|x+y|\leq \max(|x|,|y|)=|y|$, we also have that $|y|=|y+x-x|\leq \max(|x+y|,|-x|)= \max(|x+y|,|x|)$ and since $|x|<|y|$ we cannot have $|y|\leq|x|$ so $|y|\leq|x+y|$ hence the equality $|x+y|=|y|$
     thus $|x+y|=\max(|x|,|y|)$
 \end{proof}
-\begin{exa}
+\begin{comment}
+    \begin{exa}
     $|.|_p=|.|_\frak{p}$ defined as $|a|_\frak{p}=p^{-v_p(a)}$ over a number field $K$ (like $\mathbb{Q}$ for example) for some prime ideals $\frak{p}=(p)$ of $\mathcal{O}_K$ the ring of integers of $K$ (for example $\mathbb{Z})$ defines an ultrametric norm .
 \end{exa}
+\end{comment}
 \begin{exa}\label{exa:infinity}
     $|.|_\infty$ defined as $|\frac{P}{Q}|_\infty=q^{-(\deg(Q)-\deg(P))}$ for some power of a prime $q$ and $P,Q\in\mathbb{F}_q[T]$ is an ultrametric norm on $\mathbb{F}_q(T)$
 \end{exa}
@@ -43,7 +44,7 @@ Let $K$ be a field endowed with a non-Archimedian valuation $v$ and $f\in K[X]$ 
 
     (ii) $\sum\limits_i \lambda_i=n$ ;
 
-    (iii) if $\alpha$ is a root of $f$ then $v(\alpha)\in\{ \mu_1, ...,\mu_r \}$ 
+    (iii) if $\alpha$ is a root of $f$ then $v(\alpha)\in\{ -\mu_1, ...,-\mu_r \}$ 
 
     (iv) for every $i$ the number of roots whose valuation is equal to $-\mu_i$ is at most $\lambda_i$ with equality if $f$ split into the product of linear factor over $K$
 \end{thm}
@@ -62,57 +63,71 @@ Let $K$ be a field endowed with a non-Archimedian valuation $v$ and $f\in K[X]$ 
 \end{comment}
 
 \section{Rigid analytic geometry}
-In this section, we will try make the definition as simple and intuitive as possible, but for a more precised and general definition, we strongly advise the reader to look in the document
+In this section, we will try make the definition as simple and intuitive as possible, but for a more precised and general definition, we strongly advise the reader to look in the document \cite{bgr1984}
 \begin{defn}
     A Tate algebra $T$ over some algebraically closed field $\bar{K}$ is denoted as $\bar{K}<X_1,...,X_n>=\{\sum\limits_{i\in \mathbb{N}^n}a_iX^i|a_i\in \bar{K} \,, |a_i| \to 0\} $ where $X^{(i_1,..i_n)}:=\prod\limits_{j=1}^n X_j^{i_j}$      
     The Tate algebra for the disk$D(0,r)$ is defined as $T_r=\{\sum\limits_{i\in \mathbb{Z}^n}a_iX^i|a_i\in \bar{K} \,, |a_ix^i| \to 0 \, \forall x \in D(0,r)\} $
 \end{defn}
-
+\begin{comment}
 \begin{rem}
     Just like for complex-valued function are said to be holomorphic/analytic at a point if they can be written as a convergent power series in some neighborhood of that point .A function over a rigid analytic space are said to be holomorphic at a point if they are elements of some quotient of a Tate algebra, in other words, if they can be written as power series in some neighborhood of that point .
 \end{rem}
-
+\end{comment}
 
 
 \begin{defn}
-    A K-algebra $A$ is called affinoid if there is a surjective morphism of K=algebra from a Tate algebra $T_n$ into $A$, in other words an affinoid is a quotient of a Tate algebra
+    A K-algebra $A$ is called affinoid if there is a surjective morphism of $K$-algebra from a Tate algebra $T_n$ into $A$, in other words an affinoid is a quotient of a Tate algebra
 \end{defn}
 \begin{defn}
-    An affinoid space $X$ is the spaces of maximal ideals of an Affinoid Algebra $A$ which means $X=Sp_m(A)$ 
+    An affinoid space $X$ is the spaces of maximal ideals of an Affinoid Algebra $A$ ($X=Sp_m(A)$ )
 \end{defn}
 
 \begin{rem}
-    As a subset of prime ideals, just like in classical algebraic geometry, $X$ can be endowed with the Zariski topology where the "functions" are elements of $A$ (so the "analytic function") and for $(X_i-a_i,...,X_n-a_n) \in X$,that we will associate with $a=(a_1,...,a_n)$, $f$ evaluated at $a$ ($f(a)$) is the class of $f$ ($\bar{f}$)  in the residue field $A/(a)$ and the closed subset of the topology are defined as the set of zeros of a set of analytic functions which means that they are of the form $\{a\in X | \exists f_1,...,f_m   \,, \forall i \in \{1,...,m\} \,,  f_i(a)=0\}$ . In this thesis the only use of Grothendieck topology will be to define What kind of space the the Drinfeld upper half plane is and to define 
+    As a subset of prime ideals, just like in classical algebraic geometry, $X$ can be endowed with the Zariski topology where the "functions" are elements of $A$ (so the "analytic function") and for $(X_i-a_i,...,X_n-a_n) \in X$,that we will associate with $a=(a_1,...,a_n)$, $f$ evaluated at $a$ ($f(a)$) is the class of $f$ ($\bar{f}$)  in the residue field $A/(a)$ and the closed subset of the topology are defined as the set of zeros of a set of analytic functions which means that they are of the form $\{a\in X | \exists f_1,...,f_m   \,, \forall i \in \{1,...,m\} \,,  f_i(a)=0\}$ . %In this thesis the only use of Grothendieck topology will be to define What kind of space the the Drinfeld upper half plane is and to define 
 \end{rem}
+
+\begin{defn}
+The supremum norm is defined as $||f||_{\sup}=\sup\limits_{x\in X}|f(x)|$
+\end{defn}
 
 \begin{defn}
     The Gauss norm on $T_n$ is defined by $||f||=\sup\{|a_i| | \forall a_i \in \{\text{coefficients of f}\}\}$
     The Gauss norm on an affinoid algebra is defined the same way.
 \end{defn}
 
-\begin{defn}The supremum norm is defined as $||f||_{\sup}=\sup\limits_{x\in X}|f(x)|$
+
+
+
+\begin{defn}
+    An Subset $U \subset Sp(A)$ is called an affinoind subomain if there exists an injective morphism of affinoid $K$-space $i:S_p(A_U)\to Sp(A)$ such that $i(Sp(A_U))=U$ and for every morphism of affinoid $k$-spaces $f:Y\to X$ with $f(Y) \subset U$ , there exist a unique $f': Y\to X'$ such that $i \circ f'$ 
+\end{defn}
+\begin{defn}
+    An open subset $U\subset X$ is called admissible if there exist a covering $\cup_{i}U_i=U$ by affinoid subdomains such that for all morphism $\varphi:Y \to X$ of affinoid $K$-spaces such that the covering $(\varphi^{-1}(U_i)_i)$ of $Y$ admit a refinement by finite affinoid subdomains . A falimiy of admissible subset of $X$ is called admissible covering if $\cup_i U_i=U$ and for any morphisms of affinoid spaces $\varphi : Y\to X $ with $\varphi(Y) \subset U$ the covering $\varphi^{-1}(U_i)$ of $Y$ admits a refinement by finitely many affinoid subdomains.
 \end{defn}
 \begin{pro}\label{pro:banach_tate}
-    \cite[(corollary   chapter 5)]{BGR84} $T_n$ is a Banach algebra satisfying the maximum modulus principle and the Gauss norm $||.||$ and the supremum norm $||.||_{\sup}$ coincide  on $T_n$
+    \cite[(corollary   chapter 5)]{BGR84} $T_n$ is a Banach algebra %satisfying the maximum modulus principle and the Gauss norm $||.||$ and the supremum norm $||.||_{\sup}$ coincide  on $T_n$
 \end{pro}
+
 \liam{math mode for $f$}
 
 \tommy{fixed}
-
+\begin{comment}
+    
 \begin{pro}\label{pro:Riemann_extension_theorem}
 (Riemann extension theorem \cite{Cherry2009}(proposistion 2.2.7))
-    If $f$ is analytic on $\mathcal{A}(c,\infty)=\{z:|z|>c\}$ (so $\Omega_c$ in our case) and the set $\{|f|_r:r\geq r_1\}$ is bounded in $\mathcal{A}$ ($\Omega$ in Our case) then f is analytic at infinity
+    If $f$ is analytic on $\mathcal{A}(c,\infty)=\{z:|z|>c\}$ and the set $\{|f|_r:r\geq r_1\}$ is bounded on $\mathcal{A}$ then f is analytic at infinity
 \end{pro}
+\end{comment}
 
 
-\section{Construction of Drinfeld upper-half plane}
+\section{Analysis on Drinfeld upper-half plane}
 
-To define the Drinfeld upper half plane , we have to use some notion of function field arithmetic.
-Let $F$ be a function field over $\mathbb{F}_q$, which is a finite extension of a transcendental extension of $\mathbb{F}_q$, (for example the field $K=\mathbb{F}_q(T)$ is a function field over $\mathbb{F}_q$). Let $v_\infty$ be a valuation of $\mathbb{F}_q(T)$ such that $v_\infty\left(\frac{f}{g}\right)=\deg(g)-\deg(f)$ and $|.|_\infty$ be the associated norm defined in example  \ref{exa:infinity} .Denote $\mathcal{O}_{\infty}$ the valuation ring associated with $v_\infty$ (i.e $\{x \in\mathbb{F}_q(T)|(v_{\infty}(x)\geq 0)\Leftrightarrow(|x|_{\infty}\leq1)\}$). Let $\pi$ be a uniformizer (i.e $v_{\infty}(\pi)=1$, for example $\pi = T^{-1}$) and denote $\frak{m}_{\infty}=(\pi)=\{x \in\mathbb{F}_q(T)|(v_{\infty}(x)> 0)\Leftrightarrow(|x|_{\infty}<1)\}$ the place at infinity (i.e the maximal ideal of $\mathcal{O}_{\infty}$). We can associate the valuation with its corresponding place and intuitively directly call the place $\infty$.
+The Drinfeld upper half plane is constructed using object from function field arithmetic.
+Let $K$ be a rational function field over $\mathbb{F}_q$ , in our case $K=\mathbb{F}_q(T)$. Let $v_\infty$ be a valuation of $\mathbb{F}_q(T)$ such that $v_\infty\left(\frac{f}{g}\right)=\deg(g)-\deg(f)$ and $|.|_\infty$ be the associated norm defined in example  \ref{exa:infinity} .Denote $\mathcal{O}_{\infty}$ the valuation ring associated with $v_\infty$ (i.e $\{x \in\mathbb{F}_q(T)|(v_{\infty}(x)\geq 0)\Leftrightarrow(|x|_{\infty}\leq1)\}$). Let $\pi$ be a uniformizer (i.e $v_{\infty}(\pi)=1$, for example $\pi = T^{-1}$) and denote $\frak{m}_{\infty}=(\pi)=\{x \in\mathbb{F}_q(T)|(v_{\infty}(x)> 0)\Leftrightarrow(|x|_{\infty}<1)\}$ the place at infinity (i.e the maximal ideal of $\mathcal{O}_{\infty}$). We can associate the valuation with its corresponding place and intuitively directly call the place $\infty$.
 We can now evaluate functions of $\mathbb{F}_q(T)$ at "infinity" :$\infty$ by defining for $x \in \mathbb{F}_q(T)$, $x(\infty)$ to be the value of $x$ in the residue field $\frac{\mathcal{O}_{\infty}}{\frak{m_{\infty}}}$ if $x \in \mathcal{O_{\infty}}$ and $x(\infty)=\infty$ otherwise.
-We can intuitively see and define the elements which are "regular away from infinity" (i.e don't blow up except at infinity ) that ring is $A=\mathbb{F}_q[T]$ if $K=\mathbb{F}_q(T)$,$A$ will the be analogue to $\mathbb{Z}$.
+We can intuitively see and define the elements which are "regular away from infinity" (i.e don't blow up except at infinity ) ,for $K=\mathbb{F}_q(T)$ ,that ring is $A=\mathbb{F}_q[T]$ ,$A$ will the be analogue to $\mathbb{Z}$.
 Now we want to define something equivalent to $\mathbb{C}$ in function field setting to get a complete algebraically closed field, which means, we need to complete $K=\mathbb{F}_q(T)$ with respect to $|.|_\infty$ let that completion be $K_\infty$ which is $\mathbb{F}_q((\pi))=\{\sum\limits_{k=n}^{\infty}a_k\pi^k \mid a_k\in\mathbb{F}_q,n\in\mathbb{Z}\}$ the field of Laurent series in $\pi$ if $K=\mathbb{F}_q(T)$ (analogue to $\mathbb{R}$) and denote $C_{\infty}$ the completion of an algebraic closure of $K_\infty$, ($C_{\infty}$ is analogue to $\mathbb{C}$.
-Now the Drinfeld upper half plane is $\Omega=C_\infty-K_\infty$.
+Now the Drinfeld upper half plane is defined as $\Omega=\mathbb{C}_\infty-K_\infty$ and equivalentely as $\Omega=\mathbb{P}^1(\mathbb{C}_\infty)\setminus \mathbb{P}^1(\mathbb{K}_\infty)$
 \begin{rem}
     From now on our function field will be $\mathbb{F}_q(T)$ and we will denote $|.|_\infty$ by $|.|$
 \end{rem}
@@ -122,26 +137,28 @@ As we saw before we can evaluate functions at the place $\infty$ and we can have
 \end{rem}
 
 \begin{defn}
-    Let $s\in \Omega$, $s$ is said to be a cusp if there is $\gamma\in \operatorname{GL}(2,A)$ such that $s=\gamma\cdot\infty$ .
+    Let $s\in \mathbb{C}_\infty \cup\{\infty\}=\mathbb{P}^{1}(\mathbb{C}_\infty)$, $s$ is said to be a cusp if there is $\gamma\in \operatorname{GL}(2,A)$ such that $s=\gamma\cdot\infty$ equivalently $s\in \mathbb{P}^1(K)$
 \end{defn}
 \begin{defn}
-    Let $\Gamma \subset \operatorname{GL}(2,A)$ an congruence subgroup, a modular curve for $\Gamma$ is defined as $X(\Gamma)=\Gamma/\Omega$
+    Let $\Gamma \subset \operatorname{GL}(2,A)$ an congruence subgroup, a modular curve for $\Gamma$ is defined as $X(\Gamma)=\Gamma/\Omega$ , the compactification of $\bar X(\Gamma)= \Gamma / (\Omega \cup \mathbb{P}^{1}(K)) $
 \end{defn}
 
 \begin{exa}
     for $\Gamma(\frak{n})$ the principal congruence subgroup and $\Gamma_0(\frak{n})$ the hecke congruence subgroup, we denote respectively by $X(\frak{n})$ and $X_0(\frak{n)}$ the congruence subgroup.
 \end{exa}
-
-\begin{pro}\label{pro:bounded_subconverge}
+\begin{comment}
+    \begin{pro}\label{pro:bounded_subconverge}
     Let $(u_n)_n$ be a bounded sequence in $K_\infty$ then $(u_n)_n$ has a convergent subsequence
 \end{pro}
 \begin{proof}
-    since $(u_n)_n\subset K_\infty$ is bounded then there is a $k_0$ such that $u_n=\sum\limits_{k=k_0}^\infty w_{n,k}(\pi)^k$ where $\pi$ is the uniformizer of the place of $\mathcal{O}_\infty$ for example $\pi=\frac{1}{T}$ and $w_{n,k}\in \mathbb{F}_q$, so each $(w_{n,k})_n$ are subsequence of $\mathbb{F}_q$ which is finite so for any adherent value $v_0$ of $w_{n,k_0}$ there are infinitely many subsequence $u_{n_0}=\sum\limits_{k=k_0}^\infty w_{n_0,k}(\pi)^k$ such that $w_{n_{(0)},k_0}=v_0$ now if we take $(u_{n_0,k})_{n_0}$ we get that the $k_0$ coefficient of each element of the sequence is constant and if apply the same construction we did for the $k_0$ coefficient of $(u_{n,k})_n$ to the $k_0+1$ coefficient of $(u_{n_0,k})_n$ we get  subsequence of $(u_{n,k})_n$ where the $k_0$ and $k_0+1$ coefficient of each element of the subsequence are constant by doing the same reasoning we can construct subsequence of $(u_{n,k})_n$ whose coefficient stabilize one after another hence that sequence admits a convergent subsequence.
+    since $(u_n)_n\subset K_\infty$ is bounded then there is a $k_0$ such that $u_n=\sum\limits_{k=k_0}^\infty \omega_{n,k}(\pi)^k$ where $\pi$ is the uniformizer of the place of $\mathcal{O}_\infty$ for example $\pi=\frac{1}{T}$ and $\omega_{n,k}\in \mathbb{F}_q$, so each $(\omega_{n,k})_n$ are subsequence of $\mathbb{F}_q$ which is finite so for any adherent value $v_0$ of $\omega_{n,k_0}$ there are infinitely many subsequence $u_{n_0}=\sum\limits_{k=k_0}^\infty \omega_{n_0,k}(\pi)^k$ such that $\omega_{n_{(0)},k_0}=v_0$ now if we take $(u_{n_0,k})_{n_0}$ we get that the $k_0$ coefficient of each element of the sequence is constant and if apply the same construction we did for the $k_0$ coefficient of $(u_{n,k})_n$ to the $k_0+1$ coefficient of $(u_{n_0,k})_n$ we get  subsequence of $(u_{n,k})_n$ where the $k_0$ and $k_0+1$ coefficient of each element of the subsequence are constant by doing the same reasoning we can construct subsequence of $(u_{n,k})_n$ whose coefficient stabilize one after another hence that sequence admits a convergent subsequence.
 \end{proof}
+\end{comment}
+
 \begin{comment}
 
 \begin{lem}
-    Let $\alpha_1,...,\alpha_n\in \bar{\mathbb{F}}_q \subset \mathbb{C_\infty}$ such that the $\alpha_i$ are $\mathbb{F}_q$ linearly independant  then they are $K_\infty$ linearly independant .
+    Let $\alpha_1,...,\alpha_n\in \bar{\mathbb{F}}_q \subset \mathbb{\mathbb{C}_\infty}$ such that the $\alpha_i$ are $\mathbb{F}_q$ linearly independant  then they are $K_\infty$ linearly independant .
 \end{lem}
 \begin{proof}
     Suppose there is $\beta_i=\sum\limits_{k\geq k_0} b_{i,k}(\frac{1}{T})^{k}\in K_\infty$ such that 
@@ -152,9 +169,9 @@ As we saw before we can evaluate functions at the place $\infty$ and we can have
 \end{comment}
 
 
-\begin{lem}\label{lem : norm1}
-    Let $\alpha\in \bar{\mathbb{F}}_q \subset \mathbb{C_\infty}$ such that minimal polynomial of $\alpha$ over $\mathbb{F}_q$ as degree $1<n\in\mathbb{N}$ , then we have , for all $\beta_1,...,\beta_{n-1}$ , $|\sum\limits_{j=0}^{n-1}\beta_j\alpha^j|=\max\limits_{j}(|\beta_j|)$
-\end{lem}
+\begin{thm}\label{thm : norm1}
+    Let $\alpha\in \bar{\mathbb{F}}_q \subset \mathbb{\mathbb{C}_\infty}$ such that minimal polynomial of $\alpha$ over $\mathbb{F}_q$ as degree $1<n\in\mathbb{N}$ , then we have , for all $\beta_1,...,\beta_{n-1}$ , $|\sum\limits_{j=0}^{n-1}\beta_j\alpha^j|=\max\limits_{j}(|\beta_j|)$
+\end{thm}
 \begin{proof}
     Let $\beta_0,...,\beta_{n-1} \in K_\infty $  $\beta_i=\sum\limits_{k\geq k_0} b_{i,k}(\frac{1}{T})^{k}$, and at least one of the $b_{i,k_0}$ is non-zero in other words there is a $i_{k_0}$ such that $|\left( \frac{1}{T} \right)^{k_0}|=|\beta_{i_{k_0}}|\geq|\beta_{j}|$ for $0\leq j \leq n-1$
     we have $
@@ -165,10 +182,75 @@ and since the element of $\bar{\mathbb{F}_q}$ have absolute value one , we havve
 $|\sum\limits_{i=1}^{n}\beta_i\alpha^i|=|\left( \frac{1}{T}\right)^{k_0}|=|\beta_{i_{k_0}}|=\max\limits_{j}|\beta_j|$ 
 
 \end{proof}
+\begin{cor}\label{cor:norm}
+Let $f(z)=\sum\limits_{i\geq=0}\beta_iz^i$ such that $\sup\limits_i{|\beta_i|}=M<\infty$ and attained by finitely many $\beta_i$ then there exist a $\alpha\in \bar{\mathbb{F}}_q$ such that $|f(\alpha)|=M$    
+\end{cor}
+\begin{proof}
+    Let $I=\{i_1,...,i_n\}$ be the set of $i\in \mathbb{N}$ such that $|\beta_i|=M$ set $i_{\max}=\max I$ and take $\alpha \in \bar{\mathbb{F}}$ such that the minimal polynomial of $\alpha$ have degree greater than $i_{\max}$ ,from \ref{thm : norm1} we have $|\sum\limits_{j=1}^{n}\beta_{i_j}\alpha^{i_j}|=M$ and since $|\beta_i|<M$ for $i \notin I$ we get $f(z)=M$
+\end{proof}
+\begin{thm}\label{thm:norm2}
+    Define $\Omega_n=\{z\in \Omega| |z|<q^n\}$ , Suppose $f:\Omega\to \mathbb{C}_\infty$ can be written as a convergent power series on $\Omega_n$ with coefficient in $K_\infty$ then we have $\sup\limits_{z\in\Omega_{n}}|f(z)|=\sup\limits_{i}|a_i|(q^n)^i$
+\end{thm}
+\begin{proof}
+    Let $f(z)=\sum\limits_{i\geq=0}\beta_iz^i$ and pose $g(z)=\sum\limits_{i\geq=0}\beta_i(T^n)^iz^i$
+    we have \newline $\sup\limits_{z\in\Omega_{n}}|f(z)|=\sup\limits_{|z|\leq q^n}|f(z)|=\sup\limits_{|z|\leq q^n}|g(\frac{z}{T^n})|=\sup\limits_{|\frac{z}{T^n}|\leq 1}|g(\frac{z}{T^n})|=\sup\limits_{z\in \Omega_1}|g(\frac{z}{T^n})|=\sup\limits_{i}|a_i(T^n)^i|=\sup\limits_{i}|a_i|(q^n)^i$
+\end{proof}
+\begin{thm}
+     the $K_\infty$-affinoid algebra of regular function on $\Omega_n$ is a Banach algebra and the gauss norm and the supremum norm agree on $\Omega_n$ 
+\end{thm}
 
+
+\begin{proof}
+    Affinoid algebra are know to be banach algebra for the gauss norm which agree with the supremum norm from the previous theorem
+\end{proof}
+
+\begin{rem}
+    In rigid analytic geometry a function $f$ is said to be holomorphic on some rigid space if it is a global section of it's structure sheaf but in our case it is equivalent to $f$ being the uniform limit on of rational function $\mathbb{P}^1(\mathbb{C}_\infty)$ which have no pole in $\Omega$ and as the $\Omega_n$ are addmissible open and together from an admissible covering a sufficient condition is to show that they are unfiorm limit of rational function on every $\Omega_n$
+\end{rem}
+
+\begin{defn}
+    A holomorphic function $f:\Omega\to \mathbb{C}_\infty$ is said to be holomorphic at infinity if it is bounded  near all cusp
+\end{defn}
 \section{Drinfeld period domain}
-The Drinfeld period domain of rank $r\geq 1$ over $K_\infty$ is defined as the set of points $(w_1:...:w_r)\in \mathbb{P}^{-1}(\mathbb{C}_\infty)$ where$w_1,...,w_r$ are $K_\infty$-linearly independent (to normalize the coordinate we can assume that $w_r=1$) in other words $\Omega^{r}:=\{(w_1,...,w_r)^{T}\in\mathbb{C}^{r}_\infty|w_1,...,w_r \,\,\,  K_\infty\text{-linearly independent and $w_r=1$}\}$.
+The Drinfeld period domain of rank $r\geq 1$ over $K_\infty$ is defined as the set of points $(\omega_1:...:\omega_r)\in \mathbb{P}^{-1}(\mathbb{C}_\infty)$ where$\omega_1,...,\omega_r$ are $K_\infty$-linearly independent (to normalize the coordinate we can assume that $\omega_r=1$) in other words $\Omega^{r}:=\{(\omega_1,...,\omega_r)^{T}\in\mathbb{C}^{r}_\infty|\omega_1,...,\omega_r \,\,\,  K_\infty\text{-linearly independent and $\omega_r=1$}\}$.
+\begin{defn}
+    The norm on $\Omega^r$ is defined as For $\omega=(w_1,...,w_r)^{T}\in \Omega^r$ , $|\omega|=\max\limits_{1\leq i\leq r}|w_i|$
+\end{defn}
+\begin{pro}
+    The subset $\Omega^r_n=\{\omega\in \Omega^r| |\omega|\geq q^n\}$ is affinoid subdomain and togerhrer from an admissible covering  
+\end{pro}
+\begin{rem}\cite[remark 1.8]{BBP25}
+    A function $f:\Omega^r\to \mathbb{C}_\infty$ is holomorphic if it is the unform limit of a rational function $f_n:\Omega^r\to \mathbb{C}$ with no poles in $\Omega^r$
+\end{rem}
+\begin{defn}
+    a function $f:\Omega^r\to\mathbb{C}_\infty$ is said to be holomorphic if it is a section of the structural sheaf of $\Omega^r$
+\end{defn}
+\begin{rem}
+    Like in the rank drinfeld upper half case , it is enough to show that $f$ is the uniform limit of rational function on very $\Omega^r_n$
+\end{rem}
+\begin{defn}
+    A Holomorphic $\Gamma_U$-invariant function $f$ on $\Omega^r $ is said to be holomorphic at infinity if the vanishing order of it's expansion at an ananlytic parameter is greater or equal than zero.
+ \end{defn}
+\begin{lem}
+    Every $\omega\in \Omega^r_n$ satisfy $1\leq|\omega|\leq q^n$
+\end{lem}
+\begin{proof}
+    it follows from the defintion of the norm and the fact that $\omega_r=1$
+\end{proof}
+\begin{defn}
+ For $\omega \in \Omega^r$ , we define by \newline$h(\omega)=\frac{1}{|w|}\inf\{|l_H(\omega)|:H \subset \mathbb{P}^{r-1}(\mathbb{C}) \text{ an $\mathbb{F}_q$-rational plan}$ where $l_H$ is the linear form that defines $H$ 
+\end{defn}
+\begin{pro}
+    For $x\in K_\infty$ and $\omega \in \Omega^r_n$ , we have $|x\cdot\omega|\geq|x|q^n$ , by the defintion of $h$ , we have $|x\cdot \omega|=|x||\frac{x}{T^{\log_q x}}\cdot \omega|\geq |x||h(w)|| w|\geq |x|q^n$
+\end{pro}
 
+
+\begin{pro}\label{pro:laurent}\cite[proposition 5.4]{BBP25}
+    For anf $\Gamma_U$-invariant holomorphic function $f:\Omega^r\to \mathbb{C}_\infty$ , there exist a unique sequence of holomorphic function $f_n:\Omega^{r-1}\to \mathbb{C}_\infty$ , such that the series 
+    $\sum\limits_{n\in \mathbb{Z}}f_n(w')\cdot u_{\omega'}(\omega_1)^n$ converge to $f\left(\begin{pmatrix}
+        \omega_1 \\\omega'
+    \end{pmatrix}\right)$ on some neighbourhood of infinity, and uniformly on every affinoid subset thereof
+\end{pro}
 
 
 
