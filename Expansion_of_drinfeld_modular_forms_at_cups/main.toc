@@ -4,21 +4,21 @@
 \contentsline {section}{\numberline {1.2}Classical Modular form}{1}{section.1.2}%
 \contentsline {subsection}{\numberline {1.2.1}modular form}{1}{subsection.1.2.1}%
 \contentsline {section}{\numberline {1.3}Drinfeld setting}{2}{section.1.3}%
-\contentsline {chapter}{\numberline {2}Rigid analytic geometry and construction of Drinfeld upper half plane}{5}{chapter.2}%
-\contentsline {section}{\numberline {2.1}Non-Archimedian analysis}{5}{section.2.1}%
-\contentsline {section}{\numberline {2.2}Rigid analytic geometry}{6}{section.2.2}%
-\contentsline {section}{\numberline {2.3}Analysis on Drinfeld upper-half plane}{7}{section.2.3}%
-\contentsline {section}{\numberline {2.4}Drinfeld period domain}{8}{section.2.4}%
-\contentsline {chapter}{\numberline {3}Lattice and Drinfeld modular forms}{10}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Lattice}{10}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Drinfeld modules}{10}{section.3.2}%
-\contentsline {section}{\numberline {3.3}Goss polynomial}{13}{section.3.3}%
-\contentsline {section}{\numberline {3.4}Drinfeld modular form}{15}{section.3.4}%
-\contentsline {section}{\numberline {3.5}Relation between Drinfeld module and Drinfeld modular form }{16}{section.3.5}%
-\contentsline {chapter}{\numberline {4}Expansion of Eisenstein series}{19}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Carlitz exponential}{19}{section.4.1}%
-\contentsline {section}{\numberline {4.2}t-expansion for the Eisenstein series associated to the full modular group}{20}{section.4.2}%
-\contentsline {section}{\numberline {4.3}t-expansion of rank 2 partial Eisenstein series for the principal congruence subgroup}{22}{section.4.3}%
-\contentsline {section}{\numberline {4.4}Expansion at other cusps}{24}{section.4.4}%
-\contentsline {section}{\numberline {4.5}Partial Eisenstein series for other congruence subgroups and locations of zeros}{24}{section.4.5}%
-\contentsline {chapter}{References}{35}{chapter*.6}%
+\contentsline {chapter}{\numberline {2}Rigid analytic geometry and construction of Drinfeld upper half plane}{6}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Non-Archimedian analysis}{6}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Rigid analytic geometry}{7}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Analysis on Drinfeld upper-half plane}{8}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Drinfeld period domain}{9}{section.2.4}%
+\contentsline {chapter}{\numberline {3}Lattice and Drinfeld modular forms}{11}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Lattice}{11}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Drinfeld modules}{11}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Goss polynomial}{14}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Drinfeld modular form}{16}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Relation between Drinfeld module and Drinfeld modular form }{17}{section.3.5}%
+\contentsline {chapter}{\numberline {4}Expansion of Eisenstein series}{20}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Carlitz exponential}{20}{section.4.1}%
+\contentsline {section}{\numberline {4.2}t-expansion for the Eisenstein series associated to the full modular group}{21}{section.4.2}%
+\contentsline {section}{\numberline {4.3}t-expansion of rank 2 partial Eisenstein series for the principal congruence subgroup}{23}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Expansion at other cusps}{25}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Partial Eisenstein series for other congruence subgroups and locations of zeros}{25}{section.4.5}%
+\contentsline {chapter}{References}{37}{chapter*.7}%

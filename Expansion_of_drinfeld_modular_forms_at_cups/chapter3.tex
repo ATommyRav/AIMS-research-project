@@ -1,5 +1,5 @@
 \
-\chapter{Lattice and Drinfeld modular forms}
+\chapter{Drinfeld modular forms}
 \section{Lattice}
 \begin{defn}
     An $A$-lattice $\Lambda$ of $\mathbb{C}_\infty$ is a finitely generated $A$-submodule such that the intersection $\Lambda\cap B$ is finite for any bounded open subset $B$ of $\mathbb{C}_\infty$ of finite diameter.
@@ -9,12 +9,12 @@
     Let $z\in \mathbb{C}_\infty$, we have $\Lambda_z:= zA+A$ is an $A$-lattice of rank $r=2$
 \end{exa}
 \begin{rem}
-    We can see that for any $r$- dimensional $A$-lattice $GL(r,A)$ acts transitively on the lattice 
+    We can see that for any $r$-dimensional $A$-lattice $GL(r,A)$ acts transitively on the lattice 
 \end{rem}
 \section{Drinfeld modules}
 
 \begin{pro}\label{pro:finite_sum-element_q^i}
-    Let S be a $\mathbb{F}_q$-vector space included in $\mathbb{C}_\infty$ such that $S=<\omega_1,...,\omega_m>$ and $\deg (\omega_i)\leq\deg (\omega_j)$ for $i<j$, where $\deg=-v_\infty=\log_q$ 
+    Let S be a $\mathbb{F}_q$-vector space included in $\mathbb{C}_\infty$ such that $S=<\omega_1,...,\omega_m>$ and $\deg (\omega_i)\leq\deg (\omega_j)$ for $i<j$, where $\deg=\log_q|.|$ 
     
     We have $\prod\limits_{\substack{a\in S \\\deg(a)\leq \deg(\omega_n)}}(a-X)=\sum\limits_{i=0}^{n+1}\ d_iX^{q^i}$ for some $d_i\in \mathbb{C}_\infty$
 \end{pro}
@@ -215,34 +215,33 @@ So we define $S_{k,\Lambda}=\sum\limits_{\lambda \in \Lambda}\frac{1}{(z+\lambda
 
 \begin{rem}
     from proposition \ref{pro:e_propreties} , we have the following equality  
-    $S_{1,\Lambda}=\frac{1}{e_\Lambda(z)}$
+    $S_{1,\Lambda}(X)=\frac{1}{e_\Lambda(X)}$
 \end{rem}
-\  
 
 \begin{pro}\label{pro:goss}\cite[proposition 3.4]{Gekeler1988}
     Let $\Lambda$ be a $\mathbb{F}_q$-lattice in $C$, there exists a polynomial $G_k=G_{k,\Lambda}$ with the followings properties : 
     
-    (i)   $S_k(z)=G_k(t)$, where $t=t_{\lambda}=S_{1,\lambda}$
+    (i)   $S_{k,\Lambda}(X)=G_{k,\Lambda}(S_{k,\Lambda}(X))$, and for $z\in \Omega$ ,$S_{k,\Lambda}(z)=G_k(t_\Lambda(z))$ where $t_\Lambda(z)=S_{1,\Lambda}(z)$
     
-    (ii)  $G_k(X)=X(G_{k-1}+\alpha_1G_{k-q}+...+\alpha_iG_{k-q^i}+...)\,,k-q^{i}\geq0;$, $\alpha_i$ are the $i$-th coefficient of $e_\Lambda$;
+    (ii)  $G_{k,\Lambda}(X)=X(G_{k-1,\Lambda}+\alpha_1G_{k-q,\Lambda}+...+\alpha_iG_{k-q^i,\Lambda}+...)\,,k-q^{i}\geq0;$, $\alpha_i$ are the $i$-th coefficient of $e_\Lambda$;
     
-    (iii) $G_k$ is monic of degree k ;
+    (iii) $G_{k,\Lambda}$ is monic of degree k ;
     
-    (iv)  $G_k(0) = 0$;
+    (iv)  $G_{k,\Lambda}(0) = 0$;
     
-    (v)   $k \leq q \Longrightarrow G_k=X^k $;
+    (v)   $k \leq q \Longrightarrow G_{k,\Lambda}=X^k $;
     
-    (vi)  $G_{pk}=(G_k)^p,\,p=\text{char}(\mathbb{F}_q)$;
+    (vi)  $G_{pk,\Lambda}=(G_{k,\Lambda})^p,\,p=\text{char}(\mathbb{F}_q)$;
     
-    (vii) $X^2G_k'(X)=kG_{k+1}$
+    (vii) $X^2G_{k,\Lambda}'(X)=kG_{k+1,\Lambda}$
 \end{pro}
 \begin{proof}
 We first assume that the lattice is finite
 
     by induction 
-    We have $G_1(t)=S_1$
-    suppose $G_k(t)=S_k$
-    we know from Newton's identity for the polynomial $\tilde{f}$ that $S_{k+1}=t\sum\limits_{\substack{i\geq 0\\k+1-q^i\geq0}}a_iS_{k+1-q^i}=t\sum\limits_{\substack{i\geq 0\\k+1-q^i\geq0}}a_iG_{k+1-q^i}=G_{k+1}(t)$
+    We have $G_{1,\Lambda}(t_\Lambda)=S_{1,\Lambda}$
+    suppose $G_{k,\Lambda}(_\Lambda)=S_{k,\Lambda}$
+    we know from Newton's identity for the polynomial $\tilde{f}$ that $S_{k+1,\Lambda}=t_\Lambda\sum\limits_{\substack{i\geq 0\\k+1-q^i\geq0}}a_iS_{k+1-q^i}=t_\Lambda\sum\limits_{\substack{i\geq 0\\k+1-q^i\geq0}}a_iG_{k+1-q^i}=G_{k+1}(t_\Lambda)$
     with $a_0=1$ thus proving (i),...,(v)
 
     since $(G_k(t))^p=(S_k)^p=S_{k^p}=G_{k^p}(T)$ we have (vi)
@@ -273,26 +272,40 @@ We first assume that the lattice is finite
 \end{proof}
 
 
+
+
 \section{Drinfeld modular form}
 
 
 \begin{rem}
-    For weak Drinfeld modular form , proposition \ref{pro:laurent} guaranties that the above statement is enough to define analyticity at infinity analogue to the classical case
+    For weak Drinfeld modular form , proposition \ref{pro:laurent} guaranties that the above statement is enough to define at infinity analogue to the classical case
 \end{rem}
 \begin{pro}\label{pro:eisenstein_analytic}\cite[Proposition 13.2]{BBP25}
     Let $f:\Omega^{r}\to \mathbb{C}_\infty$ such that $f(w)=E_{k,\Lambda_w}=\lim\limits_{n\to\infty}\sum\limits_{\substack{\lambda\in\Lambda_{w}\\\deg \lambda \leq n}}\frac{1}{\lambda^k}$ , where $w=(\omega_1,...,\omega_r)$ and $\Lambda_w=\omega_1A+...+\omega_rA$ , then $f$ is analytic on $\Omega^{r}$
 \end{pro}
 
 \begin{proof}
-    for $w \in \Omega^r$we just have to take a $\Omega_s^r$ such that $\omega\in\Omega_n^r$  ,for $a\in A^r\setminus \{0\}$ we have $|a \cdot w|\geq q^s|a|$ so for $\omega'\in \Omega_n^q$
+    for $w \in \Omega^r$we just have to take a $\Omega_s^r$ such that $\omega\in\Omega_n^r$  ,for $a\in A^r\setminus \{0\}$ we have $|a \cdot w|\geq q^s|a|$ so for $\omega_s\in \Omega_n^s$
     
-    
-    $f_{m}(w')-f_{n}(w')=\sum\limits_{\substack{a\in{A}\\ n<\log_q|xw'|\leq m}} \frac{1}{(x \cdot \omega')^{k}}$  so  $\frac{1}{q^{n-1}|a|}\ge |f_{m}(w)-f_n(w)|$ so $f_{n}$ are uniformly Cauchy on $\Omega_s^r$ associated with $\Omega_{c,R}^r$ is a Banach space as a quotient of a Tate algebra proposition \ref{pro:banach_tate}, we get that the limit is also an element of the affinoid algebra hence $f$ is analytic on $\Omega^r$   
-\end{proof}
+    $f(\omega_s)-f_{n}(\omega_s)=\sum\limits_{\substack{a\in{A}\\ n<\log_q|x\omega_s|}} \frac{1}{(x \cdot \omega_s)^{k}}$  so  $\frac{1}{q^{n-1}|a|}\ge |f(\omega_s)-f_n(\omega_s)|$ so $f$ is the uniform limit of function $\Omega_s^r$ hence analytic on $\Omega_c^r$ by taking the union for $n\geq s$ , analytic on $\Omega^r$
 
+    \begin{comment}
+        
+    associated with $\Omega_{c,R}^r$ is a Banach space as a quotient of a Tate algebra proposition \ref{pro:banach_tate}, we get that the limit is also an element of the affinoid algebra hence $f$ is analytic on $\Omega^r$
+    \end{comment}
+\end{proof}
+\begin{defn}
+    Let $\Gamma$ be an arithmetic subgroup of $GL(r,A)$ define by $U(A)=\begin{pmatrix}
+        1&v\\0& Id_{r-1}
+    \end{pmatrix}$ where $v\in A^{r-1}$ and define $\Gamma_U=\Gamma \cap U(A)$
+\end{defn}
+
+\begin{defn}
+    A Holomorphic $\Gamma_U$-invariant function $f$ on $\Omega^r $ is said to be holomorphic at infinity if it admits an expansion in the parameter $t$ and it's the vanishing order in $t$ is greater or equal than zero.
+ \end{defn}
 \begin{pro}\label{pro:expansion}
 Let $\Lambda_w=w_1A+\Lambda_{w'}$ , where $\Lambda_{w'}=w_2A+...+w_{r}A$
-   we have,  $E_{k,\Lambda_w}=\sum\limits_{a_1\in A}G_{k,\Lambda_{w'}}(t_{\Lambda_{w'}}(a_1w_1))$ and $E_{k,\Lambda_w}$ is analytic at infinity
+   we have,  $E_{k,\Lambda_w}=E_{k-1,\Lambda_{w'}}+\sum\limits_{a_1\in A\setminus \{0\}}G_{k,\Lambda_{w'}}(t_{\Lambda_{w'}}(a_1w_1))$ and $E_{k,\Lambda_w}$ is analytic at infinity
 
 
 \end{pro}
@@ -301,15 +314,13 @@ we have $S_{k,\Lambda}(w_1)=\sum\limits_{\lambda\in \Lambda }'\frac{1}{(w_1-\lam
 so 
      $S_{k,\Lambda}(w_1)=\sum\limits_{a\in A^{r-1}}'\frac{1}{(w_1-w'\cdot a)^k}$
     so $E_{k,\Lambda_w}=\sum\limits_{a_1\in A}S_{k,\Lambda_{w'}}(a_1w_1)$
-     but from proposition \ref{pro:goss} we get $S_{k,\Lambda_{w'}}(a_1w_1)=G_{k,\Lambda_{w'}}(t_{\Lambda_{w'}}(a_1w_1))$, 
+     but from proposition \ref{pro:goss} , for $a_\in A\setminus\{0\}$ we get $S_{k,\Lambda_{w'}}(a_1w_1)=G_{k,\Lambda_{w'}}(t_{\Lambda_{w'}}(a_1w_1))$, 
 
-    hence $E_{k,\Lambda_w}=\sum\limits_{a_1\in A}G_{k,\Lambda_{w'}}(t_{\Lambda_{w'}}(a_1w_1))$
-for the analyticity at infinity , we have   :
+    hence $E_{k,\Lambda_w}=\sum\limits_{a\in A^{r-1}}'\frac{1}{(w'\cdot a)^k}+\sum\limits_{a_1\in A}G_{k,\Lambda_{w'}}(t_{\Lambda_{w'}}(a_1w_1))$ , hence :
 \begin{align*}
-E_{k,\Lambda_w}&=\sum\limits_{a_1\in A}G_{k,\Lambda_{w'}}(t_{\Lambda_{w'}}(a_1w_1))\\ 
-               &=E_{k-1,\Lambda_{w'}}+\sum\limits_{a_1\in A\setminus \{0\}}G_{k,\Lambda_{w'}}(t_{\Lambda_{w'}}(a_1w_1))
+E_{k,\Lambda_w}=E_{k-1,\Lambda_{w'}}+\sum\limits_{a_1\in A\setminus \{0\}}G_{k,\Lambda_{w'}}(t_{\Lambda_{w'}}(a_1w_1))
 \end{align*}
-$G_{k,\Lambda_{w'}}$ be wing divisible by $t_{\Lambda_{w'}}$ we get that the vanishing order of $\sum\limits_{a_1\in A\setminus \{0\}}G_{k,\Lambda_{w'}}(t_{\Lambda_{w'}}(a_1w_1))$ is greater than zero , hence $E_{k,\Lambda_w}$ is analytic at infinity if and only if $E_{k,\Lambda_{w'}}$ is analytic at infinity , by induction , since $E_{k,\omega_rA}$ is constant as we fix $\omega_r$ in projective coordinate , we get that $E_{k,\Lambda_w}$ is analytic at infinity.
+For the analycity at infinity , since $G_{k,\Lambda_{w'}}$ is divisible by $t_{\Lambda_{w'}}$ we get that the vanishing order at $t_\Lambda=0$ of $\sum\limits_{a_1\in A\setminus \{0\}}G_{k,\Lambda_{w'}}(t_{\Lambda_{w'}}(a_1w_1))$ is greater than zero , hence $E_{k,\Lambda_w}$ is analytic at infinity if and only if $E_{k,\Lambda_{w'}}$ is analytic at infinity , by induction , since $E_{k,\omega_rA}$ is constant as we fix $\omega_r$ in projective coordinate , we get that $E_{k,\Lambda_w}$ is analytic at infinity.
 \end{proof}
 
 \begin{pro}
@@ -318,20 +329,22 @@ $G_{k,\Lambda_{w'}}$ be wing divisible by $t_{\Lambda_{w'}}$ we get that the van
 \begin{proof}
      Using Newton's identity , we get $ k\alpha_i^{(n)}=\sum\limits_{k=1}^i(-1)^{k+1}E_{k,\Lambda_w,n}\alpha_{i-k}^{(n)}$ , where $E_{j,n}=\sum\limits_{\lambda\in\Lambda}\frac{1}{\lambda^j}$
 
-by taking the limits , we get $ k\alpha_i=\sum\limits_{k=1}^i(-1)^{k+1}E_{k,\Lambda_w}\alpha_{i-k}$
+by taking the limit , we get $ k\alpha_i=\sum\limits_{k=1}^i(-1)^{k+1}E_{k,\Lambda_w}\alpha_{i-k}$
 
-by induction , since the $E_k,\Lambda$ are know to be analytic on $\Omega^r$ from \ref{pro:eisenstein_analytic} we get that the $\alpha_i$ are analytic on $\Omega^r$
+by induction , since the $E_{k,\Lambda}$ are know to be analytic on $\Omega^r$ from \ref{pro:eisenstein_analytic} and at infinity \ref{pro:expansion} we get that the $\alpha_i$ are analytic on $\Omega^r$
 \end{proof}
+
 \begin{defn}
-    Let $k$ be a non-negative integer and m a residue class (mod q-1. A rank 2 modular form of weight k and type m for $\Gamma$ is a function $f: \Omega\to C$ that satisfies :
+    Let $f:\Omega^r\to \mathbb{C}_\infty$, $\gamma \in \operatorname{GL}(r,A)$, we define the slash operator $|_{k,m}\gamma$ by the action $(f|_{k,m}\gamma)(\omega)=\det (\gamma)^{m}j(\gamma,z)^{-k}f(\gamma \cdot \omega)$ . Just like in classical setting, an invariant function $f$ by the slash opreator is said to be analytic at a cusp $s$ the slashed $f$ is analytic at infinity 
+\end{defn}
+\begin{defn}
+    Let $k$ be a non-negative integer and m a residue class in A ,a rank $r$ modular form of weight $k$ and type $m$ for an arithemtic subgroup $\Gamma\subset GL(A)$ is a function $f: \Omega\to C$ that satisfies :
     
-    (i)$f(\gamma z)=\frac{(cz+d)^k}{(\text{det }\gamma)^m}f(z)$  $(\begin{pmatrix}
-    
-        a & b\\ c& d  \end{pmatrix}=\gamma \in \Gamma, \gamma z = \frac{az+b}{cz+d})$ where $\Gamma \subset \operatorname{GL}(2,A)$ an arithemtic group (i.e contain $\Gamma(\frak{n})$ for some ideal $\frak{n}$)
+    (i)$(f|_{k,m}\gamma)(\omega)=f(\omega)$ for all $\gamma \in \Gamma$ 
         
-    (ii) $f$ is holomorphic on $\Omega$
+    (ii) $f$ is holomorphic on $\Omega^r$
     
-    (iii) $f$ is holomorphic at infinity.
+    (iii) $f$ is holomorphic at all cusps.
 
     If only the last conditions is not verified  they are called weak modular forms 
 \end{defn}
@@ -340,16 +353,14 @@ by induction , since the $E_k,\Lambda$ are know to be analytic on $\Omega^r$ fro
 
     $E_k(z)=\sum\limits_{(a,b)\in A^2}\frac{1}{(az+b)^k}$
     
-    is a rank $1$ modular form of weight $k$ and type $0$ for the full group $\operatorname{GL}(2,A)$  whose holomorphicity at infinity is proved by its expansion in proposition 4.2.2
+    is a rank $2$ modular form of weight $k$ and type $0$ for the full group $\operatorname{GL}(2,A)$  whose holomorphcy is proved in \ref{pro:eisenstein_analytic} holomorphicity at infinity is proved by its expansion in proposition \ref{pro:expansion}
 \end{exa}
-
-\begin{rem}
+\begin{comment}
+    \begin{rem}
     we can have Drinfeld modular form $f$ of higher rank $r$ defined similar as above : $f:\Omega^{r-1}\to C$ such that (i)$f(\gamma z)=\frac{j(\gamma,z)^k}{(\text{det }\gamma)^m}f(z)$ where $\gamma=(a_{ij})_{1\leq i,j\leq r} \in \Gamma$ and $\Gamma$ would be an arithmetic subgroup of $GL(r,A)$ instead of $\operatorname{GL}(2,A)$ and $j(\gamma,z)= a_{r1}z_1+...+a_{rr}z_r$ (we can take $z_r=1$ by scaling as for projective geometry).
 \end{rem}
+\end{comment}
 
-\begin{rem}
-    Intuitively, as Weak modular form have some sort of periodicity the exponential associated to the right lattice which is also periodic over that lattice could serve as an analytic parameter at infinity, in fact, we have the following lemma
-\end{rem}
 \begin{comment}
 \begin{lem}
     \cite{BBP25}[(proposition 5.4 ] For any $\Gamma_U$-invariant holomorphic function $f: \Omega^r \to \mathbb{C}_\infty$ there exists uniaue holomorphic function $f_n: \Omega^{r-1} \to \mathbb{C}_\infty $, such that the seriess $\sum\limits_{n\in Z}f_n(\omega').u_{\omega'}(\omega_1)^n$ converge to $f\left(\begin{pmatrix}

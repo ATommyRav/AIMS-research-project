@@ -1,0 +1,87 @@
+\begin{thebibliography}{11}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Basson et~al.(2025)Basson, Breuer, and Pink]{BBP25}
+Basson, D., Breuer, F., and Pink, R.
+\newblock \emph{Drinfeld Modular Forms of Arbitrary Rank}, volume 304 of
+  \emph{Memoirs of the American Mathematical Society}.
+\newblock American Mathematical Society, 2025.
+
+\bibitem[Bosch et~al.(1984{\natexlab{a}})Bosch, G{\"u}ntzer, and
+  Remmert]{BGR84}
+Bosch, S., G{\"u}ntzer, U., and Remmert, R.
+\newblock \emph{Non-Archimedean Analysis: A Systematic Approach to Rigid
+  Analytic Geometry}, volume 261 of \emph{Grundlehren der mathematischen
+  Wissenschaften}.
+\newblock Springer-Verlag, Berlin, Heidelberg, New York, 1984{\natexlab{a}}.
+\newblock ISBN 3-540-12546-9.
+
+\bibitem[Bosch et~al.(1984{\natexlab{b}})Bosch, G{\"u}ntzer, and
+  Remmert]{bgr1984}
+Bosch, S., G{\"u}ntzer, U., and Remmert, R.
+\newblock \emph{Non-Archimedean Analysis: A Systematic Approach to Rigid
+  Analytic Geometry}, volume 261 of \emph{Grundlehren der mathematischen
+  Wissenschaften}.
+\newblock Springer-Verlag, Berlin, Heidelberg, 1984{\natexlab{b}}.
+\newblock ISBN 978-3-540-12546-4.
+
+\bibitem[Cassels(1986)]{Cassels1986LocalFields}
+Cassels, J. W.~S.
+\newblock \emph{Local Fields}, volume~3 of \emph{London Mathematical Society
+  Student Texts}.
+\newblock Cambridge University Press, Cambridge, 1986.
+\newblock ISBN 978-0-521-31525-8.
+
+\bibitem[Cherry(2009)]{Cherry2009}
+Cherry, W.
+\newblock Lectures on non-archimedean function theory.
+\newblock \emph{arXiv preprint arXiv:0909.4509}, 2009.
+\newblock \doi{10.48550/arXiv.0909.4509}.
+
+\bibitem[Gekeler(1986)]{Gekeler1986}
+Gekeler, E.-U.
+\newblock \emph{Drinfeld Modular Curves}, volume 1231 of \emph{Lecture Notes in
+  Mathematics}.
+\newblock Springer-Verlag, Berlin, 1986.
+
+\bibitem[Gekeler(1988)]{Gekeler1988}
+Gekeler, E.-U.
+\newblock On the coefficients of drinfeld modular forms.
+\newblock \emph{Inventiones Mathematicae}, 93\penalty0 (3):\penalty0 667--700,
+  1988.
+\newblock \doi{10.1007/BF01410204}.
+
+\bibitem[Gekeler(2012)]{Gekeler2012}
+Gekeler, E.-U.
+\newblock Zeroes of eisenstein series for principal congruence subgroups over
+  rational function fields.
+\newblock \emph{Journal of Number Theory}, 132\penalty0 (1):\penalty0 127--143,
+  2012.
+\newblock \doi{10.1016/j.jnt.2011.07.006}.
+
+\bibitem[Goss(1996)]{Goss1996}
+Goss, D.
+\newblock \emph{Basic Structures of Function Field Arithmetic}, volume~35 of
+  \emph{Ergebnisse der Mathematik und ihrer Grenzgebiete. 3. Folge}.
+\newblock Springer-Verlag, Berlin, 1996.
+\newblock ISBN 3-540-61087-1.
+
+\bibitem[Lidl and Niederreiter(1997)]{LidlNiederreiter1997}
+Lidl, R. and Niederreiter, H.
+\newblock \emph{Finite Fields}, volume~20 of \emph{Encyclopedia of Mathematics
+  and its Applications}.
+\newblock Cambridge University Press, Cambridge, 2 edition, 1997.
+
+\bibitem[Stichtenoth(2009)]{Stichtenoth2009}
+Stichtenoth, H.
+\newblock \emph{Algebraic Function Fields and Codes}, volume 254 of
+  \emph{Graduate Texts in Mathematics}.
+\newblock Springer, Berlin, Heidelberg, 2 edition, 2009.
+\newblock ISBN 978-3-540-76877-7.
+\newblock \doi{10.1007/978-3-540-76878-4}.
+
+\end{thebibliography}

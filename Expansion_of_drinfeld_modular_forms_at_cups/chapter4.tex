@@ -106,27 +106,28 @@ Denote by $\mathcal{F}=\{z\in \Omega | |z|=|z|_i\geq1\}$ $\mathcal{F}$ is a fund
     Let $f:\mathbb{C}_\infty\to \mathbb{C}_\infty$, the spectral norm on $\mathcal{F}_s$ is defined by $||f||_s=\sup\limits_{z\in\mathcal{F}_s}||f(z)||=\max\limits_{z\in\mathcal{F}_s}||f(z)||$ (the maximum exists by compactness)
 \end{defn}
 \begin{pro}\label{pro:e_inequalities}
-    Let $z\in \mathbb{C}_\infty$ such that $|z|=|z|_i>1$ and $x,y \in \mathbb{F}_q(T)$ such that $|x|<|y|$ then, there exists a constant $c>1$ such that we have $|e_A(xz)|<|e_A(yz)|$
+    Let $z\in \mathbb{C}_\infty$ such that $|z|=|z|_i\geq1$ and $x,y \in \mathbb{F}_q(T)$ ,if $|x|<|y|$ then, then we have $|e_A(xz)|<|e_A(yz)|$ and if $|x|=|y|$ then, then we have $|e_A(xz)|=|e_A(yz)|$
 \end{pro}
 \begin{proof}
-let $d=\lfloor \log_{q}|z|_i \rfloor>0$
+let $d=\lfloor \log_{q}|z|_i \rfloor\geq0$
 
-    $|e_{ A}(xz)|=|xz|_i\prod\limits_{\substack{a \in A\\\deg(a)<d+\deg(x)}}|(1-\frac{xz}{a})|=|xz|_i\prod\limits_{\substack{a \in A\\\\deg(a)<d+\deg(x)}}\frac{|xz|_i}{|a|}$
+    $|e_{ A}(xz)|=|xz|_i\prod\limits_{\substack{a \in A\\\deg(a)<d+\deg(x)}}'|(1-\frac{xz}{a})|=|xz|_i\prod\limits_{\substack{a \in A\\\\deg(a)<d+\deg(x)}}'\frac{|xz|_i}{|a|}$
     
     and
-    
+   
     $|e_{ A}(yz)|=|yz|_i\prod\limits_{\substack{a \in A\\\deg(a)<d+\deg(y)}}|(1-\frac{yz}{a})|=|yz|_i\prod\limits_{\substack{a \in A\\\\deg(a)<d+\deg(y)}}\frac{|yz|_i}{|a|}$
 
 
 
 
 
-    since $d=\lfloor \log_{q}|z|_i \rfloor>0$ and $|x|<|y|$ we can clearly see that
+    since $d=\lfloor \log_{q}|z|_i \rfloor\geq0$ and if $|x|<|y|$ we can clearly see that
 
     
-    $$|xz|_i\prod\limits_{\substack{a \in A\\\\deg(a)<d+\deg(x)}}\frac{|xz|_i}{|a|}<|yz|_i\prod\limits_{\substack{a \in A\\\\deg(a)<d+\deg(y)}}\frac{|yz|_i}{|a|}$$
-
-    proving the proposition
+    $$|xz|_i\prod\limits_{\substack{a \in A\\\\deg(a)<d+\deg(x)}}'\frac{|xz|_i}{|a|}<|yz|_i\prod\limits_{\substack{a \in A\\\\deg(a)<d+\deg(y)}}'\frac{|yz|_i}{|a|}$$
+and if $|x|=|y|$ , we have 
+$$|xz|_i\prod\limits_{\substack{a \in A\\\\deg(a)<d+\deg(x)}}'\frac{|xz|_i}{|a|}=|yz|_i\prod\limits_{\substack{a \in A\\\\deg(a)<d+\deg(y)}}'\frac{|yz|_i}{|a|}$$
+    proving the inequality of the proposition
 \end{proof}
 
 
@@ -323,10 +324,8 @@ u has no zeros in F .
 \section{Expansion at other cusps}
 For proper subgroup $\Gamma$ of $GL(2,r)$, in particular, for the principal congrunce subgroup,  we can have more than one cusp on the modular curve defined by $\Gamma$ therefore it is natural for us to define expansion at other cusps 
 
-\begin{defn}
-    Let $f:\Omega\to \mathbb{C}_\infty$, $\gamma \in \operatorname{GL}(2,A)$, we define the slash operator $|_k\gamma$ by the action $(f|_k\gamma)(z)=j(\gamma,z)^{k}f(\gamma \cdot z)$ . Just like in classical setting, a function $f$ is said to be analytic at a cusp $s$ the slashed $f$ is analytic at infinity 
-\end{defn}
 
+Expansion at other cusps is defined using the slash operator ,
 An intuitive way to see the slash operator is as an operator that sends the cusp $c$ to infinity hence why to study the behaviour of $f$ near $c$ we can study the behaviour of $(f|\gamma(k))$ near infinity in particular its expansion at infinity.
 
 The expansion of a holomorphic function at a cusp $c$ is the expansion of $g=(f|_k\gamma)$ where $c=\gamma\cdot\infty$
@@ -431,7 +430,7 @@ we have
     \sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z +az)))&=\sum\limits_{s \in \mathbb{F}_q^*}\sum\limits_{i=0}^{h-1}\beta_i\left( \frac{1}{b_a(z)+se_{A}\left(\frac{u_1}{N}z\right)} \right)^{q^h-q^i} \\
 \end{align*}
 
-now let us set $e_{A}(\frac{u_1}{N}z)=Y$ and $B_a(Y)=\sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z+e_A(az)))$ then
+now let us set $e_{A}(\frac{u_1}{N}z)=Y$ , $B_a(Y)=\sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z+e_A(az)))$ then
 
 
 \begin{equation}
@@ -507,7 +506,10 @@ and since $|\beta_i|=1$ using the inequalities $|e_{A}\left(\frac{u_1}{N}z\right
 
 $| \sum\limits_{i=0}^{h-1}\beta_i  \left( e_{A}\left(\frac{u_2}{N}\right)+e_{A}(az) \right)^{q^h(q-2)+q^i}-\sum\limits_{i=0}^{h-1}\beta_i e_{A}\left(\frac{u_1}{N}z\right)^{q^{h}(q-2)+q^i}|=|\beta_{h-1}e_{A}(az)^{q^h(q-2)+q^{h-1}}|$
 
-hence $$\text{for $a\neq 0$ }, |B_a\left(e_{A}\left(\frac{u_1}{N}z\right)\right)|=|\beta_{h-1}e_{A}(az)^{-q^h+q^{h-1}}|$$
+hence 
+\begin{equation}
+\text{for $a\neq 0$ }, |B_a\left(e_{A}\left(\frac{u_1}{N}z\right)\right)|=|\beta_{h-1}e_{A}(az)^{-q^h+q^{h-1}}|\label{eq: Ba}
+\end{equation}
 
 
 if $a=0$, we have :
@@ -528,9 +530,9 @@ $ |\sum\limits_{i=0}^{h-1}\beta_i  \left( e_{A}\left(\frac{u_2}{N}\right) \right
 
 and we have $|B_0|=|\beta_{h-1}|| e_{A}\left(\frac{u_1}{N}z\right)^{-q^{h}+q^{h-1}}|$
 
-and $\frac{|B_0|}{|B_a|}=\frac{|\beta_{h-1}|| e_{A}\left(\frac{u_1}{N}z\right)^{-q^{h}+q^{h-1}}|}{|\beta_{h-1}||e_{A}(az)^{-q^h+q^{h-1}}|}>1$
+and $\frac{|B_0\left(e_A\left( \frac{u_1}{N}z\right)\right)|}{|B_a\left(e_A\left( \frac{u_1}{N}z\right)\right)|}=\frac{|\beta_{h-1}|| e_{A}\left(\frac{u_1}{N}z\right)^{-q^{h}+q^{h-1}}|}{|\beta_{h-1}||e_{A}(az)^{-q^h+q^{h-1}}|}>1$
 and since these value are constant on $\mathcal{F}_x$,we have 
-$${||B_0||_x}>{||B_a||_x}\text{ for $a\neq 0$ and for $|\frac{u_1}{N}z|> |\frac{u_2}{N}|$ and $\log_q(|e_A(\frac{u_1}{N}z)|)>0$ }$$
+$${||B_0\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x}>{||B_a\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x}\text{ for $a\neq 0$ and for $|\frac{u_1}{N}z|> |\frac{u_2}{N}|$ and $\log_q(|e_A(\frac{u_1}{N}z)|)>0$ }$$
 
 if $\log_q(|e_A(\frac{u_1}{N}z)|)<0$,since $|\frac{u_1}{N}z|> |\frac{u_2}{N}|$ we have $|e_A(\frac{u_2}{N})|<|e_A(\frac{u_1}{N}z)|$  then $\log_q(|e_A(\frac{u_2}{N})|)<\log_q(|e_A(\frac{u_1}{N}z)|)$ so
 
@@ -538,10 +540,10 @@ $| \sum\limits_{i=0}^{h-1}\beta_i  \left( e_{A}\left(\frac{u_2}{N}\right) \right
 
 and we have $|B_0|=|\beta_0 e_{A}\left(\frac{u_1}{N}z\right)^{-q^{h}+1}|$
 
-and $\frac{|B_0|}{|B_a|}=\frac{|\beta_0|| e_{A}\left(\frac{u_1}{N}z\right)^{-q^{h}+1}|}{|\beta_{h-1}||e_{A}(az)^{-q^h+q^{h-1}}|}>1$
+and $\frac{|B_0\left(e_A\left( \frac{u_1}{N}z\right)\right)|}{|B_a\left(e_A\left( \frac{u_1}{N}z\right)\right)|}=\frac{|\beta_0|| e_{A}\left(\frac{u_1}{N}z\right)^{-q^{h}+1}|}{|\beta_{h-1}||e_{A}(az)^{-q^h+q^{h-1}}|}>1$
 
 and just like in the previous case 
-$${||B_0||_x}>{||B_a||_x}\text{ for $a\neq 0$ and for $|\frac{u_1}{N}z|> |\frac{u_2}{N}|$ and $\log_q(|e_A(\frac{u_1}{N}z)|)<0$ }$$
+$${||B_0\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x}>{||B_a\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x}\text{ for $a\neq 0$ and for $|\frac{u_1}{N}z|> |\frac{u_2}{N}|$ and $\log_q(|e_A(\frac{u_1}{N}z)|)<0$ }$$
 
 if $\log_q(|e_A(\frac{u_1}{N}z)|)=0$     
 we just have to take $z_1=\alpha\frac{N}{u_1}$ and $\alpha \in \bar{\mathbb{F}}_q$ such that its minimal polynomial is of degree greater than $q^{h+1}(q-2)+q^{h}$ and since $\beta_i=(-1)^i L_i^{-1}\tilde \pi^{q^i-1}$ and $e_A(z)=\tilde\pi^{-1}e_c(\tilde\pi z)$ which means the coefficient $q^i$-th is $\tilde\pi^{q^i-1} D_i$ and $e_{A}(z_1\frac{u_1}{N})=e_A(\alpha)=\alpha+\frac{\tilde\pi^{q-1}}{T^q-T}\alpha^{q}+o(1)$, then, we have :
@@ -566,15 +568,15 @@ and
 \end{comment}
 
 since that upper bound is reached by an element of the region, we have
-$||B_0||_x\ge1$ and since in this case we always have $1>||B_a||_x$ for $a\neq 0$ because $|z|=|\frac{N}{u_1}|>1$ otherwise $\log_q(|e_A(\frac{u_1}{N}z)|)\neq 0$ ,we get :
-$${||B_0||_x}>{||B_a||_x}\text{ for $a\neq 0$ and for $|\frac{u_1}{N}z|> |\frac{u_2}{N}|$ and $\log_q(|e_A(\frac{u_1}{N}z)|)=0$ }$$
+$||B_0\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x\ge1$ and since in this case we always have $1>||B_a\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x$ for $a\neq 0$ because $|z|=|\frac{N}{u_1}|>1$ otherwise $\log_q(|e_A(\frac{u_1}{N}z)|)\neq 0$ ,we get :
+$${||B_0\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x}>{||B_a\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x}\text{ for $a\neq 0$ and for $|\frac{u_1}{N}z|> |\frac{u_2}{N}|$ and $\log_q(|e_A(\frac{u_1}{N}z)|)=0$ }$$
 
 
 
 Now if $|\frac{u_1}{N}z|<|\frac{u_2}{N}|$ 
 \begin{comment}
 by doing the same reasoning as in the case $|\frac{u_1}{N}z|> |\frac{u_2}{N}|$ and $\log_q(|e_A(\frac{u_1}{N}z)|)<0$ but switching $\frac{u_1}{N}z$ by  $\frac{u_2}{N}$, we get the same inequality which means
-$${||B_0||_x}>{||B_a||_x}\text{ for $a\neq 0$ and for $|\frac{u_1}{N}z|< |\frac{u_2}{N}|$ }$$
+$${||B_0\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x}>{||B_a\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x}\text{ for $a\neq 0$ and for $|\frac{u_1}{N}z|< |\frac{u_2}{N}|$ }$$
 \end{comment}
 We have $|e_A(\frac{u_1}{N}z)|<|e_A(\frac{u_2}{N})|$ ,
 and since $\beta_i  \left( e_{A}\left(\frac{u_2}{N}\right) \right)^{q^h(q-2)+q^i}<\beta_0  \left( e_{A}\left(\frac{u_2}{N}\right) \right)^{q^h(q-2)+1}$ for $i>0$, we have :
@@ -583,10 +585,10 @@ $| \sum\limits_{i=0}^{h-1}\beta_i  \left( e_{A}\left(\frac{u_2}{N}\right) \right
 
 so $|B_0|=|\beta_0 e_{A}\left(\frac{u_2}{N}\right)^{-q^{h}+1}|$
 
-hence $\frac{|B_0|}{|B_a|}=\frac{|\beta_0|| e_{A}\left(\frac{u_2}{N}\right)^{-q^{h}+1}|}{|\beta_{h-1}||e_{A}(az)^{-q^h+q^{h-1}}|}>1$,
+hence $\frac{|B_0\left(e_A\left( \frac{u_1}{N}z\right)\right)|}{|B_a\left(e_A\left( \frac{u_1}{N}z\right)\right)|}=\frac{|\beta_0|| e_{A}\left(\frac{u_2}{N}\right)^{-q^{h}+1}|}{|\beta_{h-1}||e_{A}(az)^{-q^h+q^{h-1}}|}>1$,
 
 as these values are constant on $\mathcal{F}_x$, we get
-$${||B_0||_x}>{||B_a||_x}\text{ for $a\neq 0$ and for $|\frac{u_1}{N}z|< |\frac{u_2}{N}|$ }$$
+$${||B_0\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x}>{||B_a\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x}\text{ for $a\neq 0$ and for $|\frac{u_1}{N}z|< |\frac{u_2}{N}|$ }$$
 
 Now if $|\frac{u_1}{N}z|= |\frac{u_2}{N}|$ ,since $1> |\frac{u_2}{N}|$ ,we obviously have 
 
@@ -620,15 +622,15 @@ therefore
 $|\left( e_{A}\left(\frac{u_2}{N}\right) \right)^{q^h(q-2)+1}-\left( e_A\left(\frac{u_1}{N}z_1\right) \right)^{q^h(q-2)+1}
 |=|\left( e_{A}\left(\frac{u_2}{N}\right) \right)^{q^h(q-2)+1}|$
 
-thus we have $\frac{||B_0||_x}{||B_a||_x}\geq\frac{\frac{1}{|\beta_0}||\left( e_{A}\left(\frac{u_2}{N}\right) \right)^{-q^h+1}|}{|\beta_{h-1}||e_{A}(az)^{-q^h+q^{h-1}}|}>1$
+thus we have $\frac{||B_0\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x}{||B_a\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x}\geq\frac{\frac{1}{|\beta_0}||\left( e_{A}\left(\frac{u_2}{N}\right) \right)^{-q^h+1}|}{|\beta_{h-1}||e_{A}(az)^{-q^h+q^{h-1}}|}>1$
 
 hence the inequality
 
-$${||B_0||_x}>{||B_a||_x}\text{ for $a\neq 0$ and for $|\frac{u_1}{N}z|= |\frac{u_2}{N}|$ }$$
+$${||B_0\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x}>{||B_a\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x}\text{ for $a\neq 0$ and for $|\frac{u_1}{N}z|= |\frac{u_2}{N}|$ }$$
 
-therefore, in all cases, we have $||B_0(e_{A}\left(\frac{u_1}{N}z\right))||_x>||B_a(e_{A}\left(\frac{u_1}{N}z\right))||_x$ for $a \neq 0$ hence 
-
-$||\sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z))||_x>||\sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z+az))||_x$ for $a\neq 0$ and by the ultrametric proprety of the norm we have $$||\sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z))||_x >||\sum\limits_{s \in \mathbb{F}_q^*} \sum\limits_{\substack{a \in A\\ a\neq 0}}G_k(t_A((\frac{u_2}{N}+(s\frac{u_1}{N}+a)z))||_x$$ and $$||S^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)||_x=||\sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z))||_x$$ proving $||S^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)||_x=||\sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z))||_x>||\sum\limits_{s \in \mathbb{F}_q^*} \sum\limits_{\substack{a \in A\\ a\neq 0}}G_k(t_A((\frac{u_2}{N}+(s\frac{u_1}{N}+a)z))||_x$  
+therefore, in all cases, we have $||B_0(e_{A}\left(\frac{u_1}{N}z\right))||_x>||B_a(e_{A}\left(\frac{u_1}{N}z\right))||_x$ for $a \neq 0$ , from \ref{eq: Ba} we know that for $a\neq 0$ , $||B_a||$ is constante on $\mathcal{F}_x$ and decrease as $|a|$ increase hence $\sup\limits_{a\in A \setminus \{0\}}||B_a\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x$ is attained by an element of $A\setminus\{0\}$
+thus $||B_0\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x>\sup\limits_{a\in A \setminus \{0\}}||B_a\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x$ hence
+$||\sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z))||_x>\sup\limits_{a\in A\setminus\{0\}}||\sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z+az))||_x$ for $a\neq 0$ and by the ultrametric proprety of the norm we have $$||\sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z))||_x >||\sum\limits_{s \in \mathbb{F}_q^*} \sum\limits_{\substack{a \in A\\ a\neq 0}}G_k(t_A((\frac{u_2}{N}+(s\frac{u_1}{N}+a)z))||_x$$ and $$||S^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)||_x=||\sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z))||_x$$ proving $||S^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)||_x=||\sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z))||_x>||\sum\limits_{s \in \mathbb{F}_q^*} \sum\limits_{\substack{a \in A\\ a\neq 0}}G_k(t_A((\frac{u_2}{N}+(s\frac{u_1}{N}+a)z))||_x$  
 
 on every $\mathcal{F}_x$ for $x\geq 0$
 
@@ -736,13 +738,14 @@ Now ,for the exact number of zeros for each case we have to compute the multiple
 \end{proof}
 
 \begin{rem}
-    The slash operator that sends zero to infinity (i.e $\gamma\cdot z=\frac{1}{z}$) allows us to determine the zero of the Eisenstein series in the region $|z_i|<1$ the same way we did for $|z|_i\geq1$, especially when the case is $d_2<d_1$ and we have no zero in $\mathcal{F}$
+    The slash operator that sends zero to infinity (i.e $\gamma\cdot z=\frac{1}{z}$) allows us to determine the zero of the Eisenstein series in the region $|z_i|<1$ the same way we did for $|z|_i\geq1$, especially when the case is $d_2<d_1$ and we have no zero in $\mathcal{F}_{d_2-d_1}$
 \end{rem}
+
 
 \begin{comment}
     
 Since $e_A$ is surjective there is a z such $e_A\left(\frac{u_1}{N}z\right)=\alpha\in \bar{\mathbb{F}}_q$ and it's minimal polynomial is of degree lesser than $q^{h}(q-2)+$ (we also have $|\frac{u_1}{N}z|=1$ since $|\alpha|=1$) and since $\tilde \pi$ is transcendantal ove $\mathbb{F}_q(T)$, there is no cancelation of degree in this term hence it's norm stay $1$ there is no cancelation in $\sum\limits_{i=0}^{h-1}\beta_i\left(\alpha\right)^{q^{h}(q-2)+q^i}$ hence it's norm is $1$
-thus $||B_0||_x\ge1$ hence the inequlity $||B_0||_x>||B_a||_x$ in that case
+thus $||B_0\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x\ge1$ hence the inequlity $||B_0\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x>||B_a\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x$ in that case
 \end{comment}
 
 
