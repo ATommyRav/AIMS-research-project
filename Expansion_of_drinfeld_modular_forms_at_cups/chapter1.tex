@@ -7,8 +7,8 @@
   \item $[i]=T^{q^i}-T$.
   \item $D_i=\prod\limits_{j=1}^i[j]^{q^{i-j}}$ for $i>0$ and $D_0=1$
   \item $L_i=\prod\limits_{j=1}^i[j]$ for $i>0$ and $L_0=1$
-  \item $\sum',\prod'$: respectively sum and product without the elements that make the denominator vanish 
-  \item $\mathbb{P}^1(K):$ projective line over $K$.
+  %\item $\sum',\prod'$: respectively sum and product without the elements that make the denominator vanish 
+  %\item $\mathbb{P}^1(K):$ projective line over $K$.
   \item $\tau:$ Frobenius morphism from$\mathbb{F}_q$ to $\mathbb{F}_q$ defined by $\tau(x)=x^q$
   \item $\Gamma{\frak{(n)}=\{\gamma \in \operatorname{GL}(2,A) |\gamma \equiv\begin{pmatrix} 1 & 0 \\0 & 1      
   \end{pmatrix}} \text{ mod } \frak{n}\}$ for some ideal $\frak{n}$
@@ -22,11 +22,12 @@
 \tommy{I'll try to get suggestions from AI for the grammar and the phrasing As for AIMS policy, i think it should be fine as long as I don't copy the output directly into the file and use my own explanations and ideas.}
 
 \section{Classical Modular form}
-\subsection{modular form}
+%\subsection{modular form}
 
-\liam{This definition does not refer to $\Gamma$ again after defining it; fix}
+\liam{This definition does not refer to $\Gamma$ again after defining it; fix it}
 
 \tommy{fixed}
+
 
 \begin{defn}
     Let $\Gamma' < SL_2(\mathbb{Z})$, a modular form of weight $k$ is a holomorphic function $f : \mathbb{H} \to \mathbb{C}$, where $\mathbb{H}=\{z\in \mathbb{C}|\mathcal{I}m(z)>0\}$, such that $f\left( \begin{pmatrix}
@@ -53,20 +54,19 @@
 
 
 \begin{exa}
-    the Eisenstein series of weight $2k $ is defined as $G_{2k}(\tau)=\sum\limits_{(a,b)\in\mathbb{Z}^2}\frac{1}{(az +b)^{2k}}$ is a modular form.
+    the Eisenstein series of weight $2k $ is defined as $G_{2k}(\tau)=\sum\limits_{(a,b)\in\mathbb{Z}^2}\frac{1}{(az +b)^{2k}}$ is a modular form $SL_2(\mathbb{Z})$
 \end{exa}
 
 
-\section{Drinfeld setting}
+\section{Review on function field and polynomials}
 In Drinfeld setting, we will be working over the function field $\mathbb{F}_q(T)$ (the analogue to $\mathbb{Q}$) for some prime power $q$, Consequently , a field of positive characteristic and it is necessary to develop analytic and algebraic theory analogous to $\mathbb{C}$ in order to define the Drinfeld upper half plane (analogue to $\mathbb{H})$ and perform computation on it.
 Before elaborating on what are the Drinfeld modular form are and their properties we need to review and construct some tools and structures necessary for their definition .
 
-\subsection*{Review on polynomials and function field}
 \begin{defn}
     Let $K$ be a field, a function field $F/K$ is a finite extension of $K(\omega_1,...,\omega_n)$ such that the $\omega_i$ are transcendental over $K$, the maximal cardinality of subset of algebraically independent elements of $F$ over $K$ is called its transcendence degree.
 \end{defn}
 \begin{rem}
-    In this thesis , we will stay in rational function field setting (i.e $F/K$ is a finite extension of $K(T)$)
+    In this thesis , we will only consider algebraic funciton field (of transcedance degree 1) in particulary rational function field setting (i.e $F/K$ is a finite extension of $K(T)$)
 \end{rem}
 
 \begin{exa}
@@ -89,7 +89,7 @@ Before elaborating on what are the Drinfeld modular form are and their propertie
     Let $x,y \in \mathcal{O}\setminus \mathcal{O}^*$ we have $\frac{x}{y}\in \mathcal{O}$ or $\frac{y}{x}\in \mathcal{O}$, suppose $\frac{y}{x}\in \mathcal{O}$ we have $x+y = x(1+\frac{y}{x})$ and since $x\in \mathcal{O}\setminus \mathcal{O}^{*}$ and $1+\frac{y}{x} \in \mathcal{O}$ we have $x+y \in \mathcal{O}\setminus \mathcal{O}^{*}$ thus $\frak{p}=\mathcal{O}\setminus\mathcal{O}^{*}$ is the maximal ideal
 \end{proof}
 \begin{rem}
-    we will call the maximal ideal of a valuation ring its place and denote $\mathcal{O}_{\frak{p}}$ the valuation ring associated to the place $\frak{p}$ 
+    The maximal ideal of a valuation ring is called its place , we denote $\mathcal{O}_{\frak{p}}$ the valuation ring associated to the place $\frak{p}$ ,if $F/K$ is an algebraic function field $\mathcal{O}_\frak{p}$ is called a discrete valuation ring
 \end{rem}
 \begin{pro}\cite[Theorem 1.1.6]{Stichtenoth2009}\label{pro:principal}
     Let $\mathcal{O}_\frak{p}$ be a discrete valuation ring then we have:
@@ -102,12 +102,11 @@ Before elaborating on what are the Drinfeld modular form are and their propertie
     For the maximal ideal $\frak{p}$ of a valuation ring $\mathcal{O}_\frak{p}$ we call $\pi \in \mathcal{O}_\frak{p}$ a uniformizer such that $(\pi)=\frak{p}$.  
 \end{rem}
 \begin{defn}
-    Let $R$ be a ring, a discrete valuation of a ring is a map $v_\frak{p}:R\to \mathbb{Z} \cup \infty$ such that :
-
-    (i) $v_{\frak{p}}(xy)=v_{\frak{p}}(x)+v_{\frak{p}}(y)$
-    
-    (ii) $v_{\frak{p}}(x+y)\geq\min(v_\frak{p}(x),v_\frak{p}(y))$
-
+    discrete valuation of $F/K$ is a map $v_\frak{p}:R\to \mathbb{Z} \cup \infty$ such that :
+\newline(i) $v(xy)=v(x)+v(y)$
+\newline(ii) $v(x+y)\geq\min(v(x),v(y))$
+\newline(iii) there is a $z\in R$ such that $v(z)=1$
+\newline(iv)  $v(a)= 0$ $\forall a\neq 0, a\in K$
 \end{defn}
 
 \begin{rem}
@@ -116,15 +115,15 @@ Before elaborating on what are the Drinfeld modular form are and their propertie
 \end{rem}
 
 \begin{defn}\label{def:projetcive_line}
-    Let $K$ be a field, the projective space $\mathbb{P}^{n}(K)$ of dimension $n$ over $K$ is defined as the quotient set ${K^{n+1}\setminus \{(0,0)\}}/\sim$ where $(x_1,...,x_{n+1})\sim (y_1,...,y_{n+1})$ if there exists a $k\in K$ such that $(x_1,...,x_{n+1})=k(y_1,...,y_{n+1})$ (homogeneous coordinate, we use $(x_1:...:x_{n+1})$ in general as a notation to not get confused with the elements of $K^{n+1}$. The
- homogeneous coordinate $(x_1:...:x_{n+1})$ can be "normalized" by scaling the last coordinate as one :for $x_{n+1}\neq 0$ , $(x_1:...:x_{n+1})=x_{n+1}(\frac{x_1}{x_{n+1}}:...:1)=(\frac{x_{1}}{x_{n+1}}:...:1)$, for $x_{n+1}=0$ the points $(x_1:...:x_n:0)$ are called the points at infinity, if we embed ourselves in $K^{n+1}$ the point of $\mathbb{P}^{n}(K)$ are line, and the sacling can intuitively be seen as "projecting" the point which are a line passing through the origin, to the intersection of those lines with the hyperplan defined as $\{(x_1...,x_{n+1})\in K^{n+1}|x_{n+1}=1\}$ 
+    Let $K$ be a field, the projective space $\mathbb{P}^{n}(K)$ of dimension $n$ over $K$ is defined as the quotient set ${K^{n+1}\setminus \{(0,...,0)\}}/\sim$ where $(x_1,...,x_{n+1})\sim (y_1,...,y_{n+1})$ if there exists a $k\in K$ such that $(x_1,...,x_{n+1})=k(y_1,...,y_{n+1})$ (homogeneous coordinate, we use $(x_1:...:x_{n+1})$ in general as a notation to not get confused with the elements of $K^{n+1}$. The
+ homogeneous coordinate $(x_1:...:x_{n+1})$ can be "normalized" by scaling the last coordinate as one :for $x_{n+1}\neq 0$ , $(x_1:...:x_{n+1})=x_{n+1}(\frac{x_1}{x_{n+1}}:...:1)=(\frac{x_{1}}{x_{n+1}}:...:1)$, for $x_{n+1}=0$ the points $(x_1:...:x_n:0)$ are called the points at infinity, if we embed ourselves in $K^{n+1}$ the point of $\mathbb{P}^{n}(K)$ are line, and the scaling can intuitively be seen as "projecting" the point which are a line passing through the origin, to the intersection of those lines with the hyperplane defined as $\{(x_1...,x_{n+1})\in K^{n+1}|x_{n+1}=1\}$ 
 \end{defn}
 \begin{rem}
-    the projectif space of dimension one is called the projective line
+    the projective space of dimension one is called the projective line
 \end{rem}
 \begin{rem}
-    Since a place is generated by only one element, we can associate a place to  a polynomial or inverse of polynomial in $T$ in particular we can associate a place to the zero of such polynomial which lies in $\mathbb{F}_q\cup\infty=\mathbb{P}^1(\mathbb{F}_q)$ (the projective line ).
-    In that context we say that $\mathbb{F}_q(T)$ is the field of functions over the projective line $\mathbb{F}_q\cup\infty=\mathbb{P}^1(\mathbb{F}_q)$ .
+    Since a place is generated by only one element, we can associate a place to  a polynomial or inverse of polynomial in $T$ .
+    If we embed ourselves in the projective space , we say that $\mathbb{F}_q(T)$ is the field of functions over the projective line $\mathbb{F}_q\cup\infty=\mathbb{P}^1(\mathbb{F}_q)$ .
 \end{rem}
 
 \begin{pro}\label{pro:F_q_linear}
