@@ -21,15 +21,15 @@
 
 \tommy{I'll try to get suggestions from AI for the grammar and the phrasing As for AIMS policy, i think it should be fine as long as I don't copy the output directly into the file and use my own explanations and ideas.}
 
-The theory of modular forms plays a central role in modern Number Theory and Arithmetic geometry as the high degree of symmetry of these forms provides arithmetic information necessary for the study of Elliptic Curve and acts as a bridge between Number theory, Geometry and Harmonic analysis. 
+The theory of modular forms plays a central role in modern Number Theory and Arithmetic geometry as the high degree of symmetry of these forms provides arithmetic information necessary for the study of elliptic curve and acts as a bridge between Number theory, Geometry and Harmonic analysis. 
 
-Introduced by Vladimir Drinfeld in 1974 to prove the Langland conjecture for $GL_2$ over Global function field, Drinfeld modules serves as Function Field analogue to elliptic curve On the other hand the foundational theory of rank 2 Drinfeld Modular from, analogue to classical modular form defined over the Drinfeld upper half plane, was established by the work of Goss and Gekeler some of this foundational work include cusp expansion in parameter $t$ which leads to better understanding of properties such as the distribution of their zeros and their vanishing order at cusp. Later , F.Breuer , Basson and Pink developed the theory of higher rank Drinfeld Modular form where they generalised the expansion at cusps on the drinfeld Period domain using $u$-expansion (called $t$-expansion in Gekeler's work) and defined holomorphicity at cusp as having positive vanishing order in those expansion.
+Introduced by Vladimir Drinfeld in 1974 to prove the Langlands conjectures for $GL_2$ over Global function field, Drinfeld modules serves as Function Field analogue to elliptic curve On the other hand the foundational theory of rank 2 Drinfeld modular from, analogue to classical modular form defined over the Drinfeld upper half plane, was established by the work of Goss and Gekeler some of this foundational work includes cusp expansion in parameter $t$ which leads to better understanding of properties such as the distribution of their zeros and their vanishing order at cusp. Later , F.Breuer , D.Basson and R.Pink developed the theory of higher rank Drinfeld Modular form where they generalised the expansion at cusps on the drinfeld Period domain using $u$-expansion (called $t$-expansion in Gekeler's work) and defined holomorphicity at cusp as having positive vanishing order in those expansion.
 
-The main new results of this project are zeros location for certain partial Eisenstein series asscoiated to congruence subgroup which aren't covered by previous wroks. But, before discussing about that result, we will give an introductory work to the theory of drinfeld Modular form and their expansion at cusps while relating them to drinfeld module.
+The main new results of this project are zeros location for certain partial Eisenstein series asscoiated to congruence subgroup which are not covered by previous wroks. But, before discussing about that result, we will give an introductory work to the theory of drinfeld Modular form and their expansion at cusps while relating them to drinfeld module.
 
 The outline is as follow:\newline
 The rest of chapter 1 will cover some brief review of function field arithmetic and some identities that will be used later in this project.\newline
-Chapter 2 will introduce Rigid analytic geometry while while trying only focus only on necessary tool for the definition of Drinfeld modular forms.\newline
+Chapter 2 will introduce Rigid analytic geometry while focusing only on necessary tool for the definition of Drinfeld modular forms.\newline
 In chapter 3, we will finally define Drinfeld module and Drinfeld modular form for $GL(r,A)$ and Establish that the coefficent of drinfeld module are rank $q^h-1$ modular form for some $h$.\newline
 Through chapter 4, we will introduce rank 2 partial Eisenstein series $E^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)$ for $\Gamma(\frak{n})$ and then construct $S^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)=\sum\limits_{s \in \mathbb{F}_q^*} E^{(k)}_{\left(s\frac{u_1}{N},\frac{u_2}{N}\right)}(z)$ (for $k$ of the form $q^h-1$) which will be shown to be modular form for $\Gamma'=\{\gamma\in \operatorname{GL}(2,A)\mid \gamma\equiv \begin{pmatrix}a&0\\0&d\end{pmatrix} \left(\mod\frak{n}\right) \text{ and }a,d\in \mathbb{F}_q^*\}$ and then give and prove a theorem on their zeroes location analogue to Gekeler's result on partial eisenstein seires of $\Gamma(\frak{n})$, then we will give some fews others results on the zeroes of $H^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)=\sum\limits_{\gamma \in \Gamma(\frak{n}) \setminus \Gamma_0(\frak{n})} \left(E^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}|\gamma\right)(z)$ which are modular form for $\Gamma_0(\frak{n})$.
 
@@ -78,10 +78,10 @@ In Drinfeld setting, we will be working over the function field $\mathbb{F}_q(T)
 Before elaborating on what are the Drinfeld modular form are and their properties we need to review and construct some tools and structures necessary for their definition .
 
 \begin{defn}
-    Let $K$ be a field, a function field $F/K$ is a finite extension of $K(\omega_1,...,\omega_n)$ such that the $\omega_i$ are algebraically independent over $K$, the maximal cardinality of subset of algebraically independent elements of $F$ over $K$ is called its transcendence degree.
+    Let $K$ be a field, a field $F/K$ is called an algebraic function field if there exist $x\in F$ transcendental over $K$ such that $F$ is a finite extension of $K(x)$. $F$ is said to be a rational function field if $F=K(x)$.
 \end{defn}
 \begin{rem}
-    In this thesis, we will only consider algebraic function field (of transcendance degree 1) in particularly rational function field (i.e $F/K$ is a finite extension of $K(T)$).
+    In this thesis,we will only consider rational function field.
 \end{rem}
 
 \begin{exa}
@@ -115,8 +115,8 @@ Before elaborating on what are the Drinfeld modular form are and their propertie
          
     
      \item$\frak{p}$ is principal, 
-     \item if $\frak{p}$ is of the form $\pi \mathcal{O}$ for some $\pi \in \mathcal{O}$ then for all $x\in F$, $x$ can be written as $x=w\pi^n$ wehre $w\in \mathcal{O}^*$,
-    \item $\mathcal{O}_\frak{p}$ is principal and every non null ideal $I$ is of the form $I=\pi^{n}\mathcal{O}_\frak{p}$.
+     \item if $\frak{p}$ is of the form $\pi \mathcal{O}$ for some $\pi \in \mathcal{O}$ then for all $x\in F$, $x$ can be written as $x=w\pi^n$ where $w\in \mathcal{O}^*$,
+    \item $\mathcal{O}_\frak{p}$ is a principal ideal domain and every non null ideal $I$ is of the form $I=\pi^{n}\mathcal{O}_\frak{p}$.
     \end{enumerate}
 \end{pro}
 
@@ -235,9 +235,9 @@ For (i),first we can assume that $l<q-1$ since $l$ can be written as $(q-1)l'+l_
 Now suppose $q-1 \nmid l$ then $l$ can be written as $l=rd$ where $r,d\in \mathbb{N}$ and $\gcd(r,q-1)=1$, since $\mathbb{F}_q^*$ is a cyclic group, there is a $g\in \mathbb{F}_q^*$ such that for all $s\in \mathbb{F}_q^*$ and $g^l\neq 1$, there is a $i\in\mathbb{N}$ such that $s=g^i$ so $\sum\limits_{s\in \mathbb{F}_q^*}s^{l}=\sum\limits_{i=0}^{q-2}(g^{l})^i=\frac{1-g^{l(q-1)}}{1-g^l}=\frac{1-1}{1-g^l}=0$. Now suppose $q-1|l$, we have $l=0$, and $\sum\limits_{i=0}^{q-2}=1+...+1=-1$ ($q-1$ times the sum of $1$) Proving (ii).
 
   For (ii) ,$\prod\limits_{\substack{c\in \mathbb{F}^*_q\\c\neq s}}\left( X-cY \right)=\frac{\prod\limits_{\substack{c\in \mathbb{F}_q}}\left( X-cY \right)}{X(X-sY)}$ but  we know that :\newline 
-  $\prod\limits_{\substack{c\in \mathbb{F}_q^*}}\left( X-cY \right)=Y^q\prod\limits_{\substack{c\in \mathbb{F}_q^*}}\left( \frac{X}{Y}-c \right)=Y^q\left( \frac{X^q}{Y^q}-\frac{X}{Y}\right)=X^q-XY^{q-1}=X(X^{q-1}-Y^{q-1})$ 
+  $\prod\limits_{\substack{c\in \mathbb{F}_q}}\left( X-cY \right)=Y^q\prod\limits_{\substack{c\in \mathbb{F}_q}}\left( \frac{X}{Y}-c \right)=Y^q\left( \frac{X^q}{Y^q}-\frac{X}{Y}\right)=X^q-XY^{q-1}=X(X^{q-1}-Y^{q-1})$ 
   \newline
-  so $\prod\limits_{\substack{c\in \mathbb{F}_q^*}}\left( X-cY \right)=X(X^{q-1}-(sY)^{q-1})=X(X-sY)\sum\limits_{i=0}^{q-2}(s)^{i}Y^iX^{q-2-i}$
+  so $\prod\limits_{\substack{c\in \mathbb{F}_q}}\left( X-cY \right)=X(X^{q-1}-(sY)^{q-1})=X(X-sY)\sum\limits_{i=0}^{q-2}(s)^{i}Y^iX^{q-2-i}$
 hence
 \newline
 $\prod\limits_{\substack{c\in \mathbb{F}_q^*\\c\neq s}}\left( X-cY \right)=\frac{X(X-sY)\sum\limits_{i=0}^{q-2}(s)^{i}Y^iX^{q-2-i}}{X(X-sY)}=\sum\limits_{i=0}^{q-2}(s)^{i}Y^iX^{q-2-i}$.

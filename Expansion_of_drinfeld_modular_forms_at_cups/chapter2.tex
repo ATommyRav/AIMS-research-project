@@ -1,5 +1,5 @@
 \chapter{Rigid analytic geometry}
-The core arguments for the result in Chaprter 4 rely on non-Archimedean analysis (subsection 2.1) and drinfeld upper half plan (subsection 2.2). The rest of the present section supplies only the minimal rigid-analytic language needed to define the Drinfeld upper half-plane, Drinfeld period domain, Drinfeld modular form, to make the subsequent constructions coherent and establish in chapter 3 that the coefficient of drinfeld module are drinfeld modular form; Some proofs and precise definition of the general theory are omitted and standard references are given instead.
+The core arguments for the result in Chaprter 4 rely on non-Archimedean analysis (subsection 2.1) and drinfeld upper half plan (subsection 2.2). The rest of the present section supplies only the minimal rigid-analytic language needed to define the Drinfeld upper half-plane, Drinfeld period domain, Drinfeld modular form, to make the later constructions coherent and establish in chapter 3 that the coefficient of drinfeld module are drinfeld modular form; Some proofs and precise definition of the general theory are omitted and standard references are given instead.
 \section{Non-archimedean analysis}
 In this subsection, we will build a metric and a structure on $\mathbb{F}_q(T)$, which will allow us later to define concept analogue to holomorphicity/analyticity in $\mathbb{C}$.
 
@@ -68,7 +68,7 @@ Let $K$ be a field endowed with a non-archimedean valuation $v$ and $f\in K[X]$ 
 \section{Rigid analytic geometry}
 In this section, we will try make the definition as simple and intuitive as possible, but for a more precise and general definition, we strongly advise the reader to look in the document \cite{bgr1984}.
 \begin{defn}
-    A Tate algebra $T$ over some algebraically closed field $\bar{K}$ is denoted as $\bar{K}<X_1,...,X_n>=\{\sum\limits_{i\in \mathbb{N}^n}a_iX^i|a_i\in \bar{K} \,, |a_i| \to 0\} $ where $X^{(i_1,..i_n)}:=\prod\limits_{j=1}^n X_j^{i_j}$      
+    Let $K$, be a non archimedian field, a Tate algebra $T_n$ over $K$ is defined ${K}\langle X_1,...,X_n\rangle =\{\sum\limits_{i\in \mathbb{N}^n}a_iX^i|a_i\in \bar{K} \,, |a_i| \to 0\} $ where $X^{(i_1,..i_n)}:=\prod\limits_{j=1}^n X_j^{i_j}$      
     %The Tate algebra for the disk$D(0,r)$ is defined as $T_r=\{\sum\limits_{i\in \mathbb{Z}^n}a_iX^i|a_i\in \bar{K} \,, |a_ix^i| \to 0 \, \forall x \in D(0,r)\} $.
 \end{defn}
 \begin{comment}
@@ -82,24 +82,28 @@ In this section, we will try make the definition as simple and intuitive as poss
     A K-algebra $A$ is called affinoid if there is a surjective morphism of $K$-algebra from a Tate algebra $T_n$ into $A$, in other words an affinoid is a quotient of a Tate algebra.
 \end{defn}
 \begin{rem}
-    intuitively the element of an affinoid algebra can be seeing as the "analytic/holomorphic function", we will define more precisely latter what analytcity in rigid sense means.
+    intuitively the element of an affinoid algebra can be seeing as the "analytic/holomorphic function", we will define more precisely latter what analyticity in rigid sense means.
 \end{rem}
 \begin{defn}
-    An affinoid space $X$ is the spaces of maximal ideals of an Affinoid Algebra $A$ ($X=Sp_m(A)$).
+    An affinoid space $X$ is the spaces of maximal ideals of an affinoid Algebra $A$ ($X=Sp_m(A)$).
 \end{defn}
 
 \begin{rem}
-    As a subset of prime ideals, just like in classical algebraic geometry, $X$ can be endowed with the Zariski topology where the "functions" are elements of $A$ (so the "analytic function") and for $(X_i-a_i,...,X_n-a_n) \in X$,that we will associate with $a=(a_1,...,a_n)$, $f$ evaluated at $a$ ($f(a)$) is the class of $f$ ($\bar{f}$)  in the residue field $A/(a)$ and the closed subset of the topology are defined as the set of zeros of a set of analytic functions which means that they are of the form $\{a\in X | \exists f_1,...,f_m   \,, \forall i \in \{1,...,m\} \,,  f_i(a)=0\}$ . As the Zariski topology is too coarse to define analyticity and the topology induced by the ultramectric norm is too fine it is necessary to construct in the middle that will allow us to is the grothendieck topology which is roughly the data of admissible open and admissible covering (that will later be defined). A locally ringed space endowed with such topology and it's sheaf of function is called a rigid analytic space.
+    As a subset of prime ideals, just like in classical algebraic geometry, $X$ can be endowed with the Zariski topology where the "functions" are elements of $A$ (so the "analytic function") and for $(X_i-a_i,...,X_n-a_n) \in X$,that we will associate with $a=(a_1,...,a_n)$, $f$ evaluated at $a$ ($f(a)$) is the class of $f$ ($\bar{f}$)  in the residue field $A/(a)$ and the closed subset of the topology are defined as the set of zeros of a set of analytic functions which means that they are of the form $\{a\in X | \exists f_1,...,f_m   \,, \forall i \in \{1,...,m\} \,,  f_i(a)=0\}$ . As the Zariski topology is too coarse to define analyticity and the topology induced by the ultramectric norm is too fine it is necessary to construct in the middle that will allow us to is the Grothendieck topology which is roughly the data of admissible open and admissible covering (that will later be defined). A locally ringed space endowed with such topology and it's sheaf of function is called a rigid analytic space.
 \end{rem}
 
 \begin{defn}
 The supremum norm is defined as $||f||_{\sup}=\sup\limits_{x\in X}|f(x)|$.
 \end{defn}
-
+\begin{pro}\cite{BGR84}\label{pro:maximum_modulus}
+    Let $A$ be an affinoid algebra, then maximum modulus principal holds for $||.||_{\sup}$ on $A$. An equivalent statement is that analytic function on the affinoid space $X = Sp(A)$ are bounded and must reach their bound. 
+\end{pro}
+\begin{comment}    
 \begin{defn}
     The Gauss norm on $T_n$ is defined by $||f||=\sup\{|a_i| | \forall a_i \in \{\text{coefficients of f}\}\}$
     The Gauss norm on an affinoid algebra is defined the same way.
 \end{defn}
+\end{comment}
 
 
 
@@ -114,11 +118,11 @@ A rational affinoid of a space $X$ is a space $U$ such that there exist $f_1,...
     Rational affinoid are affinoid subdomain.
 \end{rem}
 \begin{defn}
-    An open subset $U\subset X$ is called admissible if there exist a covering $\cup_{i}U_i=U$ by affinoid subdomains such that for all morphism $\varphi:Y \to X$ of affinoid $K$-spaces such that the covering $(\varphi^{-1}(U_i)_i)$ of $Y$ admit a refinement by finite affinoid subdomains . A family of admissible subset of $X$ is called admissible covering if $\cup_i U_i=U$ and for any morphisms of affinoid spaces $\varphi : Y\to X $ with $\varphi(Y) \subset U$ the covering $\varphi^{-1}(U_i)$ of $Y$ admits a refinement by finitely many affinoid subdomains.
+    An open subset $U\subset X$ is called admissible if there exist a covering $\cup_{i}U_i=U$ by affinoid subdomains such that for all morphism $\varphi:Y \to X$ of affinoid $K$-spaces, the covering $(\varphi^{-1}(U_i)_i)$ of $Y$ admit a refinement by finite affinoid subdomains . A family of admissible subset of $X$ is called admissible covering if $\cup_i U_i=U$ and for any morphisms of affinoid spaces $\varphi : Y\to X $ with $\varphi(Y) \subset U$ the covering $\varphi^{-1}(U_i)$ of $Y$ admits a refinement by finitely many affinoid subdomains.
 \end{defn}
-\begin{pro}\label{pro:banach_tate}
-    \cite[(corollary   chapter 5)]{BGR84} $T_n$ is a Banach algebra %satisfying the maximum modulus principle and the Gauss norm $||.||$ and the supremum norm $||.||_{\sup}$ coincide  on $T_n$
-\end{pro}
+%\begin{pro}\label{pro:banach_tate}
+ %   \cite[(corollary   chapter 5)]{BGR84} $T_n$ is a Banach algebra %satisfying the maximum modulus principle and the Gauss norm $||.||$ and the supremum norm $||.||_{\sup}$ coincide  on $T_n$
+%\end{pro}
 
 \liam{math mode for $f$}
 
@@ -144,7 +148,7 @@ Now the Drinfeld upper half plane is defined as $\Omega=\mathbb{C}_\infty-K_\inf
     From now we will denote $|.|_\infty$ by $|.|$ ,our function field will be $K=\mathbb{F}_q(T)$.
 \end{rem}
 \begin{rem}
-    The norm $|.|$ on $K_\infty$ extend on $\mathbb{C}_\infty$ in a way such that for $z\in \mathbb{C}_\infty$ $|z|=|a_0|^{\frac{1}{n}}$ where $n$ and $a_0$ are respectively the degree and the constant term of the minimal polynomial of $z$ over $K_\infty$.
+    The norm $|.|$ on $K_\infty$ extend on $\mathbb{C}_\infty$ in a way such that for $z\in \mathbb{C}_\infty$ $|z|=|\frac{a_0}{a_n}|^{\frac{1}{n}}$ where $n$ and $a_0$ are respectively the degree and the constant term of the minimal polynomial of $z$ over $K_\infty$.
 \end{rem}
 \begin{comment}
 \begin{rem}
@@ -171,7 +175,7 @@ As we saw before we can evaluate functions at the place $\infty$ and we can have
     The set $B=\{(R_1,...,R_r) \in K_\infty^r | |R_i|\leq1 ,\forall i\in \{1,...,r\}\}$ is compact
 \end{cor}
 \begin{proof}
-    Since every sequence in $B$ are bounded, by \ref{pro:bounded_subconverge} admit a convergent subsequence hence the compctness 
+    Since every sequence in $B$ are bounded, by Proposition \ref{pro:bounded_subconverge} admit a convergent subsequence hence the compctness 
 \end{proof}
 
 \begin{comment}
@@ -242,7 +246,7 @@ Let $f(z)=\sum\limits_{i\geq=0}\beta_iz^i$ such that $\sup\limits_i{|\beta_i|}=M
 \end{rem}
 \end{comment}
 \begin{pro}\label{pro:surjective}
-    if $f$ is an entire not constant function on $\mathbb{C}_\infty $, the equation $w=f(z)$ always have a solution in $z\in \mathbb{C}$ \cite[proposition 2.13]{Goss1996}.
+    if $f$ is an entire not constant function on $\mathbb{C}_\infty $, the equation $w=f(z)$ always have a solution in $z\in \mathbb{C}_\infty$ \cite[proposition 2.13]{Goss1996}.
 \end{pro}
 \section{Drinfeld period domain}
 The Drinfeld period domain of rank $r\geq 1$ over $K_\infty$ is defined as the set of points $(\omega_1:...:\omega_r)\in \mathbb{P}^{-1}(\mathbb{C}_\infty)$ where $\omega_1,...,\omega_r$ are $K_\infty$-linearly independent (to normalize the coordinate we can assume that $\omega_r=1$) in other words $\Omega^{r}:=\{(\omega_1,...,\omega_r)^{T}\in\mathbb{C}^{r}_\infty|\omega_1,...,\omega_r \,\,\,  K_\infty\text{-linearly independent and $\omega_r=1$}\}$.
@@ -301,7 +305,7 @@ For $r=2$, $\Omega^2$ is $\Omega$.
 
     Now let $f:Y\to X\subset \mathbb{C}_\infty^r$ a morphism of affinoid space such that $f(Y)\subset \Omega^r$ and set \newline $S=\{l\in \mathcal{O}_{K_\infty}^r:\max\limits_i|l_i|=1\}$ as we have seen previously $S$ is compact as it is the a bounded subset of $K_\infty$.
 
-    Let $l\in S$ and define $g_l=l\circ f$ because $f(Y)\subset \Omega^r$, $g_l$ has no zero in $Y$ ,since $Y$ is an affinoid space $g_l$ is an analytic non vanishing regular function on $Y$, $g_l$ is bounded in particular there exist  $M_{l},m_{l}$ such that for all $y\in Y$ ,$\infty >M_{l}\geq|g_{l}(y)|\geq m_{l}>0$ then there exist a $n(l)$ such that$\infty >|\pi|^{-n(l)}>M_{l}\geq|g_{l}(y)|\geq m_{l}>|\pi|^{n(l)}>0$
+    Let $l\in S$ and define $g_l=l\circ f$ because $f(Y)\subset \Omega^r$, $g_l$ has no zero in $Y$ ,since $Y$ is an affinoid space $g_l$ is an analytic non vanishing regular function on $Y$, by Proposition \ref{pro:maximum_modulus} $g_l$ is bounded and reach it's bound which means there exist  $M_{l},m_{l}$ such that for all $y\in Y$ ,$\infty >M_{l}\geq|g_{l}(y)|\geq m_{l}>0$ then there exist a $n(l)$ such that$\infty >|\pi|^{-n(l)}>M_{l}\geq|g_{l}(y)|\geq m_{l}>|\pi|^{n(l)}>0$
     Now ,if we pose $U_l=\{l'\in S:l'=ul+\pi^{n(l)+1}x \text{ for some } u\in \mathcal{O}^*_\infty, x\in \mathcal{O}^r_\infty \} .$
     these $U_l$ are open neighbourhoods of $l\in S$ if $l'\in U_l$ then 
 

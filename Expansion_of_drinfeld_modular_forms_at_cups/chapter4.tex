@@ -4,7 +4,7 @@
 
 
 \begin{pro}\label{pro:pi}
-    Let $e_C$ a endomorphism of $\mathbb{C}_\infty$ defined by $e_c(z)=\sum\limits_{i=0}^\infty \frac{z^{q^i}}{D_i}$, then we have $e_C(z)=z\prod\limits_{0\neq a\in\pi A}\left(1-\frac{z}{a}  \right)$, where $\tilde{\pi}^{q-1}$ is $K_\infty$-rational in particular $\tilde{\pi}^{q-1}=-(T^q-T)\left(\sum\limits_{a \in A}\frac{1}{a^{q-1}}\right)$.
+    Let $e_C$ a endomorphism of $\mathbb{C}_\infty$ defined by $e_c(z)=\sum\limits_{i=0}^\infty \frac{z^{q^i}}{D_i}$, then we have $e_C(z)=z\prod\limits_{0\neq a\in\pi A}\left(1-\frac{z}{a}  \right)$, where $\tilde{\pi}^{q-1}$ is $K_\infty$-rational in particular $\tilde{\pi}^{q-1}=-(T^q-T)\left(\sum\limits_{0\neq a \in A}\frac{1}{a^{q-1}}\right)$.
     %$\tilde{\pi}=\prod\limits_{i}^\infty\left(1-\frac{[i]}{[i+1]} \right)$
 \end{pro}
 
@@ -79,8 +79,8 @@
     With the notation from above, we have :
     \begin{enumerate}[label=(\roman*)]
     \item $\log_A(X)=\tilde\pi^{-1}\log_c(\tilde\pi X)$
-    \item the $i$-th coefficient of $\log_A$ is $-\frac{\pi^{q^i-1}}{L_i}$
-    \item $|\frac{\tilde\pi^{q^i-1}}{D_i}|=1$
+    \item the $i$-th coefficient of $\log_A$ is $(-1)^i\frac{\pi^{q^i-1}}{L_i}$
+    \item $|\frac{\tilde\pi^{q^i-1}}{L_i}|=1$
     \end{enumerate}
 \end{pro}
 \begin{proof}
@@ -138,10 +138,10 @@ Now denote $f(a)=\rho_a(X^{-1})X^{|a|}$, and $t_a(z)=t(az)=e_{L}^{-1}(\tilde{\pi
 Let $\mathcal{F}=\{z\in \Omega | |z|=|z|_i\geq1\}$, $\mathcal{F}$ is called the fundamental domain and denote  $\mathcal{F}_s=\{z\in \Omega | |z|=|z|_i=q^s\}$.
 \end{defn}
 \begin{rem}
-    From Proposition \ref{pro:surjective} then map $z \mapsto e_A(z)\in\mathbb{C}$ is surjective and by $A$-periodicity of $e_A$ if $\log_q|\omega|\geq0$, $\omega$ must have a pre-image in $\mathcal F$.
+    From Proposition \ref{pro:surjective}, the map $z \mapsto e_A(z)\in\mathbb{C}$ is surjective and by $A$-periodicity of $e_A$ if $\log_q|\omega|\geq0$, $\omega$ must have a pre-image in $\mathcal F$.
 \end{rem}
 \begin{defn}
-    Let $f:\mathbb{C}_\infty\to \mathbb{C}_\infty$, the spectral norm on $\mathcal{F}_s$ is defined by $||f||_s=\sup\limits_{z\in\mathcal{F}_s}||f(z)||=\max\limits_{z\in\mathcal{F}_s}||f(z)||$ (the maximum exists by compactness).
+    Let $f:\mathbb{C}_\infty\to \mathbb{C}_\infty$, the spectral norm on $\mathcal{F}_s$ is defined by $||f||_s=\sup\limits_{z\in\mathcal{F}_s}||f(z)||=\max\limits_{z\in\mathcal{F}_s}||f(z)||$.
 \end{defn}
 \begin{pro}\label{pro:e_inequalities}
     Let $z\in \mathbb{C}_\infty$ such that $|z|=|z|_i\geq1$ and $x,y \in \mathbb{F}_q(T)$, if $|x|<|y|$ then, then we have $|e_A(xz)|<|e_A(yz)|$ and if $|x|=|y|$ then, then we have $|e_A(xz)|=|e_A(yz)|$.
@@ -206,7 +206,7 @@ since $\left(q^{\frac{q^{d+1}(q^k-1)}{q-1}+(s-d)(q^{d+k}-q^d)} \right)>1$  we ha
 \begin{pro}
    Let $L=\tilde\pi A$ and define, $E_k=E_{k,\Lambda}$  and $E_k(L)=\sum\limits_{\lambda\in L} \frac{1}{\lambda^k}$,then we have     $\tilde{\pi}^{-k}E_k(z)=E_k(L)-\sum\limits_{\textbf{a monic }}G_{k,L}(t_a)$.
 
-   Where $E_k(L)=\sum\limits_{\lambda\in L} \frac{1}{\lambda^k}$
+   Where $E_k(L)=\sum\limits_{\lambda\in L\setminus \{0\}} \frac{1}{\lambda^k}$
 \end{pro}
 \begin{proof}
 We have $\tilde{\pi}^{k} S_{k,L}(z)=\tilde{\pi}^{k}\sum\limits_{ a_2\in A}\frac{1}{(z-\tilde{\pi}^{k}a_2)^k}$,  
@@ -268,7 +268,7 @@ $\tilde{\pi}^{-k}E_k(z)=E_k(L)-\sum\limits_{\substack{\textbf{ a monic }\\deg(a)
 \section{t-expansion of rank 2 partial Eisenstein series for the principal congruence subgroup}
 \begin{defn}
     Let $k$ be a positive integer and $u=(\frac{u_1}{N},\frac{u_2}{N})\in \frak{n}^{-1}A^2 - A^2$, the rank 2 partial Eisenstein series $E_u^{(k)}$ of weight $k$ for the congruence subgroup $\Gamma(\frak{n})$ is defined by \newline
-    $E_u^{(k)}(z)=\sum\limits_{\substack{(a_1,a_2)\in K^2 \\ (a_1,a_2)\equiv u \mod A}}\frac{1}{(a_1z+a_2)^k}$ these series can be easily verified to be modular for $\Gamma(\frak{n})$.
+    $E_u^{(k)}(z)=\sum\limits_{\substack{(a_1,a_2)\in K^2 \\ (a_1,a_2)\equiv u \mod A}}\frac{1}{(a_1z+a_2)^k}$, these series are modular for $\Gamma(\frak{n})$.
 \end{defn}
 
 \begin{pro}
@@ -354,7 +354,7 @@ $\log_q|e_A(\frac{u_1}{N}z)|$=$\begin{cases}
     \cite[ Theorem 3.1]{Gekeler2012}
     suppose that $u_1\neq 0$. For $i = 0, 1, 2, . . .$, the partial Eisenstein series $E_u^{(k)}$ has $\gamma_i(k)q^{i+1}$ zeros (counted
 with multiplicity) in $\mathcal{F}_{\delta-d_1+i}$ and no other zeros in F . If $u_1 = 0$, $E_u^{(k)}$
-u has no zeros in F.
+u has no zeros in F. (where $\gamma_i(k)$ defined as the number of zero $x$ of $G_{k,A}$ such that $\log_q|x|=q\frac{q^i-1}{q-1}$)
 \end{thm}
 
 \section{Expansion at other cusps}
@@ -369,17 +369,18 @@ The expansion of a holomorphic function at a cusp $c$ is the expansion of $g=(f|
 for cusp $c$ just like for $\infty$ we want a local parameter that is invariant under the translation of $\Gamma_0(\frak{n})$ in other words we want the matrix of the form $\begin{pmatrix}1 & b \\ 0 & 1 \end{pmatrix}$ in $\text{stab}\gamma^{-1}\Gamma_0(\frak{n})\gamma(\infty)$ and $b$ goes through some maximal fractional ideal $\frak{b}$ and we build our uniformizer as $t_{\frak{b}}(z)=\frac{1}{e_\frak{b}(z)}$ and if $\frak{b}=N^{-1}(P)=\frac{P}{N}A$ we have $t_\frak{b}(z)=\left(\frac{P}{N}\right)^{-1}t_A(z)=\left( \frac{P}{N} \right)^{-1}\tilde\pi^{-1}t(z)$ therefore we can apply the same expansion method we have seen before.   
 
 
-\section{Results on zeros location of Partial Eisenstein series for other congruence subgroups}
+\section{Results on zeros location for non principal congruence subgroups}
 
 Similarly to the congruence subgroup $\Gamma(\frak{n})$, where $\frak{n}=(N)$, we would like to construct partial eisensetein series modular for $\Gamma'=\{\gamma\in \operatorname{GL}(2,A)\mid \gamma\equiv \begin{pmatrix}a&0\\0&d\end{pmatrix} \left(\mod\frak{n}\right) \text{ and }a,d\in \mathbb{F}_q^*\}$.  
 
 A natural candidate is $S^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)=\sum\limits_{s \in \mathbb{F}_q^*} E^{(k)}_{\left(s\frac{u_1}{N},\frac{u_2}{N}\right)}(z)$
 
-\begin{thm}for $k$ of the form $q^h-1$, the series defined above is modular for 
+\begin{thm}for $k$ of the form $q^h-1$, the series defined above is a modular fo weight $k$ and type $0$ for 
 
 $\Gamma'=\{\gamma\in \operatorname{GL}(2,A)\mid \gamma\equiv \begin{pmatrix}a&0\\0&d\end{pmatrix} \mod \frak{n} \text{ and }a,d\in \mathbb{F}_q^*\}$
 \end{thm}
 \begin{proof}
+As afinite sum of partial eisenstein series, $S^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}$ is analytic and holomorphic at cups, it remains to verify invariance by the slash operator.\newline  
 Let $\gamma \in \Gamma'$, for $s\in \mathbb{F}_q^*$, we have 
 \begin{align*}
 E^{(k)}_{\left(s\frac{u_1}{N},\frac{u_2}{N}\right)}(\gamma\cdot z)&=\sum\limits_{\substack{(b_1,b_2)\in A^2 }}\frac{1}{((b_1+s\frac{u_1}{N})\gamma\cdot z+(b_2+\frac{u_2}{N}))^k}\\
@@ -446,7 +447,7 @@ First, from Proposition \ref{pro:Gk_coefficient}, we have \begin{align*}
     \sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z+az))&=\sum\limits_{s \in \mathbb{F}_q^*}\sum\limits_{i=0}^{h-1}\beta_i\left( \frac{1}{e_{A}\left(\frac{u_2}{N}\right)+se_{A}\left(\frac{u_1}{N}z\right)+e_{A}(az)} \right)^{q^h-q^i} \\
 \end{align*}
 
-Where $\beta_i$ are the $q^i$-th coefficient of $\log_A$ and from \eqref{pro:log_A1} we have $\beta_i=\frac{\tilde\pi^{q^i-1}}{L_i} $ and $\nu_\infty(\beta_i)=0$
+Where $\beta_i$ are the $q^i$-th coefficient of $\log_A$ and from \eqref{pro:log_A1} we have $\beta_i=(-1)^i\frac{\tilde\pi^{q^i-1}}{L_i} $ and $\nu_\infty(\beta_i)=0$
 \newline
 now let us set $b_a(z)=e_{A}\left(\frac{u_2}{N}\right)+e_{A}(az)$
 \newline
@@ -832,7 +833,7 @@ Set $\frak{n}=(N)$, consider the the quotient group  ${\Gamma(\frak{n}) \setminu
     a & b \\ 0 & d
 \end{pmatrix}\in GL(2,A/N) \}  $ and now consider \newline $H^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)=\sum\limits_{\gamma \in \Gamma(\frak{n}) \setminus \Gamma_0(\frak{n})} \left(E^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}|\gamma\right)(z)=\sum\limits_{\gamma \in \Gamma(\frak{n}) \setminus \Gamma_0(\frak{n})}\sum\limits_{\substack{(\alpha_1,\alpha_2)\in (N^{-1}A)^2 \\ (\alpha_1,\alpha_2)\equiv u \mod A}}j(z,\gamma)^{-k}\frac{1}{(\alpha_1 (\gamma \cdot z)+\alpha_2)^k}$.
 \begin{pro}
-     With the above notation $H^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}$ is a modular form for $\Gamma_0{\frak{(n)}}$ and if $\gcd(u_1,N)=1$ $H^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)=N^k\sum\limits_{\bar a\in (A/N)^*}\sum\limits_{a\in \bar a}G_{k,A}(t_A(az))$. 
+     With the above notation $H^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}$ is a modular form for $\Gamma_0{\frak{(n)}}$ and if $\gcd(u_1,N)=1$ $H^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)=-N^k\sum\limits_{\bar a\in (A/N)^*}\sum\limits_{a\in \bar a}G_{k,A}(t_A(az))$. 
 \end{pro}
 \begin{proof}
     
@@ -862,7 +863,7 @@ thus, as we saw before $H^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)=-N
     If $\gcd(u_1,N)>1$ then $H^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)=0$.
 \end{pro}
 \begin{proof}
-   From \ref{eq:lasts} $\sum\limits_{\substack{(\alpha_1,\alpha_2)\in (N^{-1}A)^2 \\ (\alpha_1,\alpha_2)\equiv u \mod A}}j(z,\gamma)^{-k}\frac{1}{(\alpha_1 (\gamma \cdot z)+\alpha_2)^k}=\sum\limits_{(x,y)\in A^2}\frac{N^k}{(au_1 + xN)z+(bu_1+du_2+yN)^k}$
+   From \ref{eq:lasts} $\sum\limits_{\substack{(\alpha_1,\alpha_2)\in (N^{-1}A)^2 \\ (\alpha_1,\alpha_2)\equiv u \mod A}}j(z,\gamma)^{-k}\frac{1}{(\alpha_1 (\gamma \cdot z)+\alpha_2)^k}=\sum\limits_{(x,y)\in A^2}\frac{N^k}{((au_1 + xN)z+(bu_1+du_2+yN))^k}$
     if we pose $\gcd(u_1,N)=g_1$ and $u_1=u_1'g_1$ and $N=N'g_1$ we have \newline
     $\sum\limits_{\substack{(\alpha_1,\alpha_2)\in (N^{-1}A)^2 \\ (\alpha_1,\alpha_2)\equiv u \mod A}}j(z,\gamma)^{-k}\frac{1}{(\alpha_1 (\gamma \cdot z)+\alpha_2)^k}=\sum\limits_{(x,y)\in A^2}\frac{N^k}{((au_1 + xN)z+g_1(bu'_1+d\frac{u_2}{g_1}+yN'))^k}$
     since $u'_1$ invertible modulo $(N')$, $y$ go through all $A$ and $b$ go though the set representative of class modulo $(N)$ thus through each representative of class modulo $(N')$ $[(N):(N')]$ time (as it is the size of the kernel of $A/N\to A/N'$) which is divisible by $q$, we have $bu_1+du_2+yN$ go through all of $d\frac{u_2}{N}+A$ so we get \newline  
