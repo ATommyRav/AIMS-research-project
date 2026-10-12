@@ -66,7 +66,7 @@ Let $K$ be a field endowed with a non-archimedean valuation $v$ and $f\in K[X]$ 
 \end{comment}
 
 \section{Rigid analytic geometry}
-In this section, we will try make the definition as simple and intuitive as possible, but for a more precise and general definition, we strongly advise the reader to look in the document \cite{bgr1984}.
+In this section, we will try make the definition as simple and intuitive as possible, but for a more precise and general definition, we strongly advise the reader to look in the document \cite{bgr1984}, epsecially for the precise defintion of Grothendieck Topology.
 \begin{defn}
     Let $K$, be a non archimedian field, a Tate algebra $T_n$ over $K$ is defined ${K}\langle X_1,...,X_n\rangle =\{\sum\limits_{i\in \mathbb{N}^n}a_iX^i|a_i\in \bar{K} \,, |a_i| \to 0\} $ where $X^{(i_1,..i_n)}:=\prod\limits_{j=1}^n X_j^{i_j}$      
     %The Tate algebra for the disk$D(0,r)$ is defined as $T_r=\{\sum\limits_{i\in \mathbb{Z}^n}a_iX^i|a_i\in \bar{K} \,, |a_ix^i| \to 0 \, \forall x \in D(0,r)\} $.
@@ -82,7 +82,7 @@ In this section, we will try make the definition as simple and intuitive as poss
     A K-algebra $A$ is called affinoid if there is a surjective morphism of $K$-algebra from a Tate algebra $T_n$ into $A$, in other words an affinoid is a quotient of a Tate algebra.
 \end{defn}
 \begin{rem}
-    intuitively the element of an affinoid algebra can be seeing as the "analytic/holomorphic function", we will define more precisely latter what analyticity in rigid sense means.
+    Intuitively the element of an affinoid algebra can be seeing as prototype of "analytic/holomorphic function", we will define more precisely latter what analyticity in rigid sense means.
 \end{rem}
 \begin{defn}
     An affinoid space $X$ is the spaces of maximal ideals of an affinoid Algebra $A$ ($X=Sp_m(A)$).
@@ -143,7 +143,7 @@ Let $K$ be a rational function field over $\mathbb{F}_q$, in our case $K=\mathbb
 We can now evaluate functions of $\mathbb{F}_q(T)$ at "infinity" :$\infty$ by defining for $x \in \mathbb{F}_q(T)$, $x(\infty)$ to be the value of $x$ in the residue field $\frac{\mathcal{O}_{\infty}}{\frak{m_{\infty}}}$ if $x \in \mathcal{O_{\infty}}$ and $x(\infty)=\infty$ otherwise.
 We can intuitively see and define the elements which are "regular away from infinity" (i.e don't blow up except at infinity ) ,for $K=\mathbb{F}_q(T)$ ,that ring is $A=\mathbb{F}_q[T]$ ,$A$ will the be analogue to $\mathbb{Z}$.
 Now we want to define something equivalent to $\mathbb{C}$ in function field setting to get a complete algebraically closed field, which means, we need to complete $K=\mathbb{F}_q(T)$ with respect to $|.|_\infty$ let that completion be $K_\infty$ which is $\mathbb{F}_q((\pi))=\{\sum\limits_{k=n}^{\infty}a_k\pi^k \mid a_k\in\mathbb{F}_q,n\in\mathbb{Z}\}$ the field of Laurent series in $\pi$ if $K=\mathbb{F}_q(T)$ (analogue to $\mathbb{R}$) and denote $C_{\infty}$ the completion of an algebraic closure of $K_\infty$, ($C_{\infty}$ is analogue to $\mathbb{C}$.
-Now the Drinfeld upper half plane is defined as $\Omega=\mathbb{C}_\infty-K_\infty$ and equivalently as $\Omega=\mathbb{P}^1(\mathbb{C}_\infty)\setminus \mathbb{P}^1(\mathbb{K}_\infty)$.
+Now the Drinfeld upper half plane is defined as $\Omega=\mathbb{C}_\infty\setminus K_\infty$ and equivalently as $\Omega=\mathbb{P}^1(\mathbb{C}_\infty)\setminus \mathbb{P}^1(\mathbb{K}_\infty)$.
 \begin{rem}
     From now we will denote $|.|_\infty$ by $|.|$ ,our function field will be $K=\mathbb{F}_q(T)$.
 \end{rem}
@@ -172,10 +172,11 @@ As we saw before we can evaluate functions at the place $\infty$ and we can have
     since $(u_n)_n\subset K_\infty$ is bounded then there is a $k_0$ such that $u_n=\sum\limits_{k=k_0}^\infty \omega_{n,k}(\pi)^k$ where $\pi$ is the uniformizer of the place of $\mathcal{O}_\infty$ for example $\pi=\frac{1}{T}$ and $\omega_{n,k}\in \mathbb{F}_q$, so each $(\omega_{n,k})_n$ are subsequence of $\mathbb{F}_q$ which is finite so for any adherent value $v_0$ of $\omega_{n,k_0}$ there are infinitely many subsequence $u_{n_0}=\sum\limits_{k=k_0}^\infty \omega_{n_0,k}(\pi)^k$ such that $\omega_{n_{(0)},k_0}=v_0$ now if we take $(u_{n_0,k})_{n_0}$ we get that the $k_0$ coefficient of each element of the sequence is constant and if apply the same construction we did for the $k_0$ coefficient of $(u_{n,k})_n$ to the $k_0+1$ coefficient of $(u_{n_0,k})_n$ we get  subsequence of $(u_{n,k})_n$ where the $k_0$ and $k_0+1$ coefficient of each element of the subsequence are constant by doing the same reasoning we can construct subsequence of $(u_{n,k})_n$ whose coefficient stabilize one after another hence that sequence admits a convergent subsequence.
 \end{proof}
 \begin{cor}\label{cor:compact}
-    The set $B=\{(R_1,...,R_r) \in K_\infty^r | |R_i|\leq1 ,\forall i\in \{1,...,r\}\}$ is compact
+    The set $B=\{(R_1,...,R_r) \in K_\infty^r | \max\limits_{1\leq i\leq r}|R_i|=1 ,\forall i\in \{1,...,r\}\}$ is compact
 \end{cor}
 \begin{proof}
-    Since every sequence in $B$ are bounded, by Proposition \ref{pro:bounded_subconverge} admit a convergent subsequence hence the compctness 
+    Let $j\in\{1,..,r\}$ and et $B_j=\{(R_1,...,R_r) \in K_\infty^r | \max\limits_{1\leq i\leq r}|R_i|=|R_j|=1 ,\forall i\in \{1,...,r\}\}$
+    Since every sequence in $B_j$ are bounded, by Proposition \ref{pro:bounded_subconverge} admit a convergent subsequence whose limit is in $B_j$ as the norm of the $r$-th coordinate is constant, hence the compactness of the $B_j$ and since $B=\cup_{1\leq j\l·eq r}B_j$, $B$ is compact
 \end{proof}
 
 \begin{comment}
@@ -274,7 +275,7 @@ For $r=2$, $\Omega^2$ is $\Omega$.
    Let $\Omega^r_n=\{\omega\in \Omega^r| h(\omega)\geq |\pi|^{n}\}$ , then for all $\omega\in \Omega^r_n$ satisfy $1\leq|\omega|\leq q^n$
 \end{lem}
 \begin{proof}
-    it follows from the definition of the norm and the fact that $\omega_r=1$
+    Since $\omega_r=1$ and $\omega\mapsto \omega_r $ is unimodular, we have $1\geq\frac{1}{|\omega|}\geq |\pi|^n$, hence $1\leq{|\omega|}\leq |\pi|^{-n}$
 \end{proof}
 
 \begin{pro}\label{pro:geq_1}
@@ -307,9 +308,7 @@ For $r=2$, $\Omega^2$ is $\Omega$.
 
     Let $l\in S$ and define $g_l=l\circ f$ because $f(Y)\subset \Omega^r$, $g_l$ has no zero in $Y$ ,since $Y$ is an affinoid space $g_l$ is an analytic non vanishing regular function on $Y$, by Proposition \ref{pro:maximum_modulus} $g_l$ is bounded and reach it's bound which means there exist  $M_{l},m_{l}$ such that for all $y\in Y$ ,$\infty >M_{l}\geq|g_{l}(y)|\geq m_{l}>0$ then there exist a $n(l)$ such that$\infty >|\pi|^{-n(l)}>M_{l}\geq|g_{l}(y)|\geq m_{l}>|\pi|^{n(l)}>0$
     Now ,if we pose $U_l=\{l'\in S:l'=ul+\pi^{n(l)+1}x \text{ for some } u\in \mathcal{O}^*_\infty, x\in \mathcal{O}^r_\infty \} .$
-    these $U_l$ are open neighbourhoods of $l\in S$ if $l'\in U_l$ then 
-
-    $l'(f(y))=ul(f(y))+\pi^{n(l)+1}x(f(y))$.
+    these $U_l$ are open neighbourhoods of $l\in S$ if $l'\in U_l$ then $l'(f(y))=ul(f(y))+\pi^{n(l)+1}x(f(y))$.
 
     since $f$ is a morphisme , each $f_i$ is analytic thus $|f_i(y)|$ is bounded by Some $B$ and by taking $n(l)+1$ to be large enough such that $|\pi^{n(l)+1}|B<m_l$  , we have 
     \newline$|\pi^{n(l)+1}x(f(y))|< |\pi|^{n(l)+1}|f(y)|\leq|\pi|^{n(l)+1}B<m_l\leq| g_l(y)|= |l(f(y))|$
@@ -322,12 +321,7 @@ For $r=2$, $\Omega^2$ is $\Omega$.
 
     $  |\pi|^{-n(l)} \geq |l'(f(y)|=|l(f(y))|\geq |\pi|^{n(l)}$ thus every $l'\in U_l$ have the same lower bound . the $U_l$ cover $S$ and $S$ is compact . Hence there is finitely many $l^{(1)},...,l^{(s)}$ such that $S=U_{l^{(1)}}\cup...\cup U_{l^{(s)}}$ .
 
-    if we put $N=\max\limits_{j}n(l^{(i)})$ then every unimodular $l\in S$ satisfy $  |\pi|^{-N} \geq |l(f(y))|\geq |\pi|^{N}$ $\forall y \in Y$, hence for all $l^{(1)},l^{(2)}$ unimodular, we have $  |\pi|^{-2N} \geq \frac{|l^{(1)}(f(y))}{|l^{(2)}(f(y))}|\geq |\pi|^{2N}$ $\forall y \in Y$ and since $\Omega^r_{2N}=\{\omega\in \mathbb{\mathbb{P}}^{r-1}(\mathbb{C}_\infty)| |\pi|^{-2N}\geq|\frac{l_{H_{i,2N}}(\omega)|}{l_{H_{j,2N}}(\omega)|} \, \forall i\in\{1,...,m_N\}\}$, $f(Y)\in \Omega^r_{2N}$ hence $f^{-1}(\Omega^r_{2N})$ cover $Y$ hence $(\Omega_n^r)_n$ is an admissible covering.
-
-    
-    
-    
-    
+    if we put $N=\max\limits_{j}n(l^{(i)})$ then every unimodular $l\in S$ satisfy $  |\pi|^{-N} \geq |l(f(y))|\geq |\pi|^{N}$ $\forall y \in Y$, hence for all $l^{(1)},l^{(2)}$ unimodular, we have $  |\pi|^{-2N} \geq \frac{|l^{(1)}(f(y))}{|l^{(2)}(f(y))}|\geq |\pi|^{2N}$ $\forall y \in Y$ and since $\Omega^r_{2N}=\{\omega\in \mathbb{\mathbb{P}}^{r-1}(\mathbb{C}_\infty)| |\pi|^{-2N}\geq|\frac{l_{H_{i,2N}}(\omega)|}{l_{H_{j,2N}}(\omega)|} \, \forall i\in\{1,...,m_N\}\}$, $f(Y)\in \Omega^r_{2N}$ hence $f^{-1}(\Omega^r_{2N})$ cover $Y$ hence $(\Omega_n^r)_n$ is an admissible covering.  
  \begin{comment}
      
     Now
@@ -345,10 +339,11 @@ For $r=2$, $\Omega^2$ is $\Omega$.
     $f^{-1}(\Omega_{u(n)}^r)=\{y\in Y||\pi|^{-n}\geq|\frac{l_{H_{i,{u(n)}}}(f(\omega))|}{l^{({u(n)})}_{H_{j,n}}(f(\omega))|} \, \forall i,j\in\{\{1,...,m\} \}$
     if we consider the map $g_{i}^{(n_0)}:y \mapsto {l_{H_{i,{u(n_0)}}}(f(y))}$, $Y\to \mathbb{C}_\infty$ we have $g\in \mathcal{O}(Y)$ since $Y$ is an affinoid space $g_{i}^{(n_0)}$ is an analytic non vanishing regular function on $Y$, $g_{i}^{(n_0)}$ is bounded in other words there exist  $M_{g_{i}^{(n_0)}},m_{g_{i}^{(n_0)}}$ such that for all $y\in Y$ $M_{g_{i}^{(n_0)}}\geq|g_{i}^{(n_0)}(y)|\geq m_{g_{i}^{(n_0)}}>0$ hence by taking $n'$ such that $\pi^{-n'}>\max\limits_{i\in\{u(n)_1,...,u(n)_m \}}|\frac{M_{g_{i}^{(n_0)}}}{m_{g_{i}^{(n_0)}}}|$  we have $Y\subset\{y\in Y||\pi|^{-\max{(u(n_0),n')}}\geq|\frac{l_{H_{i,{u(n)}}}(f(\omega))|}{l^{({u(n)})}_{H_{j,n}}(f(\omega))|} \, \forall i,j\in\{{u(n)}_1,...,{u(n)}_m\} \}=f^{-1}(\Omega^r_{\max{(u(n_0),n')}})$
      hence $Y$ admits a finite subcovering by $(f^{-1}(\Omega^r_n))_n$ thus $(\Omega^r_n)_n$ is an admissible covering of $\Omega^r_n$
-\end{comment}   
-     
+\end{comment}        
 \end{proof}
-
+    \begin{rem}
+        the $(\Omega^r_n)_{n\in \mathbb{N}}$ give $\Omega^r$ a structure of rigid analytic space.
+    \end{rem} 
 \begin{defn}
     a function $f:\Omega^r\to\mathbb{C}_\infty$ is said to be holomorphic if it is a section of the structural sheaf of $\Omega^r$.
 \end{defn}
