@@ -1,13 +1,13 @@
 \chapter{Rigid analytic geometry}
-The core arguments for the result in Chaprter 4 rely on non-Archimedean analysis (subsection 2.1) and drinfeld upper half plan (subsection 2.2). The rest of the present section supplies only the minimal rigid-analytic language needed to define the Drinfeld upper half-plane, Drinfeld period domain, Drinfeld modular form, to make the later constructions coherent and establish in chapter 3 that the coefficient of drinfeld module are drinfeld modular form; Some proofs and precise definition of the general theory are omitted and standard references are given instead.
+The core arguments for the result in Chaprter 4 rely on non-Archimedean analysis (subsection 2.1) and drinfeld upper half plan (subsection 2.2). The rest of the present section supplies only the minimal rigid-analytic language needed to define the Drinfeld upper half-plane, Drinfeld period domain, Drinfeld modular form, to make the later constructions coherent and establish in chapter 3 that the coefficient of drinfeld module are drinfeld modular form. Some proofs and precise definition of the general theory are omitted and standard references are given instead.
 \section{Non-archimedean analysis}
-In this subsection, we will build a metric and a structure on $\mathbb{F}_q(T)$, which will allow us later to define concept analogue to holomorphicity/analyticity in $\mathbb{C}$.
+In this subsection, we will build a metric and a structure on $\mathbb{F}_q(T)$, which will allow us later to define concepts analogue to holomorphicity/analyticity in $\mathbb{C}$.
 
 \begin{defn}
     Let $K$ be a field, an ultrametric norm $|.|$ on $K$ is a norm which verify that for all $(x,y)\in K^2 $, $|x+y|\leq \max(|x|,|y|)$, in that context, $K$ is called a non-archimedean valued field.
 \end{defn}
 \begin{pro}
-    Let $x,y\in K$ a non archimedean valued field If, $|x| \neq |y|$ then $|x+y|=\max(|x|,|y|)$    
+    Let $x,y\in K$ a non archimedean valued field. If $|x| \neq |y|$ then $|x+y|=\max(|x|,|y|)$    
 \end{pro}
 \begin{proof}
     Since $|x|\neq|y|$We can assume without loss of generality that $|x|<|y|$.
@@ -37,7 +37,7 @@ In this subsection, we will build a metric and a structure on $\mathbb{F}_q(T)$,
     Proposition \ref{pro:rigid-convergence} ensures that, to rigorously define and verify convergence of power series in complete valued field it is sufficient to show the convergence to $0$ of the general term of the power series.
 \end{rem}
 \begin{defn}(Newton's polygon)
-Let $K$ be a field endowed with a non-archimedean valuation $v$ and $f\in K[X]$ such that $f=\sum\limits_{i=0}^{n}a_iX^i$ the Newton's polygon of $f$ is defined to be the lower boundary of the convex hull of the set of points $P_i=(i,v_K(a_i))$, ignoring the points $a_i=0$.
+Let $K$ be a field endowed with a non-archimedean valuation $v$ and $f\in K[X]$ such that $f=\sum\limits_{i=0}^{n}a_iX^i$ the Newton's polygon of $f$ is defined to be the lower boundary of the convex hull of the set of points $P_i=(i,\nu_K(a_i))$, ignoring the points $a_i=0$.
     
 \end{defn}
 \begin{thm}\label{pro:polygon}
@@ -55,9 +55,14 @@ Let $K$ be a field endowed with a non-archimedean valuation $v$ and $f\in K[X]$ 
     \end{enumerate}
 \end{thm}
 \begin{proof}
-    \cite[Chapter 6, section 3  ]{Cassels1986LocalFields}
+    \cite[Chapter 6, section 3  ]{Cassels_1986}
 \end{proof}
-
+\begin{pro}(Hensel's lemma)\label{pro:hensel}
+    Let $(K,|.|)$ a complete valued field and $\mathcal{O}_K$ its corresponding valuation ring with maximal ideal $\frak{m}$ and let $k=\mathcal{O}_k/\frak{m}$. Let $f=a_0+a_1X+...+a_nX^n\in \mathcal{O}_K[X]$ such that $\max{|a_0|,...,|a_n|}=1$ then, if $f$ admit modulo $\frak{m}$ a factorization $f(X)=\bar{g}(X)\bar{h}(X) \mod \frak{m}$ into relatively prime polynomial $\bar g ,\bar h\in k[X]$ then $f$ admit a factorization $f(X)=g(X)h(X)$ into polynomials $g,h\in \mathcal{O}_K[X]$ such that $\deg(g)=\deg(\bar g)$ and $g(X)\equiv \bar g(X)$ and $g(X)\equiv \bar g(X) \mod \frak{m}$ and $h(X)\equiv\bar h(X) \mod \frak{m}$
+\end{pro}
+\begin{proof}
+    \cite[4.6]{neukirch1999ant}
+\end{proof}
 \begin{comment}
     
 \begin{thm}
@@ -66,9 +71,9 @@ Let $K$ be a field endowed with a non-archimedean valuation $v$ and $f\in K[X]$ 
 \end{comment}
 
 \section{Rigid analytic geometry}
-In this section, we will try make the definition as simple and intuitive as possible, but for a more precise and general definition, we strongly advise the reader to look in the document \cite{bgr1984}, epsecially for the precise defintion of Grothendieck Topology.
+In this section, we will try make the definition as simple and intuitive as possible, but for a more precise and general definition, we strongly advise the reader to look in the document \cite{BoschGunzerRemmert1984}, epsecially for the precise defintion of Grothendieck Topology.
 \begin{defn}
-    Let $K$, be a non archimedian field, a Tate algebra $T_n$ over $K$ is defined ${K}\langle X_1,...,X_n\rangle =\{\sum\limits_{i\in \mathbb{N}^n}a_iX^i|a_i\in \bar{K} \,, |a_i| \to 0\} $ where $X^{(i_1,..i_n)}:=\prod\limits_{j=1}^n X_j^{i_j}$      
+    Let $K$, be a non archimedian field, a Tate algebra $T_n$ over $K$ is defined ${K}\langle X_1,...,X_n\rangle =\{\sum\limits_{i\in \mathbb{N}^n}a_iX^i|a_i\in {K} \,, |a_i| \to 0\} $ where $X^{(i_1,..i_n)}:=\prod\limits_{j=1}^n X_j^{i_j}$      
     %The Tate algebra for the disk$D(0,r)$ is defined as $T_r=\{\sum\limits_{i\in \mathbb{Z}^n}a_iX^i|a_i\in \bar{K} \,, |a_ix^i| \to 0 \, \forall x \in D(0,r)\} $.
 \end{defn}
 \begin{comment}
@@ -95,7 +100,7 @@ In this section, we will try make the definition as simple and intuitive as poss
 \begin{defn}
 The supremum norm is defined as $||f||_{\sup}=\sup\limits_{x\in X}|f(x)|$.
 \end{defn}
-\begin{pro}\cite{BGR84}\label{pro:maximum_modulus}
+\begin{pro}\cite{BoschGunzerRemmert1984}\label{pro:maximum_modulus}
     Let $A$ be an affinoid algebra, then maximum modulus principal holds for $||.||_{\sup}$ on $A$. An equivalent statement is that analytic function on the affinoid space $X = Sp(A)$ are bounded and must reach their bound. 
 \end{pro}
 \begin{comment}    
@@ -121,7 +126,7 @@ A rational affinoid of a space $X$ is a space $U$ such that there exist $f_1,...
     An open subset $U\subset X$ is called admissible if there exist a covering $\cup_{i}U_i=U$ by affinoid subdomains such that for all morphism $\varphi:Y \to X$ of affinoid $K$-spaces, the covering $(\varphi^{-1}(U_i)_i)$ of $Y$ admit a refinement by finite affinoid subdomains . A family of admissible subset of $X$ is called admissible covering if $\cup_i U_i=U$ and for any morphisms of affinoid spaces $\varphi : Y\to X $ with $\varphi(Y) \subset U$ the covering $\varphi^{-1}(U_i)$ of $Y$ admits a refinement by finitely many affinoid subdomains.
 \end{defn}
 %\begin{pro}\label{pro:banach_tate}
- %   \cite[(corollary   chapter 5)]{BGR84} $T_n$ is a Banach algebra %satisfying the maximum modulus principle and the Gauss norm $||.||$ and the supremum norm $||.||_{\sup}$ coincide  on $T_n$
+ %   \cite[(Corollary   chapter 5)]{BoschGunzerRemmert1984} $T_n$ is a Banach algebra %satisfying the maximum modulus principle and the Gauss norm $||.||$ and the supremum norm $||.||_{\sup}$ coincide  on $T_n$
 %\end{pro}
 
 \liam{math mode for $f$}
@@ -129,7 +134,7 @@ A rational affinoid of a space $X$ is a space $U$ such that there exist $f_1,...
 \tommy{fixed}
 \begin{comment}
     
-\begin{pro}\label{pro:Riemann_extension_theorem}
+\begin{pro}\label{pro:Riemann_extension_Theorem}
 (Riemann extensionTheorem \cite{Cherry2009}(proposistion 2.2.7))
     If $f$ is analytic on $\mathcal{A}(c,\infty)=\{z:|z|>c\}$ and the set $\{|f|_r:r\geq r_1\}$ is bounded on $\mathcal{A}$ then f is analytic at infinity
 \end{pro}
@@ -176,9 +181,11 @@ As we saw before we can evaluate functions at the place $\infty$ and we can have
 \end{cor}
 \begin{proof}
     Let $j\in\{1,..,r\}$ and et $B_j=\{(R_1,...,R_r) \in K_\infty^r | \max\limits_{1\leq i\leq r}|R_i|=|R_j|=1 ,\forall i\in \{1,...,r\}\}$
-    Since every sequence in $B_j$ are bounded, by Proposition \ref{pro:bounded_subconverge} admit a convergent subsequence whose limit is in $B_j$ as the norm of the $r$-th coordinate is constant, hence the compactness of the $B_j$ and since $B=\cup_{1\leq j\l·eq r}B_j$, $B$ is compact
+    Since every sequence in $B_j$ are bounded, by Proposition \ref{pro:bounded_subconverge} admit a convergent subsequence whose limit is in $B_j$ as the norm of the $r$-th coordinate is constant, hence the compactness of the $B_j$ and since $B=\cup_{1\leq j\leq r}B_j$, $B$ is compact
 \end{proof}
-
+\begin{rem}\label{rem:compact}
+    \ref{cor:compact} also implies that bounded ball of $K_\infty$ are compact
+\end{rem}
 \begin{comment}
 
 \begin{lem}
@@ -187,7 +194,7 @@ As we saw before we can evaluate functions at the place $\infty$ and we can have
 \begin{proof}
     Suppose there is $\beta_i=\sum\limits_{k\geq k_0} b_{i,k}(\frac{1}{T})^{k}\in K_\infty$ such that 
 
-    $\sum\limits_{i=1}^{n}\beta_i\alpha_i=0$, we have $\sum\limits_{i=1}^{n}(\sum\limits_{k\geq k_0} b_{i,k}(\frac{1}{T})^{k})\alpha_i=0$ so $\sum\limits_{k\geq k_0}((\sum\limits_{i=1}^{n} \alpha_ib_{i,k})(\frac{1}{T})^{k})=0$ then $\sum\limits_{i=1}^{n} \alpha_ib_{i,k}=0$ thus $b_{i,k=0}$ for all $1\leq i \leq n$ and for all $k$ it follows that $\beta_i = 0$ for $1\leq i \leq n$ proving the lemma
+    $\sum\limits_{i=1}^{n}\beta_i\alpha_i=0$, we have $\sum\limits_{i=1}^{n}(\sum\limits_{k\geq k_0} b_{i,k}(\frac{1}{T})^{k})\alpha_i=0$ so $\sum\limits_{k\geq k_0}((\sum\limits_{i=1}^{n} \alpha_ib_{i,k})(\frac{1}{T})^{k})=0$ then $\sum\limits_{i=1}^{n} \alpha_ib_{i,k}=0$ thus $b_{i,k=0}$ for all $1\leq i \leq n$ and for all $k$ it follows that $\beta_i = 0$ for $1\leq i \leq n$ proving the Lemma
 \end{proof}
     
 \end{comment}
@@ -236,7 +243,7 @@ Let $f(z)=\sum\limits_{i\geq=0}\beta_iz^i$ such that $\sup\limits_i{|\beta_i|}=M
 \begin{comment}
     
 \begin{rem}
-    In rigid analytic geometry a function $f$ is said to be holomorphic on some rigid space if it is a global section of it's structure sheaf but in our case it is equivalent to $f$ being the uniform limit on of rational function $\mathbb{P}^1(\mathbb{C}_\infty)$ which have no pole in $\Omega$ and as the $\Omega_n$ are admissible open and together from an admissible covering (that we will show in proposition ) a sufficient condition is to show that they are uniform limit of rational function on every $\Omega_n$
+    In rigid analytic geometry a function $f$ is said to be holomorphic on some rigid space if it is a global section of it's structure sheaf but in our case it is equivalent to $f$ being the uniform limit on of rational function $\mathbb{P}^1(\mathbb{C}_\infty)$ which have no pole in $\Omega$ and as the $\Omega_n$ are admissible open and together from an admissible covering (that we will show in Proposition ) a sufficient condition is to show that they are uniform limit of rational function on every $\Omega_n$
 \end{rem}
 
 \begin{defn}
@@ -247,7 +254,7 @@ Let $f(z)=\sum\limits_{i\geq=0}\beta_iz^i$ such that $\sup\limits_i{|\beta_i|}=M
 \end{rem}
 \end{comment}
 \begin{pro}\label{pro:surjective}
-    if $f$ is an entire not constant function on $\mathbb{C}_\infty $, the equation $w=f(z)$ always have a solution in $z\in \mathbb{C}_\infty$ \cite[proposition 2.13]{Goss1996}.
+    if $f$ is an entire not constant function on $\mathbb{C}_\infty $, the equation $w=f(z)$ always have a solution in $z\in \mathbb{C}_\infty$ \cite[Proposition 2.13]{Goss1998}.
 \end{pro}
 \section{Drinfeld period domain}
 The Drinfeld period domain of rank $r\geq 1$ over $K_\infty$ is defined as the set of points $(\omega_1:...:\omega_r)\in \mathbb{P}^{-1}(\mathbb{C}_\infty)$ where $\omega_1,...,\omega_r$ are $K_\infty$-linearly independent (to normalize the coordinate we can assume that $\omega_r=1$) in other words $\Omega^{r}:=\{(\omega_1,...,\omega_r)^{T}\in\mathbb{C}^{r}_\infty|\omega_1,...,\omega_r \,\,\,  K_\infty\text{-linearly independent and $\omega_r=1$}\}$.
@@ -255,7 +262,7 @@ The Drinfeld period domain of rank $r\geq 1$ over $K_\infty$ is defined as the s
 For $r=2$, $\Omega^2$ is $\Omega$.
 \end{rem}
 \begin{defn}
-    Let $\gamma=(a_{ij})_{1\leq i,j \leq r}\in \operatorname{GL}(r,A)$ where  the mobius transformation is defined as for $\omega=\omega_1+...+\omega_r\in\Omega^r$, $\gamma\cdot\omega=j(\gamma, \omega)^{-1}\gamma\omega$ where $\gamma\omega$ is the usual matrix multiplication and $j(\gamma,\omega)=a_{r1}w_1+...+a_{rr}\omega_r$.
+    Let $\gamma=(a_{ij})_{1\leq i,j \leq r}\in \operatorname{GL}(r,A)$ where  the mobius transformation is defined as for $\omega=\omega_1+...+\omega_r\in\Omega^r$, $\gamma\cdot\omega=j(\gamma, \omega)^{-1}\gamma\omega$ where $\gamma\omega$ is the usual matrix multiplication and $j(\gamma,\omega)=a_{r1}\omega_1+...+a_{rr}\omega_r$.
 \end{defn}
 \begin{rem}
     For $GL(2,A)$ setting the above definition is equivalent to $\begin{pmatrix}
@@ -266,12 +273,12 @@ For $r=2$, $\Omega^2$ is $\Omega$.
     Let $s\in =\mathbb{P}^{r-1}(\mathbb{C}_\infty)$, $s$ is said to be a cusp if there is $\gamma\in \operatorname{GL}(r,A)$ such that $s=\gamma\cdot\infty$ equivalently $s\in \mathbb{P}^{r-1}(K)$.
 \end{defn}
 \begin{defn}
-    The norm on $\Omega^r$ is defined as For $\omega=(w_1,...,w_r)^{T}\in \Omega^r$, $|\omega|=\max\limits_{1\leq i\leq r}|w_i|$.
+    The norm on $\Omega^r$ is defined as For $\omega=(\omega_1,...,\omega_r)^{T}\in \Omega^r$, $|\omega|=\max\limits_{1\leq i\leq r}|\omega_i|$.
 \end{defn}
 \begin{defn}
- For $\omega \in \Omega^r$, we define by \newline$h(\omega)=\frac{1}{|w|}\inf\{|l_H(\omega)|:H \subset \mathbb{P}^{r-1}(\mathbb{C}) \text{ an $K_\infty$-rational }\}$ where $l_H$ is a unimodular linear form (i.e $\max\limits_i|l_i|=1$) that defines $H$
+ For $\omega \in \Omega^r$, we define by \newline$h(\omega)=\frac{1}{|\omega|}\inf\{|l_H(\omega)|:H \subset \mathbb{P}^{r-1}(\mathbb{C}) \text{ an $K_\infty$-rational }\}$ where $l_H$ is a unimodular linear form (i.e $\max\limits_i|l_i|=1$) that defines $H$
 \end{defn}
-\begin{lem}\label{lem:|w|_leq_q^n}
+\begin{lem}\label{lem:|omega|_leq_q^n}
    Let $\Omega^r_n=\{\omega\in \Omega^r| h(\omega)\geq |\pi|^{n}\}$ , then for all $\omega\in \Omega^r_n$ satisfy $1\leq|\omega|\leq q^n$
 \end{lem}
 \begin{proof}
@@ -283,34 +290,34 @@ For $r=2$, $\Omega^2$ is $\Omega$.
     
 \end{pro}
 \begin{proof}
-    by the definition of $h$, we have $|x\cdot \omega|=|x||\frac{x}{T^{\log_q x}}\cdot \omega|\geq |x||h(w)|| w|\geq |x|q^{-n}$.
+    by the definition of $h$, we have $|x\cdot \omega|=|x||\frac{x}{T^{\log_q |x|}}\cdot \omega|\geq |x||h(\omega)||\omega|\geq |x|q^{-n}$.
 \end{proof}
 \begin{pro}\label{pro:reach_bound}
-    there is an $(l_i)_{1 \leq i \leq r}\in K_\infty^r$ such that $h(w)=\frac{1}{|w|}|l_1w_1+...+l_rw_r|$.
+    there is an $(l_i)_{1 \leq i \leq r}\in K_\infty^r$ such that $h(\omega)=\frac{1}{|\omega|}|l_1\omega_1+...+l_r\omega_r|$.
 \end{pro}
 \begin{proof}
-    the function defined by $f :(l_1',...,l_r')\to \frac{1}{|\omega|}|l_1'\omega+...+l'_r\omega_r|$ is a continuous map from $K_\infty$ to $\mathbb{C}_\infty$ hence by \ref{cor:compact} reach it's bound on the set of element of $K_\infty$ whose norm is lesser or equal than $1$ thus there exist there is such $(l^w_i)_{1 \leq i \leq r}\in K_\infty^r$ such that $h(w)=\frac{1}{|w|}|l^w_1w_1+...+l^w_rw_r|$.
+    the function defined by $f :(l_1',...,l_r')\to \frac{1}{|\omega|}|l_1'\omega+...+l'_r\omega_r|$ is a continuous map from $K_\infty$ to $\mathbb{C}_\infty$ hence by \ref{cor:compact} reach it's bound on the set of element of $K_\infty$ whose norm is lesser or equal than $1$ thus there exist there is such $(l^\omega_i)_{1 \leq i \leq r}\in K_\infty^r$ such that $h(\omega)=\frac{1}{|\omega|}|l^\omega_1\omega_1+...+l^\omega_r\omega_r|$.
 \end{proof}
 \begin{pro}
     The subset $\Omega^r_n=\{\omega\in \Omega^r| h(\omega)\geq |\pi|^{n}\}$ is affinoid subdomain in particular a rational affinoid of $\mathbb{C}_\infty$ and together from an admissible covering. 
 \end{pro}
 \begin{proof}
-    first, we obviously have that $\Omega^r_n=\{\omega\in \mathbb{C}_\infty^r| h(\omega)|\geq |\pi|^{n}\}$ otherwise $h(\omega)=0$ and by proposition \ref{pro:reach_bound} there is an $(l_i)_{1 \leq i \leq r}\in K_\infty^r$ such that $|w||h(w)|=l_1w_1+...+l_rw_r$
-     \newline so $\Omega^r_n=\{\omega\in \mathbb{\mathbb{P}}^{r-1}(\mathbb{C}_\infty)| \frac{1}{|w|}|l^w_1w_1+...+l^w_rw_r|\geq |\pi|^{n}\}$ since the $l_H$ are unimodular, it's coefficient are element of $\mathcal{O}_{K_\infty}$ hence $l_H$ can be viewed as an element of $\mathcal{O}_{K_\infty}^r$ so the set \newline $\mathcal{H}=\{l_H \text{ unimodular that defines a hyperplane H}\}$ is finite in $\mathcal{O}_{K_\infty}^r/\pi^{n+1}\mathcal{O}_{K_\infty}^r$ since $K_\infty=F_q((T))$, hence there exist a finite set of representative $l_{H_1},...,l_{H_m}$ such that for all $l_H \in \mathcal{H}$ there exist a $0\leq i\leq m_n$ such that $l_H=ul_{H_{i,n}}+\pi^{n+1}l_{H'}$ ($u\in \mathcal{O}_{K_\infty}^*$) and in particular $\frac{1}{|\omega|}|l_H(\omega)|\geq \pi ^n$ is equivalent to $\frac{1}{|\omega|}|l_{H_{i,n}}(\omega)|\geq \pi ^n$ since $\frac{1}{|\omega|}|\pi^{n+1}l_{H'}(\omega)|< |\pi|^n$
-    \newline hence $\Omega^r_n=\{\omega\in \mathbb{\mathbb{P}}^{r-1}(\mathbb{C}_\infty)| \frac{1}{|w|}|l_{H_{i,n}}(\omega)|\geq |\pi|^{n}\} \, \forall i\in\{1,...,m_n\}\}$ and
+    first, we obviously have that $\Omega^r_n=\{\omega\in \mathbb{C}_\infty^r| h(\omega)|\geq |\pi|^{n}\}$ otherwise $h(\omega)=0$ and by Proposition \ref{pro:reach_bound} there is an $(l_i)_{1 \leq i \leq r}\in K_\infty^r$ such that $|\omega||h(\omega)|=l_1\omega_1+...+l_r\omega_r$
+     \newline so $\Omega^r_n=\{\omega\in \mathbb{\mathbb{P}}^{r-1}(\mathbb{C}_\infty)| \frac{1}{|\omega|}|l^\omega_1\omega_1+...+l^\omega_r\omega_r|\geq |\pi|^{n}\}$ since the $l_H$ are unimodular, it's coefficient are element of $\mathcal{O}_{K_\infty}$ hence $l_H$ can be viewed as an element of $\mathcal{O}_{K_\infty}^r$ so the set \newline $\mathcal{H}=\{l_H \text{ unimodular that defines a hyperplane H}\}$ is finite in $\mathcal{O}_{K_\infty}^r/\pi^{n+1}\mathcal{O}_{K_\infty}^r$ since $K_\infty=F_q((T))$, hence there exist a finite set of representative $l_{H_1},...,l_{H_m}$ such that for all $l_H \in \mathcal{H}$ there exist a $0\leq i\leq m_n$ such that $l_H=ul_{H_{i,n}}+\pi^{n+1}l_{H'}$ ($u\in \mathcal{O}_{K_\infty}^*$) and in particular $\frac{1}{|\omega|}|l_H(\omega)|\geq \pi ^n$ is equivalent to $\frac{1}{|\omega|}|l_{H_{i,n}}(\omega)|\geq \pi ^n$ since $\frac{1}{|\omega|}|\pi^{n+1}l_{H'}(\omega)|< |\pi|^n$
+    \newline hence $\Omega^r_n=\{\omega\in \mathbb{\mathbb{P}}^{r-1}(\mathbb{C}_\infty)| \frac{1}{|\omega|}|l_{H_{i,n}}(\omega)|\geq |\pi|^{n}\} \, \forall i\in\{1,...,m_n\}\}$ and
     %since $h(\omega)$ is reached (Proposition \ref{pro:geq_1}) we can take the representative such that $1\geq l_{H,i}(\omega)=|\pi|^n$,
-    $1\geq \frac{1}{|w|}|l_{H_{i,n}}(\omega)|$,
+    $1\geq \frac{1}{|\omega|}|l_{H_{i,n}}(\omega)|$,
     we have $\Omega^r_n\subset \{\omega\in \mathbb{\mathbb{P}}^{r-1}(\mathbb{C}_\infty)| |\pi|^{-n}\geq|\frac{l_{H_{i,n}}(\omega)|}{l_{H_{j,n}}(\omega)|} \, \forall i,j\in\{1,...,m_n\}\}$,
     for the equality if we take $\omega$ in the set defined by the $\frac{l_{H_{i,n}}(\omega)}{l_{H_{j,n}}(\omega)}$ $(i,j\in\{1,...,m_n\})$ , if we take $|\omega|=|\omega_k|$ and we take $l_\omega(\omega)=\omega_k$ unimodular thus , there is a $l_{H,j}$ representative such that $l_\omega=ul_{H_{i,n}}+\pi^{n+1}l_{H'}$ wehre $u\in \mathcal{O}_K^*$ and $l_{H}'\in \mathcal{O}_K^*$and since $|l_\omega(\omega)|=|\omega|\geq |l_{H'}(\omega)|>|\pi^{n+1}l_{H'}(\omega)|$ , we have $|\omega|=|l_{H,j}(\omega)|$ hence for all $i\in \{1,...,m_n\}$ $\pi^{-n}\geq \frac{|\omega|}{|l_{H,i}(\omega)|}$ thus $\omega\in \Omega^r_n$ hence the equality     $\Omega^r_n= \{\omega\in \mathbb{\mathbb{P}}^{r-1}(\mathbb{C}_\infty)| |\pi|^{-n}\geq|\frac{l_{H_{i,n}}(\omega)|}{l_{H_{j,n}}(\omega)|} \, \forall i,j\in\{1,...,m_n\}\}$ and
      each $\Omega_n^r$ is a rational subdomain of $\mathbb{\mathbb{P}}^{r-1}(\mathbb{C}_\infty)$. 
 
-    Now let $f:Y\to X\subset \mathbb{C}_\infty^r$ a morphism of affinoid space such that $f(Y)\subset \Omega^r$ and set \newline $S=\{l\in \mathcal{O}_{K_\infty}^r:\max\limits_i|l_i|=1\}$ as we have seen previously $S$ is compact as it is the a bounded subset of $K_\infty$.
+    Now let $f:Y\to X\subset \mathbb{C}_\infty^r$ a morphism of affinoid space such that $f(Y)\subset \Omega^r$ and set \newline $S=\{l\in \mathcal{O}_{K_\infty}^r:\max\limits_i|l_i|=1\}$ as we have seen previously (Corollary \ref{cor:compact}) $S$ is compact.
 
-    Let $l\in S$ and define $g_l=l\circ f$ because $f(Y)\subset \Omega^r$, $g_l$ has no zero in $Y$ ,since $Y$ is an affinoid space $g_l$ is an analytic non vanishing regular function on $Y$, by Proposition \ref{pro:maximum_modulus} $g_l$ is bounded and reach it's bound which means there exist  $M_{l},m_{l}$ such that for all $y\in Y$ ,$\infty >M_{l}\geq|g_{l}(y)|\geq m_{l}>0$ then there exist a $n(l)$ such that$\infty >|\pi|^{-n(l)}>M_{l}\geq|g_{l}(y)|\geq m_{l}>|\pi|^{n(l)}>0$
-    Now ,if we pose $U_l=\{l'\in S:l'=ul+\pi^{n(l)+1}x \text{ for some } u\in \mathcal{O}^*_\infty, x\in \mathcal{O}^r_\infty \} .$
-    these $U_l$ are open neighbourhoods of $l\in S$ if $l'\in U_l$ then $l'(f(y))=ul(f(y))+\pi^{n(l)+1}x(f(y))$.
+    Let $l\in S$ and define $g_l=l\circ f$ because $f(Y)\subset \Omega^r$, $g_l$ has no zero in $Y$ ,since $Y$ is an affinoid space $g_l$ is an analytic non vanishing regular function on $Y$, by Proposition \ref{pro:maximum_modulus} $g_l$ is bounded and reach it's bound which means there exist  $M_{l},m_{l}$ such that for all $y\in Y$ ,$\infty >M_{l}\geq|g_{l}(y)|\geq m_{l}>0$ then there exist a $n(l)$ such that $\infty >|\pi|^{-n(l)}>M_{l}\geq|g_{l}(y)|\geq m_{l}>|\pi|^{n(l)}>0$
+    Now, if we pose $U_l=\{l'\in S:l'=ul+\pi^{n(l)+1}x \text{ for some } u\in \mathcal{O}^*_\infty, x\in \mathcal{O}^r_\infty \}. $
+    These $U_l$ are open neighbourhoods of $l\in S$ if $l'\in U_l$ then $l'(f(y))=ul(f(y))+\pi^{n(l)+1}x(f(y))$.
 
-    since $f$ is a morphisme , each $f_i$ is analytic thus $|f_i(y)|$ is bounded by Some $B$ and by taking $n(l)+1$ to be large enough such that $|\pi^{n(l)+1}|B<m_l$  , we have 
+    since $f$ is a morphism , each $f_i$ is analytic thus $|f_i(y)|$ is bounded by Some $B$ and by taking $n(l)+1$ to be large enough such that $|\pi^{n(l)+1}|B<m_l$  , we have 
     \newline$|\pi^{n(l)+1}x(f(y))|< |\pi|^{n(l)+1}|f(y)|\leq|\pi|^{n(l)+1}B<m_l\leq| g_l(y)|= |l(f(y))|$
     \begin{comment}
     Since $\frac{1}{|f(y)|}|x(f(y))|\leq 1$ ,
@@ -321,7 +328,7 @@ For $r=2$, $\Omega^2$ is $\Omega$.
 
     $  |\pi|^{-n(l)} \geq |l'(f(y)|=|l(f(y))|\geq |\pi|^{n(l)}$ thus every $l'\in U_l$ have the same lower bound . the $U_l$ cover $S$ and $S$ is compact . Hence there is finitely many $l^{(1)},...,l^{(s)}$ such that $S=U_{l^{(1)}}\cup...\cup U_{l^{(s)}}$ .
 
-    if we put $N=\max\limits_{j}n(l^{(i)})$ then every unimodular $l\in S$ satisfy $  |\pi|^{-N} \geq |l(f(y))|\geq |\pi|^{N}$ $\forall y \in Y$, hence for all $l^{(1)},l^{(2)}$ unimodular, we have $  |\pi|^{-2N} \geq \frac{|l^{(1)}(f(y))}{|l^{(2)}(f(y))}|\geq |\pi|^{2N}$ $\forall y \in Y$ and since $\Omega^r_{2N}=\{\omega\in \mathbb{\mathbb{P}}^{r-1}(\mathbb{C}_\infty)| |\pi|^{-2N}\geq|\frac{l_{H_{i,2N}}(\omega)|}{l_{H_{j,2N}}(\omega)|} \, \forall i\in\{1,...,m_N\}\}$, $f(Y)\in \Omega^r_{2N}$ hence $f^{-1}(\Omega^r_{2N})$ cover $Y$ hence $(\Omega_n^r)_n$ is an admissible covering.  
+    if we put $N=\max\limits_{j}n(l^{(j)})$ then every unimodular $l\in S$ satisfy $  |\pi|^{-N} \geq |l(f(y))|\geq |\pi|^{N}$ $\forall y \in Y$, hence for all $l^{(1)},l^{(2)}$ unimodular, we have $  |\pi|^{-2N} \geq \frac{|l^{(1)}(f(y))}{|l^{(2)}(f(y))}|\geq |\pi|^{2N}$ $\forall y \in Y$ and since $\Omega^r_{2N}=\{\omega\in \mathbb{\mathbb{P}}^{r-1}(\mathbb{C}_\infty)| |\pi|^{-2N}\geq|\frac{l_{H_{i,2N}}(\omega)|}{l_{H_{j,2N}}(\omega)|} \, \forall i\in\{1,...,m_N\}\}$, $f(Y)\in \Omega^r_{2N}$ hence $f^{-1}(\Omega^r_{2N})$ cover $Y$ hence $(\Omega_n^r)_n$ is an admissible covering.  
  \begin{comment}
      
     Now
@@ -347,15 +354,15 @@ For $r=2$, $\Omega^2$ is $\Omega$.
 \begin{defn}
     a function $f:\Omega^r\to\mathbb{C}_\infty$ is said to be holomorphic if it is a section of the structural sheaf of $\Omega^r$.
 \end{defn}
-\begin{rem}\cite[remark 1.8]{BBP25}
+\begin{rem}\cite[remark 1.8]{Basson2024}
     A function holomorphic function $f:\Omega^r\to \mathbb{C}_\infty$ can be defined as the uniform limit of a rational function $f_n:\Omega^r\to \mathbb{C}_\infty$ with no poles in $\Omega^r$.
 \end{rem}
 \begin{rem}
-    Like in the Drinfeld upper half case, it is enough to show that $f$ is the uniform limit of rational function on very $\Omega^r_n$.
+    For a function $f$ to be analytic, it is enough to show that $f$ is the uniform limit of rational function on very $\Omega^r_n$.
 \end{rem}
 
 \begin{comment}
-\begin{pro}\label{pro:laurent}\cite[proposition 5.4]{BBP25}
+\begin{pro}\label{pro:laurent}\cite[Proposition 5.4]{Basson2024}
     For f $\Gamma_U$-invariant holomorphic function $f:\Omega^r\to \mathbb{C}_\infty$, there exist a unique sequence of holomorphic function $f_n:\Omega^{r-1}\to \mathbb{C}_\infty$, such that the series 
     $\sum\limits_{n\in \mathbb{Z}}f_n(w')\cdot u_{\omega'}(\omega_1)^n$ converge to $f\left(\begin{pmatrix}
         \omega_1 \\\omega'

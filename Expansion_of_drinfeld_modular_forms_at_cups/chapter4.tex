@@ -1,34 +1,34 @@
-\chapter{Expansion of rank 2 Eisenstein series}
+\chapter{Expansion of rank-$2$ Eisenstein series}
 
 \section{Carlitz exponential}
 
 
 \begin{pro}\label{pro:pi}
-    Let $e_C$ a endomorphism of $\mathbb{C}_\infty$ defined by $e_c(z)=\sum\limits_{i=0}^\infty \frac{z^{q^i}}{D_i}$, then we have $e_C(z)=z\prod\limits_{0\neq a\in\pi A}\left(1-\frac{z}{a}  \right)$, where $\tilde{\pi}^{q-1}$ is $K_\infty$-rational in particular $\tilde{\pi}^{q-1}=-(T^q-T)\left(\sum\limits_{0\neq a \in A}\frac{1}{a^{q-1}}\right)$.
+    Let $e_C$ a endomorphism of $\mathbb{C}_\infty$ defined by $e_C(z)=\sum\limits_{i=0}^\infty \frac{z^{q^i}}{D_i}$, then we have $e_C(z)=z\prod\limits_{0\neq a\in\pi A}\left(1-\frac{z}{a}  \right)$, where $\tilde{\pi}^{q-1}$ is $K_\infty$-rational in particular $\tilde{\pi}^{q-1}=-\left(T^q-T\right)\sum\limits_{\substack{0\neq a \in A\\\text{$a$ monic}}}\frac{1}{a^{q-1}}$.
     %$\tilde{\pi}=\prod\limits_{i}^\infty\left(1-\frac{[i]}{[i+1]} \right)$
 \end{pro}
 
 \begin{proof}
-    we have $e_c$ is an $\mathbb{F}_q$-linear map and $e_c(Tz)=\sum\limits_{i=0}^\infty \frac{T^{q^i}z^{q^i}}{D_i}=\sum\limits_{i=0}^\infty \frac{T^{q^i}z^{q^i}}{D_i}-T_ec(z)+Te_c(z)$,
+    we have $e_C$ is an $\mathbb{F}_q$-linear map and $e_C(Tz)=\sum\limits_{i=0}^\infty \frac{T^{q^i}z^{q^i}}{D_i}=\sum\limits_{i=0}^\infty \frac{T^{q^i}z^{q^i}}{D_i}-T_ec(z)+Te_C(z)$,
 
-    so $e_c(Tz)=\sum\limits_{i=0}^\infty \frac{(T^{q^i}-T)z^{q^i}}{D_i}+Te_c(z)=\sum\limits_{i=0}^\infty \frac{[i]z^{q^i}}{D_i}+Te_c(z)$
+    so $e_C(Tz)=\sum\limits_{i=0}^\infty \frac{(T^{q^i}-T)z^{q^i}}{D_i}+Te_C(z)=\sum\limits_{i=0}^\infty \frac{[i]z^{q^i}}{D_i}+Te_C(z)$
     and since $D_i=[i]D_{i-1}^q$ we have :
-    $e_c(Tz)=\sum\limits_{i=0}^\infty \frac{z^{q^i}}{D_{i-1}^q}+Te_c(z)=\sum\limits_{i=0}^\infty \left(\frac{z^{q^{i-1}}}{D_{i-1}}\right)^q+Te_c(z)=e_c(z)^q+Te_c(z)$,
+    $e_C(Tz)=\sum\limits_{i=0}^\infty \frac{z^{q^i}}{D_{i-1}^q}+Te_C(z)=\sum\limits_{i=0}^\infty \left(\frac{z^{q^{i-1}}}{D_{i-1}}\right)^q+Te_C(z)=e_C(z)^q+Te_C(z)$,
 
-    so $e_c$ is the exponential associated to the carlitz module $\rho$ defined by $\rho_T=T+\tau$ so there is a lattice $\Lambda $ such that $e_c=e_\Lambda$ and since the carlitz module is a polynomial in $\tau$ of degree one, we have from Proposition \ref{pro:module_rank_degree} that the lattice $\Lambda$ is of rank one which means that there exists a $\tilde\pi$ such that $\Lambda=\tilde\pi A$
+    so $e_C$ is the exponential associated to the carlitz module $\rho$ defined by $\rho_T=T+\tau$ so there is a lattice $\Lambda $ such that $e_C=e_\Lambda$ and since the carlitz module is a polynomial in $\tau$ of degree one, we have from Proposition \ref{pro:module_rank_degree} that the lattice $\Lambda$ is of rank one which means that there exists a $\tilde\pi$ such that $\Lambda=\tilde\pi A$
     from the equality $e_{\tilde\pi A}(z)=e_C(z)$ we get 
 
-    $\frac{e_c(z)}{z}=\prod\limits_{0\neq a\in A}\left( 1-\frac{z}{\tilde\pi a} \right)=\prod\limits_{\text{a monic}}\prod\limits_{s\in\mathbb{F}_q^*}\left( 1- \frac{z}{s\tilde\pi a}\right)=\prod\limits_{\text{a monic}}\left(1-\frac{z^{q-1}}{(\tilde\pi a)^{q-1}}\right)$,
+    $\frac{e_C(z)}{z}=\prod\limits_{0\neq a\in A}\left( 1-\frac{z}{\tilde\pi a} \right)=\prod\limits_{\text{a monic}}\prod\limits_{s\in\mathbb{F}_q^*}\left( 1- \frac{z}{s\tilde\pi a}\right)=\prod\limits_{\text{a monic}}\left(1-\frac{z^{q-1}}{(\tilde\pi a)^{q-1}}\right)$,
     so from the coefficient of $z^{q-1}$ on both side , we get the equality
             $\frac{1}{T^q-T}=-\sum\limits_{\text{a monic}}\frac{1}{\tilde\pi ^{q-1}a^{q-1}}$, so $\tilde\pi^{q-1}=-\left(T^q-T\right)\sum\limits_{\text{a monic}}\frac{1}{a^{q-1}}$
 
-            Hence $\tilde\pi^{q-1}=-\left(T^q-T\right)\sum\limits_{0\neq a \in A}\frac{1}{a^{q-1}}$
+            Hence $\tilde\pi^{q-1}=-\left(T^q-T\right)\sum\limits_{\substack{0\neq a \in A\\\text{$a$ monic}}}\frac{1}{a^{q-1}}$
 \end{proof}
 
 \begin{pro}
     With the notation from above, we have :
     \begin{enumerate}[label=(\roman*)]
-    \item  $e_A(X)=\tilde\pi^{-1}e_c(\tilde\pi zX$
+    \item  $e_A(X)=\tilde\pi^{-1}e_C(\tilde\pi zX$
     \item the $i$-th coefficient of $e_A$ is $\frac{\pi^{q^i-1}}{D_i}$
     \item $|\frac{\tilde\pi^{q^i-1}}{D_i}|=\begin{cases}
         1 \text{ if $i\in \{0,1\}$} \\
@@ -42,11 +42,14 @@
     \newline For (iii) the case $i=0$ is evident so for $i>0$ from Proposition \ref{pro:pi} we get that $|\tilde\pi^{q^i-1}|=q^{q\frac{q^i-1}{q-1}}$ and $|D_i|=|\prod\limits_{j=1}^i[T^{q^j}-T]^{q^{i-j}}|=q^{iq^i}$,
     hence $|\frac{\tilde\pi^{q^i-1}}{D_i}|=q^{q\frac{q^i-1}{q-1}-iq^i}=q^{\frac{q^{i+1}-q-iq^{i+1}+iq^i}{q-1}}=q^{\frac{(1-i)q^{i+1}-q+iq^i}{q-1}}$ thus this value is strictly lesser than one for $i$ greater than $1$ and equal to 1 otherwise. 
 \end{proof}
-
+%\begin{pro}\label{pro:pre:image}
+    
+%\end{pro}
 
 \begin{defn}
-    the logarithm $\log_C$ (respc.$\log_\Lambda$)  associated to $e_C$ (respc.$e_\Lambda$) is defined by $\log(e_c(z))=z$, from Proposition \ref{pro:formal_inverse} we know that it exists as a formal series.
+    the logarithm $\log_C$ (resp.$\log_\Lambda$)  associated to $e_C$ (resp.$e_\Lambda$) is defined by $\log_C(e_C(z))=z$ (resp.$\log_\Lambda(e_\Lambda(z))=z$), from Proposition \ref{pro:formal_inverse} we know that it exists as a formal series.
 \end{defn}
+\begin{comment}
 \begin{pro}
     $log_\Lambda$ converges on some disk of finite positive radius.
 \end{pro}
@@ -54,16 +57,16 @@
 \begin{proof}
     In the proof of the Proposition \ref{pro:formal_inverse} we show that the coefficient $\beta_i$ (coefficient of $\log_\Lambda$) as a coefficient of formally series can be written as finite sum and product of $a_i$ (coefficient of $e_\Lambda$) so by the ultramteric norm, since the coefficient of $e_\Lambda$ are of the form $\sum\limits_{\text{infinite}}\prod\limits_{\text{finite}}\frac{1}{\sum\limits_i^n\omega_ia_i}$ only finitely many of them have norm greater  than 1 so we get $|\beta_i|\leq1$ so $\log_\Lambda$ converges on some disk of radius $0< c<1$.
 \end{proof}
-
+\end{comment}
 
 \begin{pro}\label{pro:e_A1}
     we have $\log_C=\sum\limits_{i\geq0}(-1)^i\frac{x^{q^i}}{L_i}$.
 \end{pro}
 \begin{proof}
-    As a formal series, we know from Proposition \ref{pro:formal_inverse} that $\log_c$ exists, and from remark \ref{rem:Fq_sum_q^i} is linear and of the form $\sum\limits_{i \geq 0}\beta_ix^{q^i}$ (because $e_c$ is of this form ) and we also have $z=\log_c(e_c(z))$ so therefore $\beta_0\frac{1}{D_0}=1$ so we have $\beta_0=1$. 
-    We have $\log_c(e_c(Tz))=Tz$ so $\log_c(Te_c(z)+e_c(z)^q=Tz$ by replacing $z$ by $\log_c(x)$ and we have
+    As a formal series, we know from Proposition \ref{pro:formal_inverse} that $\log_C$ exists, and from remark \ref{rem:Fq_sum_q^i} is linear and of the form $\sum\limits_{i \geq 0}\beta_ix^{q^i}$ (because $e_C$ is of this form ) and we also have $z=\log_C(e_C(z))$ so therefore $\beta_0\frac{1}{D_0}=1$ so we have $\beta_0=1$. 
+    We have $\log_C(e_C(Tz))=Tz$ so $\log_C(Te_C(z)+e_C(z)^q=Tz$ by replacing $z$ by $\log_C(x)$ and we have
     
-    $\log_c(Tx+x^q)=T\log_c(x)$ so $T\log_c(x)=\log_c(Tx)+\log_c(x^q)$ 
+    $\log_C(Tx+x^q)=T\log_C(x)$ so $T\log_C(x)=\log_C(Tx)+\log_C(x^q)$ 
     
     from that equation we get :
     
@@ -78,7 +81,7 @@
 \begin{pro}\label{pro:log_A1}
     With the notation from above, we have :
     \begin{enumerate}[label=(\roman*)]
-    \item $\log_A(X)=\tilde\pi^{-1}\log_c(\tilde\pi X)$
+    \item $\log_A(X)=\tilde\pi^{-1}\log_C(\tilde\pi X)$
     \item the $i$-th coefficient of $\log_A$ is $(-1)^i\frac{\pi^{q^i-1}}{L_i}$
     \item $|\frac{\tilde\pi^{q^i-1}}{L_i}|=1$
     \end{enumerate}
@@ -89,8 +92,8 @@
         \log_C(\tilde\pi e_A(X))&=\tilde\pi X\\
         \tilde\pi^{-1}\log_C(\tilde\pi e_A(X))&= X
     \end{align*}
-    hence $\log_A(X)=\tilde\pi^{-1}\log_c(\tilde\pi X)$.\newline
-    For (ii) since the coefficient of $\log_c$ are $L_i$ (ii) follow from (i).\newline
+    hence $\log_A(X)=\tilde\pi^{-1}\log_C(\tilde\pi X)$.\newline
+    For (ii) since the coefficient of $\log_C$ are $L_i$ (ii) follow from (i).\newline
     For (iii) the case for $i=0$ is evident so if $i>0$, we have $|L_i|=|\prod\limits_{j=1}^i(T^{q^j}-T)|=q^{\sum\limits_{j=1}^iq^j}=q^{q\frac{1-q^i}{1-q}}$ thus $|-\frac{\pi^{q^i-1}}{L_i}|=1$.
 \end{proof}
 \section{t-expansion for the Eisenstein series associated to the full modular group}
@@ -98,14 +101,14 @@
     Let $z \in \Omega$, the norm of the "imaginary part" denoted by $|z|_i$, is defined by $|z|_i:=\inf\limits_{x\in K_\infty}{|z-x|}$.
 \end{defn}
 
-For rank $2$-eisenstein series, just like for the classical Fourier expansion, we need an analytic parameter which tends to zero as $|z|_i$ tends to infinity, a natural candidate that arises is $t(z)=e_C(\tilde\pi z)^{-1}$  that we defined above .
+For rank $2$-Eisenstein series, just as for the classical Fourier expansion, we need an analytic parameter which tends to zero as $|z|_i$ tends to infinity, a natural candidate that arises is $t(z)=e_C(\tilde\pi z)^{-1}$  that we defined above .
 The following Proposition is essential, it guarantees that the analytic parameter tends to zero as the imaginary part tends to infinity .
 
 \liam{Use $\backslash log$ for the logarithm function}
 
 \tommy{fixed}
 \begin{pro}
-    \cite[lemma 5.5]{Gekeler1988} Let $c\in q^{\mathbb{Q}}, c>1$ .For $z \in \Omega_c=\{x\in \Omega\,|\,|x|_i>c\}$, $\log_q{|t(z)|}$ depends only on $|z|_i$, which means there exists a real constant $c_0>1$ such that $|z|_i\leq-log_q|t(z)|\leq c_0|z|_i$ .
+    \cite[Lemma 5.5]{Gekeler1988} Let $c\in q^{\mathbb{Q}}, c>1$ .For $z \in \Omega_c=\{x\in \Omega\,|\,|x|_i>c\}$, $\log_q{|t(z)|}$ depends only on $|z|_i$, which means there exists a real constant $c_0>1$ such that $|z|_i\leq-log_q|t(z)|\leq c_0|z|_i$ .
     \begin{comment}
       , The map $z \mapsto t^{q-1}(z)$ identifies $\Gamma_\infty \setminus\Omega_c$ with the pointed ball $B_r -\{0\}=\{z \in C | 0< |z|\leq r\}$, where r = r(c) tends to zero with $c \to \infty$
     \end{comment}
@@ -137,21 +140,42 @@ Now denote $f(a)=\rho_a(X^{-1})X^{|a|}$, and $t_a(z)=t(az)=e_{L}^{-1}(\tilde{\pi
 \begin{defn}
 Let $\mathcal{F}=\{z\in \Omega | |z|=|z|_i\geq1\}$, $\mathcal{F}$ is called the fundamental domain and denote  $\mathcal{F}_s=\{z\in \Omega | |z|=|z|_i=q^s\}$.
 \end{defn}
-\begin{rem}
-    From Proposition \ref{pro:surjective}, the map $z \mapsto e_A(z)\in\mathbb{C}$ is surjective and by $A$-periodicity of $e_A$ if $\log_q|\omega|\geq0$, $\omega$ must have a pre-image in $\mathcal F$.
-\end{rem}
+%\begin{rem}\label{pro:preimage}
+%    By $A$-periodicity of $e_A$, if $|z|_i<1$ we have $|e_A(z)|<1$, and from Proposition \ref{pro:surjective}, the map $z \mapsto e_A(z)\in\mathbb{C}$ is surjective  $\omega$, so if $\log_q|\omega|\geq0$, $\omega$ must have a pre-image in $\mathcal F$. 
+%\end{rem}
+\begin{pro}\label{pro:imaginary0}
+    Let $z\in \mathbb{C}_\infty$ and $m\in K_\infty$ then we have $|mz|_i=|m||z|_i$
+\end{pro}
+\begin{proof}
+    We have $|mz|_i=\inf\limits_{k\in K_\infty}|mz-k|=\inf\limits_{k\in K_\infty}|m||z-\frac{k}{m}|=|m|\inf\limits_{k'\in K_\infty}|z-k'|=|m||z|_i$
+\end{proof}
+\begin{pro}\label{pro:preimage}
+    Let $\omega\in \mathbb{C}_\infty$ and $m\in K$ such that $|\omega|\geq1$ then there exist $z\in \mathcal{F}$ such that $\omega=e_A(z)$ and if $|\omega|=1$, we have $|z|=1$
+\end{pro}
+\begin{proof}
+    from Proposition \ref{pro:surjective}, the map $z \mapsto e_A(z)\in\mathbb{C}_\infty$ is surjective so there exist a $z\in \mathbb{C}_\infty$ such that $\omega=e_A(z)$, also, by local compactness (remark \ref{rem:compact}) there is a $k\in K_\infty$ such that $|z-k|=|z|_i$ and if we set  set $z_i=z-k$, we have $z=z_i+k$ and we have $\omega=e_A(z_i+k)$ and since $e_A$ is $A$-perdioic , there is a $k''\in K_\infty$ such that $|k''|<1$ and  
+    $e_A(z_i+k)=e_A(z_i+k')$ hence since $|\omega|\geq1$, we must have $|z_i|\geq1$ thus we have the preimage $z-k+k'=z_i+k'\in \mathcal{F}$.\newline
+    Now, if $|\omega|=1$ and we had $|z_i+k'|\neq 1$ then we would have $|\omega|=1\neq |e_A(z_i+k')|$ by the product defintion of $e_A$ and similarly to the proof Proposition \ref{pro:e_inequalities} of so $|z_i+k'|= 1$
+\end{proof}
+%\begin{rem}\label{rem:preimage}
+%    from Proposition \ref{pro:preimage} we get, if $|z|_i<1$ then $|e_A(z)|<1$ and if $|z|_i>1$ then $|e_A(z)|>1$
+%\end{rem}
 \begin{defn}
     Let $f:\mathbb{C}_\infty\to \mathbb{C}_\infty$, the spectral norm on $\mathcal{F}_s$ is defined by $||f||_s=\sup\limits_{z\in\mathcal{F}_s}||f(z)||=\max\limits_{z\in\mathcal{F}_s}||f(z)||$.
 \end{defn}
-\begin{pro}\label{pro:e_inequalities}
-    Let $z\in \mathbb{C}_\infty$ such that $|z|=|z|_i\geq1$ and $x,y \in \mathbb{F}_q(T)$, if $|x|<|y|$ then, then we have $|e_A(xz)|<|e_A(yz)|$ and if $|x|=|y|$ then, then we have $|e_A(xz)|=|e_A(yz)|$.
+
+\begin{pro}\label{pro:imaginary}
+    Let $\omega,z\in\mathbb{C}_\infty$ such that $|z|=|\omega|=|\omega|_i$ and $|z|_i<|z|$ then $|\omega+z|=|\omega|$    
 \end{pro}
 \begin{proof}
-
-
-
-%let $d=\lfloor \log_{q}|z|_i \rfloor\geq0$
-We first have for $m\in K_\infty$ $|mz|_i=\inf\limits_{k\in K_\infty}|mz-k|=\inf\limits_{k\in K_\infty}|m||z-\frac{k}{m}|=|m|\inf\limits_{k'\in K_\infty}|z-k'|=|m||z|_i$ and we also have if $|a|=|mz|$,where $a\in A$, we have $|mz|=|mz|_i\leq|a-mz|\leq\max(|a|,||mz)=|mz|$ thus $|mz|=|mz-a|$ therefore, we have
+    SInce $|z|_i<|z|$ there is a $k\in K_\infty$ such that $|z-k|<|z|$, and we have $|\omega+z|=|\omega+k+z-k|$ since $|z-k|<|z|$, $|k|=|z|=|\omega|$, therefore, since $|\omega|=|\omega|_i$ we have $|\omega+k|=|\omega|=|z|>|z-k|$ hence
+    $|\omega+k+z-k|=|\omega|$ thus $|\omega+z|=|\omega|$
+\end{proof}
+\begin{pro}\label{pro:e_inequalities}
+    Let $z\in \mathbb{C}_\infty$ such that $|z|=|z|_i\geq1$ and $x,y \in \mathbb{F}_q(T)$, if $|x|<|y|$, we have $|e_A(xz)|<|e_A(yz)|$ and if $|x|=|y|$, we have $|e_A(xz)|=|e_A(yz)|$.
+\end{pro}
+\begin{proof}
+Let $m\in K_\infty$, from Proposition \ref{pro:imaginary0} we have  $|mz|_i=|m||z|_i$ and we also have if $|a|=|mz|$,where $a\in A$, we have $|mz|=|mz|_i\leq|a-mz|\leq\max(|a|,||mz)=|mz|$ thus $|mz|=|mz-a|$ therefore, we have
 \newline
     $|e_{ A}(xz)|=|xz|_i\prod\limits_{\substack{0\neq a \in A\\|a|\leq|xz|_i}}|(1-\frac{xz}{a})|=|xz|_i\prod\limits_{\substack{0\neq a \in A\\|a|\leq|xz|_i}}\frac{|xz|_i}{|a|}$    \newline and \newline
     $|e_{ A}(yz)|=|yz|_i\prod\limits_{\substack{0\neq a \in A\\|a|\leq|yz|_i}}|(1-\frac{yz}{a})|=|yz|_i\prod\limits_{\substack{0\neq a \in A\\|a|\leq|yz|_i}}\frac{|yz|_i}{|a|}$\newline
@@ -204,7 +228,7 @@ since $\left(q^{\frac{q^{d+1}(q^k-1)}{q-1}+(s-d)(q^{d+k}-q^d)} \right)>1$  we ha
 \end{comment}
 
 \begin{pro}
-   Let $L=\tilde\pi A$ and define, $E_k=E_{k,\Lambda}$  and $E_k(L)=\sum\limits_{\lambda\in L} \frac{1}{\lambda^k}$,then we have     $\tilde{\pi}^{-k}E_k(z)=E_k(L)-\sum\limits_{\textbf{a monic }}G_{k,L}(t_a)$.
+   Let $L=\tilde\pi A$ and define, $E_k=E_{k,\Lambda}$  and $E_k(L)=\sum\limits_{\lambda\in L} \frac{1}{\lambda^k}$,then we have     $\tilde{\pi}^{-k}E_k(z)=E_k(L)-\sum\limits_{a\text{ monic }}G_{k,L}(t_a)$.
 
    Where $E_k(L)=\sum\limits_{\lambda\in L\setminus \{0\}} \frac{1}{\lambda^k}$
 \end{pro}
@@ -223,9 +247,9 @@ We have $\tilde{\pi}^{k} S_{k,L}(z)=\tilde{\pi}^{k}\sum\limits_{ a_2\in A}\frac{
 
      and since for any $c\in \mathbb{F}_q^*$ $G_{k,L}(t_{ca})=S_{k,L}(\tilde\pi(caz))=S_{k,L}(\tilde\pi(az))=G_{k,L}(t_{a})$ 
      we have :
-    $\tilde{\pi}^{-k}E_k(z)=E_k(L)+|\mathbb{F}_q^*|\sum\limits_{\textbf{a monic }}G_{k,L}(t_a)$
+    $\tilde{\pi}^{-k}E_k(z)=E_k(L)+|\mathbb{F}_q^*|\sum\limits_{a\text{ monic }}G_{k,L}(t_a)$
 
-    hence $\tilde{\pi}^{-k}E_k(z)=E_k(L)-\sum\limits_{\textbf{a monic }}G_{k,L}(t_a)$
+    hence $\tilde{\pi}^{-k}E_k(z)=E_k(L)-\sum\limits_{a\text{ monic }}G_{k,L}(t_a)$
 \begin{comment}
 from that formula, 
 
@@ -265,9 +289,9 @@ and since $k$ is of the form $k=q^h-1$ and we have $G_k=\sum\limits_{i=0}^{h-1}\
 $\tilde{\pi}^{-k}E_k(z)=E_k(L)-\sum\limits_{\substack{\textbf{ a monic }\\deg(a)\leq n-h+1}}\sum\limits_{i=0}^{h-1}\beta_i\left(\frac{t^{|a|}}{a_{\deg(a)}}{\left(1+\sum\limits_{m= 1}^{q^n-|a|}\left(\left(\sum\limits_{j=0}^{\deg(a)}\frac{a_j}{a_{deg(a)}}\rho_{T^{j}}(t^{-1})t^{|a|}\right)-1\right)^m\right)}\right)^{q^h-q^i}+o(|t^{q^n}|)$
 \end{comment}
 
-\section{t-expansion of rank 2 partial Eisenstein series for the principal congruence subgroup}
+\section{t-expansion of rank-$2$ partial Eisenstein series for the principal congruence subgroup}
 \begin{defn}
-    Let $k$ be a positive integer and $u=(\frac{u_1}{N},\frac{u_2}{N})\in \frak{n}^{-1}A^2 - A^2$, the rank 2 partial Eisenstein series $E_u^{(k)}$ of weight $k$ for the congruence subgroup $\Gamma(\frak{n})$ is defined by \newline
+    Let $k$ be a positive integer and $u=(\frac{u_1}{N},\frac{u_2}{N})\in \frak{n}^{-1}A^2 - A^2$, the rank-$2$ partial Eisenstein series $E_u^{(k)}$ of weight $k$ for the congruence subgroup $\Gamma(\frak{n})$ is defined by \newline
     $E_u^{(k)}(z)=\sum\limits_{\substack{(a_1,a_2)\in K^2 \\ (a_1,a_2)\equiv u \mod A}}\frac{1}{(a_1z+a_2)^k}$, these series are modular for $\Gamma(\frak{n})$.
 \end{defn}
 
@@ -294,16 +318,16 @@ $\tilde{\pi}^{-k}E_k(z)=E_k(L)-\sum\limits_{\substack{\textbf{ a monic }\\deg(a)
      hence $\tilde{\pi}^{-k}E_u^{(k)}(z)=\sum\limits_{a \in A}G_k(t((\frac{u_2}{N}+(\frac{u_1}{N}+a)z))$.
 \end{proof}
 \begin{rem}\label{rem:partial}
-     $t(z)=\frac{1}{e_c(\tilde\pi z)}=\frac{\tilde\pi^{-1}}{e_A(z)}=\tilde\pi^{-1} t_A(z)$, we also have
+     $t(z)=\frac{1}{e_C(\tilde\pi z)}=\frac{\tilde\pi^{-1}}{e_A(z)}=\tilde\pi^{-1} t_A(z)$, we also have
 
-    $G_{k,L}\left( t(z) \right)=G_{k,L}\left( \frac{1}{e_c(\tilde\pi z)} \right)=\sum\limits_{b\in A}\frac{1}{(\tilde\pi z-\tilde \pi b)^k}=\tilde\pi^{-k}\sum\limits_{b\in A}\frac{1}{( z- b)^k}=\tilde\pi^{-k}G_{k,A}\left(t_A(z) \right)$
+    $G_{k,L}\left( t(z) \right)=G_{k,L}\left( \frac{1}{e_C(\tilde\pi z)} \right)=\sum\limits_{b\in A}\frac{1}{(\tilde\pi z-\tilde \pi b)^k}=\tilde\pi^{-k}\sum\limits_{b\in A}\frac{1}{( z- b)^k}=\tilde\pi^{-k}G_{k,A}\left(t_A(z) \right)$
     $$E_u^{(k)}(z)=\sum\limits_{a \in A}G_{k,A}(t_A((\frac{u_2}{N}+(\frac{u_1}{N}+a)z))$$
 \end{rem}
 \begin{lem}\label{lem:partial_form}
     Let $0\neq n_1,n_2\in \frak{n}$ and $a_1',a_1'' \in A$ and $a_2',a_2'' \in A$ such that $a_1'\equiv a_1'' \mod n_1$ and $a_2'\equiv a_2'' \mod n_2$ and set $u'=\left(\frac{a_1'}{n_1},\frac{a_2'}{n_2}\right)$ and ${u}''=\left(\frac{a_1''}{n_1},\frac{a_2''}{n_2}\right)$  then we have $E_{u'}^{(k)}(z)=E_{u''}^{(k)}(z)$.
 \end{lem}
 \begin{proof}
-    We know that $E_{u'}^{(k)}(z)=\sum\limits_{\substack{(b_1,b_2)\in A^2 }}\frac{1}{((b_1+\frac{a_1'}{n_1})z+(b_2+\frac{a_2'}{n_2}))^k}$,
+    We now that $E_{u'}^{(k)}(z)=\sum\limits_{\substack{(b_1,b_2)\in A^2 }}\frac{1}{((b_1+\frac{a_1'}{n_1})z+(b_2+\frac{a_2'}{n_2}))^k}$,
 
     but we know that $a_1'=m_1n_1+a_1''$ and $a_2'=m_2n_2+a_2''$ so $\frac{a_1'}{n_1}=\frac{a_1''}{n_1}+m_1$ and $\frac{a_2'}{n_2}=\frac{a_2''}{n_2}+m_2$ so :
 \begin{align*}
@@ -319,7 +343,7 @@ $\tilde{\pi}^{-k}E_k(z)=E_k(L)-\sum\limits_{\substack{\textbf{ a monic }\\deg(a)
     For a fixed ideal ${\frak{n}}$ there are finitely many partial Eisenstein series of weight $k$ 
 \end{pro}
 \begin{proof}
-    The result is immediate from lemma \ref{lem:partial_form} since there are finitely many elements in $A$ modulo $n'$ for a fixed $n'$ and since $\frak{n}$ is principal there exists a unique $n$ up to invertible element such that $\frak{n}=(n)$ so the only possible choices for $n'$ are of the form $an$ where $a\in\mathbb{F}_q$ of finite cardinality
+    The result is immediate from Lemma \ref{lem:partial_form} since there are finitely many elements in $A$ modulo $n'$ for a fixed $n'$ and since $\frak{n}$ is principal there exists a unique $n$ up to invertible element such that $\frak{n}=(n)$ so the only possible choices for $n'$ are of the form $an$ where $a\in\mathbb{F}_q$ of finite cardinality
 \end{proof} 
 
 \begin{rem}\label{rem:finite_paetial}
@@ -337,7 +361,7 @@ $\tilde{\pi}^{-k}E_k(z)=E_k(L)-\sum\limits_{\substack{\textbf{ a monic }\\deg(a)
     so $\tilde{\pi}^{-k}E_{(\frac{a_1}{n},u_2)}^{(k)}(z)=\sum\limits_{\substack{b \in A\\ b \equiv a_1 \mod{n} }}G_k(t((u_2+\frac{b}{n}z))$
 \end{proof}
 \end{comment}
-\begin{lem}\label{lem:log_valuation}\cite[lemma 3.2]{Gekeler2012}
+\begin{lem}\label{lem:log_valuation}\cite[Lemma 3.2]{GEKELER2012127}
 We have 
 
 $\log_q|e_A(\frac{u_1}{N}z)|$=$\begin{cases}
@@ -347,11 +371,11 @@ $\log_q|e_A(\frac{u_1}{N}z)|$=$\begin{cases}
 
 \end{lem}
 \begin{lem}\label{lem:zeros}
-    \cite[Lemma 3.5]{Gekeler2012}
+    \cite[Lemma 3.5]{GEKELER2012127}
     suppose that $f$ may be written as $f=f_p+f_c$ with a holomorphic function $f$ on $\mathcal{F}_s$ and a complementary term $f_c$ that satisfy $||f||_s=||f_p||_s>||f_c||_s$ . then the number of zeros of $f$ on $\mathcal{F}_s$ (counted with multiplicity) agrees with the number of zeros of $f_p$ on $\mathcal{F}_s$.
 \end{lem}
 \begin{thm}\label{thm:gek_zero}
-    \cite[ Theorem 3.1]{Gekeler2012}
+    \cite[ Theorem 3.1]{GEKELER2012127}
     suppose that $u_1\neq 0$. For $i = 0, 1, 2, . . .$, the partial Eisenstein series $E_u^{(k)}$ has $\gamma_i(k)q^{i+1}$ zeros (counted
 with multiplicity) in $\mathcal{F}_{\delta-d_1+i}$ and no other zeros in F . If $u_1 = 0$, $E_u^{(k)}$
 u has no zeros in F. (where $\gamma_i(k)$ defined as the number of zero $x$ of $G_{k,A}$ such that $\log_q|x|=q\frac{q^i-1}{q-1}$)
@@ -366,7 +390,7 @@ An intuitive way to see the slash operator is as an operator that sends the cusp
 
 The expansion of a holomorphic function at a cusp $c$ is the expansion of $g=(f|_k\gamma)$ where $c=\gamma\cdot\infty$
 
-for cusp $c$ just like for $\infty$ we want a local parameter that is invariant under the translation of $\Gamma_0(\frak{n})$ in other words we want the matrix of the form $\begin{pmatrix}1 & b \\ 0 & 1 \end{pmatrix}$ in $\text{stab}\gamma^{-1}\Gamma_0(\frak{n})\gamma(\infty)$ and $b$ goes through some maximal fractional ideal $\frak{b}$ and we build our uniformizer as $t_{\frak{b}}(z)=\frac{1}{e_\frak{b}(z)}$ and if $\frak{b}=N^{-1}(P)=\frac{P}{N}A$ we have $t_\frak{b}(z)=\left(\frac{P}{N}\right)^{-1}t_A(z)=\left( \frac{P}{N} \right)^{-1}\tilde\pi^{-1}t(z)$ therefore we can apply the same expansion method we have seen before.   
+for cusp $c$ just as for $\infty$ we want a local parameter that is invariant under the translation of $\Gamma_0(\frak{n})$ in other words we want the matrix of the form $\begin{pmatrix}1 & b \\ 0 & 1 \end{pmatrix}$ in $\text{stab}\gamma^{-1}\Gamma_0(\frak{n})\gamma(\infty)$ and $b$ goes through some maximal fractional ideal $\frak{b}$ and we build our uniformizer as $t_{\frak{b}}(z)=\frac{1}{e_\frak{b}(z)}$ and if $\frak{b}=N^{-1}(P)=\frac{P}{N}A$ we have $t_\frak{b}(z)=\left(\frac{P}{N}\right)^{-1}t_A(\frac{N}{P}z)=\left( \frac{P}{N} \right)^{-1}\tilde\pi^{-1}t(\frac{N}{p}z)$ therefore we can apply the same expansion method we have seen before.   
 
 
 \section{Results on zeros location for non principal congruence subgroups}
@@ -375,12 +399,12 @@ Similarly to the congruence subgroup $\Gamma(\frak{n})$, where $\frak{n}=(N)$, w
 
 A natural candidate is $S^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)=\sum\limits_{s \in \mathbb{F}_q^*} E^{(k)}_{\left(s\frac{u_1}{N},\frac{u_2}{N}\right)}(z)$
 
-\begin{thm}for $k$ of the form $q^h-1$, the series defined above is a modular fo weight $k$ and type $0$ for 
+\begin{thm}for $k$ of the form $q^h-1$, the series defined above is a modular form of weight $k$ and type $0$ for 
 
 $\Gamma'=\{\gamma\in \operatorname{GL}(2,A)\mid \gamma\equiv \begin{pmatrix}a&0\\0&d\end{pmatrix} \mod \frak{n} \text{ and }a,d\in \mathbb{F}_q^*\}$
 \end{thm}
 \begin{proof}
-As afinite sum of partial eisenstein series, $S^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}$ is analytic and holomorphic at cups, it remains to verify invariance by the slash operator.\newline  
+As a finite sum of partial Eisenstein series, $S^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}$ is analytic and holomorphic at cusps, it remains to verify invariance by the slash operator.\newline  
 Let $\gamma \in \Gamma'$, for $s\in \mathbb{F}_q^*$, we have 
 \begin{align*}
 E^{(k)}_{\left(s\frac{u_1}{N},\frac{u_2}{N}\right)}(\gamma\cdot z)&=\sum\limits_{\substack{(b_1,b_2)\in A^2 }}\frac{1}{((b_1+s\frac{u_1}{N})\gamma\cdot z+(b_2+\frac{u_2}{N}))^k}\\
@@ -402,9 +426,9 @@ and since $k=q^h-1$, we have
 
 $E^{(k)}_{\left(s\frac{u_1}{N},\frac{u_2}{N}\right)}(\gamma\cdot z)=(cz+d)^k\sum\limits_{\substack{(b_1'',b_2'')\in A^2 }}\frac{1}{((b''_1+d_*^{-1}a_*s\frac{u_1}{N})z+(b_2''+\frac{u_2}{N}))^k}=(cz+d)^kE^{(k)}_{\left(d_*^{-1}a_*s\frac{u_1}{N},\frac{u_2}{N}\right)}(z)$
 
-therefore for $\Gamma$ the möbius transformation or more precisely slash operator permutates for $s\in \mathbb{F}_q^*$ the $E^{(k)}_{\left(s\frac{u_1}{N},\frac{u_2}{N}\right)}$ hence the sum
+therefore for $\Gamma$ the Möbius transformation or more precisely slash operator permutates for $s\in \mathbb{F}_q^*$ the $E^{(k)}_{\left(s\frac{u_1}{N},\frac{u_2}{N}\right)}$ hence the sum
 
-$S^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}=\sum\limits_{s \in \mathbb{F}_q^*} E^{(k)}_{\left(s\frac{u_1}{N},\frac{u_2}{N}\right)}$ is invariant by the slash operator for any matrix in $\Gamma'$ thus $S^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}$ is a modular for $\Gamma'$.
+$S^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}=\sum\limits_{s \in \mathbb{F}_q^*} E^{(k)}_{\left(s\frac{u_1}{N},\frac{u_2}{N}\right)}$ is invariant by the slash operator for any matrix in $\Gamma'$ thus $S^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}$ is modular for $\Gamma'$.
 \begin{comment}
 $E^{(k)}_{\left(s\frac{u_1}{N},\frac{u_2}{N}\right)}(\gamma\cdot z)=(cz+d)^k\sum\limits_{\substack{(b_1,b_2)\in A^2 }}\frac{1}{(d(((d^{-1}b_1+d^{-1}s\frac{u_1}{N})a+(d^{-1}b_2+d^{-1}\frac{u_2}{N})c)z+(d^{-1}b_1+d^{-1}s\frac{u_1}{N})b+(b_2+\frac{u_2}{N})))^k}$
 \end{comment}
@@ -412,11 +436,11 @@ $E^{(k)}_{\left(s\frac{u_1}{N},\frac{u_2}{N}\right)}(\gamma\cdot z)=(cz+d)^k\sum
 
 For $q=2$, or $u_1=0$ or $u_2=0$ these becomes normal partial Eisenstein series already handled by Gekeler's Theorem
 
-For these kind of series, we can assume that $|u_1|,|u_2|<|N|$ (Remark \ref{rem:finite_paetial})
+For this kind of series, we can assume that $|u_1|,|u_2|<|N|$ (Remark \ref{rem:finite_paetial})
 
 We can easily see that $S^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)=\sum\limits_{s \in \mathbb{F}_q^*} \sum\limits_{a \in A}G_k(t_A((\frac{u_2}{N}+(s\frac{u_1}{N}+a)z))$
 
-Gekeler Theorem for the location of zero cannot be directly applied to this kind of modular form for the congruence subgroup defined above, but the method he used can be taking inspiration from to state and prove a Theorem analogous to his for the location of zeros of the partial Eisenstein series defined above for the group $\Gamma$.
+Gekeler Theorem for the location of zero cannot be applied directly to this kind of modular form for the congruence subgroup defined above, but the method he used can be taking inspiration from to state and prove a Theorem analogous to his for the location of zeros of the partial Eisenstein series defined above for the group $\Gamma$.
 
 
 \begin{thm}
@@ -432,7 +456,7 @@ with multiplicities $(q^h-1)(q-2)$ and $q^{h}-q$ respectively.
 
 In particular, one of these regions depends only on the relative degree $d_1$ and $d_2$ and is independent of $\delta=\deg N$.
 
-This is in contrast to the individual partial Eisentein series $E^{(k)}_u$ studied by Gekeler, whose zeros on $\mathcal{F}$ lie exclusively on the slices $F_{\delta-d_1+i}$ and therefore depend only on $\delta - d_1$ .
+This is in contrast to the individual partial Eisentein series $E^{(k)}_u$ studied by Gekeler, whose zeros on $\mathcal{F}$ lie exclusively on the slices $F_{\delta-d_1+i}$ and therefore depend only on $\delta - d_1$.
 \end{thm}
 
 \begin{proof}
@@ -519,8 +543,8 @@ $B_a(Y)=-\frac{1}{\prod\limits_{\substack{s\in \mathbb{F}_q^*}}\left(b_a(z)+sY \
 $$B_a(Y)=-\frac{\left( \sum\limits_{i=0}^{h-1}\beta_i  \left( e_{A}\left(\frac{u_2}{N}\right)+e_{A}(az) \right)^{q^h(q-2)+q^i}-\sum\limits_{i=0}^{h-1}\beta_i Y^{q^{h}(q-2)+q^i} \right)}{\left( e_{A}\left(\frac{u_2}{N}\right)+e_{A}(az) \right)^{q^h(q-1)}-Y^{q^h(q-1)}}\label{eq:pol2}$$
 
 
-the preceding calculation show us that $B_a(Y)$ can be written as a rational fraction in $Y$.
-We know compare the spectral norm of $B_a(e_A\left( \frac{u_1}{N}z \right))$ and $B_0(e_A\left( \frac{u_1}{N}z \right))$ for $a\neq 0$, this comparison will show that $B_0(e_A\left( \frac{u_1}{N}z \right))$ will be the unique dominant part in term of spectral norm of the expression\newline $S^{(k)}_{\left( \frac{u_1}{N},\frac{u_2}{N} \right)}(z)=\sum\limits_{a\in A} B_a\left(e_A\left( \frac{u_1}{N}z \right)\right)$ 
+the preceding calculation shows us that $B_a(Y)$ can be written as a rational function of $Y$.
+We know compare the spectral norm of $B_a(e_A\left( \frac{u_1}{N}z \right))$ and $B_0(e_A\left( \frac{u_1}{N}z \right))$ for $a\neq 0$, this comparison will show that $B_0(e_A\left( \frac{u_1}{N}z \right))$ will be the unique dominant part in terms of spectral norm of the expression\newline $S^{(k)}_{\left( \frac{u_1}{N},\frac{u_2}{N} \right)}(z)=\sum\limits_{a\in A} B_a\left(e_A\left( \frac{u_1}{N}z \right)\right)$ 
 
 
 Now, let us analyse the norm of $B_a(e\left(\frac{u_1}{N}\right))$
@@ -555,7 +579,7 @@ and we still have
 
 hence 
 \begin{equation}
-\text{for $a\neq 0$ },|z|= 1 \text{ we have } |B_a\left(e_{A}\left(\frac{u_1}{N}z\right)\right)|\leq\max\left(|\beta_{h-1}e_{A}(az)^{-q^h+q^{h-1}}|,\frac{1}{|e_{A}(az)^{q^h(q-1)}|}\right)|\label{eq: Ba2}\leq1
+\text{for $a\neq 0$ },|z|= 1 \text{ we have } |B_a\left(e_{A}\left(\frac{u_1}{N}z\right)\right)|\leq\max\left(|\beta_{h-1}e_{A}(az)^{-q^h+q^{h-1}}|,\frac{1}{|e_{A}(az)^{q^h(q-1)}|}\right)|\leq1\label{eq: Ba2}
 \end{equation}
 
 In particular if $|a|>1$ we can easly derive that 
@@ -591,7 +615,10 @@ $| \sum\limits_{i=0}^{h-1}\beta_i  \left( e_{A}\left(\frac{u_2}{N}\right) \right
 
 and we have $|B_0|=|\beta_0 e_{A}\left(\frac{u_1}{N}z\right)^{-q^{h}+1}|$ and since in that case $|\frac{u_1}{N}z|<1$ we have $|\beta_0 e_{A}\left(\frac{u_1}{N}z\right)^{-q^{h}+1}|>1$
 
-and $\frac{|B_0\left(e_A\left( \frac{u_1}{N}z\right)\right)|}{|B_a\left(e_A\left( \frac{u_1}{N}z\right)\right)|}\geq\frac{|\beta_0|| e_{A}\left(\frac{u_1}{N}z\right)^{-q^{h}+1}|}{|\beta_{h-1}||e_{A}(az)^{-q^h+q^{h-1}}|}>1$
+and in both \eqref{eq: Ba2} and \eqref{eq: Ba} cases we have $\frac{1}{|B_a\left(e_{A}\left(\frac{u_1}{N}z\right)\right)|}\geq1$ \newline so $\frac{|B_0\left(e_A\left( \frac{u_1}{N}z\right)\right)|}{|B_a\left(e_A\left( \frac{u_1}{N}z\right)\right)|}\geq{|\beta_0|| e_{A}\left(\frac{u_1}{N}z\right)^{-q^{h}+1}|}>1$
+
+%$\frac{|B_0\left(e_A\left( \frac{u_1}{N}z\right)\right)|}{|B_a\left(e_A\left( \frac{u_1}{N}z\right)\right)|}\geq\frac{|\beta_0|| e_{A}\left(\frac{u_1}{N}z\right)^{-q^{h}+1}|}{|\beta_{h-1}||e_{A}(az)^{-q^h+q^{h-1}}|}>1$
+
 
 and just like in the previous case 
 $${||B_0\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x}>{||B_a\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x}\text{ for $a\neq 0$ and for $|\frac{u_1}{N}z|> |\frac{u_2}{N}|$ and $|e_A(\frac{u_1}{N}z)|<1$ }$$
@@ -599,7 +626,7 @@ $${||B_0\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x}>{||B_a\left(e_A\left( 
 if $|e_A(\frac{u_1}{N}z)|=1$
 
 Set $z_1=\alpha\frac{N}{u_1}$ and $\alpha \in \bar{\mathbb{F}}_q$ such that its minimal polynomial is of degree greater than $q^{h+1}(q-2)+q^{h}$
-\newline Since $\beta_i=(-1)^i L_i^{-1}\tilde \pi^{q^i-1}$ and from Proposition \ref{pro:e_A1} the $q^i$-th coefficient of $e_A$ is $\tilde\pi^{q^i-1} D_i$ and for   $i\in\{0,1\}$ , $|\tilde\pi^{q^i-1} D_i|=1$ otherwise $|\tilde\pi^{q^i-1} D_i|<1$, we have  $e_{A}(z_1\frac{u_1}{N})=e_A(\alpha)=\alpha+\frac{\tilde\pi^{q-1}}{T^q-T}\alpha^{q}+o(\alpha)$.\newline
+\newline Since $\beta_i=(-1)^i L_i^{-1}\tilde \pi^{q^i-1}$ and from Proposition \ref{pro:e_A1} the $q^i$-th coefficient of $e_A$ is $\tilde\pi^{q^i-1} D_i^{-1}$ and for   $i\in\{0,1\}$ , $|\tilde\pi^{q^i-1} D_i^{-1}|=1$ otherwise $|\tilde\pi^{q^i-1} D_i^{-1}|<1$, we have  $e_{A}(z_1\frac{u_1}{N})=e_A(\alpha)=\alpha+\frac{\tilde\pi^{q-1}}{T^q-T}\alpha^{q}+o(\alpha)$.\newline
 We get $\sum\limits_{i=0}^{h-1}\beta_i e_{A}\left(\frac{u_1}{N}z_1\right)^{q^{h}(q-2)+q^i}=\sum\limits_{i=0}^{h-1}\beta_i\left(\left(\alpha\right)+\frac{\tilde\pi^{q-1}}{T^q-T}\alpha^{q}\right)^{q^{h}(q-2)+q^i}+o(\alpha)$
 
 and since $\tilde\pi^{q-1}$ and in particular $\tilde\pi^{q^i-1}$ is $K_\infty$ rational ( Proposition \ref{pro:pi}), the only non $K_\infty$ rational element in the expression of $B_0$ is $\alpha$ and by developing the power of $q^h(q-2)+q^i$, we get 
@@ -610,7 +637,7 @@ if we set $B_0'=\sum\limits_{i=0}^{h-1}\sum\limits_{j=0}^{q^h(q-2)+q^i}\beta_i\b
 
 
 
-we have $B_0'=B_0''+{\beta_{h-1}}\left(\frac{\tilde\pi^{q-1}}{T^q-T}\right)^{q^{h}(q-2)+q^{h-1}}\left(\alpha^{q^{h+1}(q-2)+q^{h}}\right)$ where $B_0'$ has no power of $\alpha$ greater or equal to $q^{h+1}(q-2)+q^h$
+we have $B_0'=B_0''+{\beta_{h-1}}\left(\frac{\tilde\pi^{q-1}}{T^q-T}\right)^{q^{h}(q-2)+q^{h-1}}\left(\alpha^{q^{h+1}(q-2)+q^{h}}\right)$ where $B_0''$ has no power of $\alpha$ greater or equal to $q^{h+1}(q-2)+q^h$
 
 so $B_0'$ is of the form $B_0'=\sum\limits_{j=0}^{q^{h+1}(q-2)+q^h}\beta_j'\alpha^{j}$ where $\beta'_{q^{h+1}(q-2)+q^h}=|{\beta_{h-1}}\left(\frac{\tilde\pi^{q-1}}{T^q-T}\right)^{q^{h}(q-2)+q^{h-1}}|=1\geq|\beta_j'|$ for $0\leq j \leq {q^{h}(q-2)+q^{h-1}}$ therefore, by Theorem \ref{thm : norm1}, $|B_0'|=1$ and since $1>|o(1)|$, we have $|B_0|=1$ 
 
@@ -632,7 +659,7 @@ so $B_0'$ is of the form $B_0'=\sum\limits_{j=0}^{q^{h+1}(q-2)+q^h}\beta_j'\alph
 
 \begin{comment}
 
-we just have to take $z_1=\alpha\frac{N}{u_1}$ and $\alpha \in \bar{\mathbb{F}}_q$ such that its minimal polynomial is of degree greater than $q^{h+1}(q-2)+q^{h}$ and since $\beta_i=(-1)^i L_i^{-1}\tilde \pi^{q^i-1}$ and $e_A(z)=\tilde\pi^{-1}e_c(\tilde\pi z)$ which means the coefficient $q^i$-th is $\tilde\pi^{q^i-1} D_i$ and $e_{A}(z_1\frac{u_1}{N})=e_A(\alpha)=\alpha+\frac{\tilde\pi^{q-1}}{T^q-T}\alpha^{q}+o(1)$, then, we have :
+we just have to take $z_1=\alpha\frac{N}{u_1}$ and $\alpha \in \bar{\mathbb{F}}_q$ such that its minimal polynomial is of degree greater than $q^{h+1}(q-2)+q^{h}$ and since $\beta_i=(-1)^i L_i^{-1}\tilde \pi^{q^i-1}$ and $e_A(z)=\tilde\pi^{-1}e_C(\tilde\pi z)$ which means the coefficient $q^i$-th is $\tilde\pi^{q^i-1} D_i$ and $e_{A}(z_1\frac{u_1}{N})=e_A(\alpha)=\alpha+\frac{\tilde\pi^{q-1}}{T^q-T}\alpha^{q}+o(1)$, then, we have :
 
 $\sum\limits_{i=0}^{h-1}\beta_i e_{A}\left(\frac{u_1}{N}z_1\right)^{q^{h}(q-2)+q^i}=\sum\limits_{i=0}^{h-1}\beta_i\left(\left(\alpha\right)+\frac{\tilde\pi^{q-1}}{T^q-T}\alpha^{q}\right)^{q^{h}(q-2)+q^i}+o(1)$
 
@@ -682,7 +709,7 @@ $|B_0\left(e_{A}\left(\frac{u_1}{N}z\right)\right)|\geq \frac{| \sum\limits_{i=0
 
 So the denominator on is constant, now for the numerator, since $1> |\frac{u_2}{N}|=|\frac{u_1}{N}z|$, we have \newline$|\beta_i  \left( e_{A}\left(\frac{u_1}{N}z\right) \right)^{q^h(q-2)+q^i}|>|\frac{1}{L_j}  \left( e_{A}\left(\frac{u_1}{N}z\right) \right)^{q^h(q-2)+q^j}|$ and $|\beta_i  \left( e_{A}\left(\frac{u_2}{N}\right) \right)^{q^h(q-2)+q^i}|>|\frac{1}{L_j}  \left( e_{A}\left(\frac{u_2}{N}\right) \right)^{q^h(q-2)+q^j}|$ for $i<j$.
 
-So, to prove the spectral norm inequality, we just have to construct a $z_1$ such that\newline $|  \left( e_{A}\left(\frac{u_2}{N}\right) \right)^{q^h(q-2)}-\left( e_{A}\left(\frac{u_1}{N}z_1\right) \right)^{q^h(q-2)}|=|  \left( e_{A}\left(\frac{u_2}{N}\right) \right)^{q^h(q-2)}|=|\left( e_{A}\left(\frac{u_1}{N}z_1\right) \right)^{q^h(q-2)}|$.
+So, to prove the spectral norm inequality, we just have to construct a $z_1$ such that\newline $|  \left( e_{A}\left(\frac{u_2}{N}\right) \right)^{q^h(q-2)+1}-\left( e_{A}\left(\frac{u_1}{N}z_1\right) \right)^{q^h(q-2)+1}|=|  \left( e_{A}\left(\frac{u_2}{N}\right) \right)^{q^h(q-2)+1}|=|\left( e_{A}\left(\frac{u_1}{N}z_1\right) \right)^{q^h(q-2)+1}|$.
 
 Since in this case $|\frac{u_1}{N}z|=|\frac{u_2}{N}|$ we have $|z|=|\frac{u_2}{u_1}|$
 
@@ -704,7 +731,7 @@ hence $|\left( e_{A}\left(\frac{u_2}{N}\right) \right)^{q^h(q-2)+1}-\left( e_A\l
 since $1> |\frac{u_2}{N}|$ we have $|\left(\frac{u_2}{N}\right)^{q^h(q-2)+1}|=|\left( e_{A}\left(\frac{u_2}{N}\right) \right)^{q^h(q-2)+1}|<1$
 
 therefore $|\left( e_{A}\left(\frac{u_2}{N}\right) \right)^{q^h(q-2)+1}-\left( e_A\left(\frac{u_1}{N}z_1\right) \right)^{q^h(q-2)+1}
-|=|\left( e_{A}\left(\frac{u_2}{N}\right) \right)^{q^h(q-2)+1}|<|\left( e_{A}\left(\frac{u_2}{N}\right) \right)^{q^h(q-1)}|$
+|=|\left( e_{A}\left(\frac{u_2}{N}\right) \right)^{q^h(q-2)+1}|>|\left( e_{A}\left(\frac{u_2}{N}\right) \right)^{q^h(q-1)}|$
 
 so $||B_0\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x\geq\frac{1}{|\beta_0}||\left( e_{A}\left(\frac{u_2}{N}\right) \right)^{-q^h+1}|>1$
 
@@ -714,13 +741,13 @@ hence the inequality
 
 $${||B_0\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x}>{||B_a\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x}\text{ for $a\neq 0$ and for $|\frac{u_1}{N}z|= |\frac{u_2}{N}|$ }$$
 
-therefore, in all cases, we have $||B_0\left(e_{A}\left(\frac{u_1}{N}z\right)\right)||_x>||B_a\left(e_{A}\left(\frac{u_1}{N}z\right)\right)||_x$ for $a \neq 0$, from \eqref{eq:ba3} we know that for $|a|>1$, $||B_a||$ is constante on $\mathcal{F}_x$ and decrease as $|a|$ increase hence $\sup\limits_{a\in A \setminus \{0\}}||B_a\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x$ is attained by an element of $A\setminus\{0\}$
+therefore, in all cases, we have $||B_0\left(e_{A}\left(\frac{u_1}{N}z\right)\right)||_x>||B_a\left(e_{A}\left(\frac{u_1}{N}z\right)\right)||_x$ for $a \neq 0$, from \eqref{eq:ba3} we know that for $|a|>1$, $||B_a||$ is constant on $\mathcal{F}_x$ and decrease as $|a|$ increase hence $\sup\limits_{a\in A \setminus \{0\}}||B_a\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x$ is attained by an element of $A\setminus\{0\}$
 thus $||B_0\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x>\sup\limits_{a\in A \setminus \{0\}}||B_a\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x$ hence
 $||\sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z))||_x>\sup\limits_{a\in A\setminus\{0\}}||\sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z+az))||_x$ for $a\neq 0$ and by the ultrametric property of the norm we have $$||\sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z))||_x >||\sum\limits_{s \in \mathbb{F}_q^*} \sum\limits_{\substack{a \in A\\ a\neq 0}}G_k(t_A((\frac{u_2}{N}+(s\frac{u_1}{N}+a)z))||_x$$ and $$||S^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)||_x=||\sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z))||_x$$ proving $||S^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)||_x=||\sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z))||_x>||\sum\limits_{s \in \mathbb{F}_q^*} \sum\limits_{\substack{a \in A\\ a\neq 0}}G_k(t_A((\frac{u_2}{N}+(s\frac{u_1}{N}+a)z))||_x$  
 
 on every $\mathcal{F}_x$ for $x\geq 0$
 
-Now for the zeros location, by Lemma \ref{lem:zeros}, Finding the zero of $\sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z))$ is equivalent to finding the zero of 
+Now for the zeros location, by Lemma \ref{lem:zeros} and Proposition \ref{pro:preimage} Finding the zero of \newline $\sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z))$ on the fundamental domain is equivalent to finding the zero of
 
 $$N_0(Y)=\sum\limits_{i=0}^{h-1}\beta_i  e_{A}\left(\frac{u_2}{N}\right)^{q^h(q-2)+q^i}-\sum\limits_{i=0}^{h-1}\beta_i Y^{q^{h}(q-2)+q^i}$$
 
@@ -798,18 +825,21 @@ $$0=q\frac{q^{s+d_1-\delta}-1}{q-1}$$
 therefore
  $$s=\delta-d_1$$ 
 
-therefore region $\mathcal{F}_s$ which have zero depend is associated to the slope $d_2-\delta$, we have $s=d_2-d_1$ if $d_2\geq d_1$ and $s=\delta-d_1$ for the zero slope no zero in the fundamental domain otherwise
+Therefore, for the region $\mathcal{F}_s$ which have zero associated with the slope $\delta-d_2$, we have $s=d_2-d_1$ if $d_2\geq d_1$ and $s=\delta-d_1$ for the zero slope and no other zero in the fundamental domain.
 
 
-for the number of zero, for the associated $d_2-\delta$ and $0$ slope of the zeros  we just have to use Newton's polygon Theorem \ref{pro:polygon} :
+For the number of zero, for the associated $d_2-\delta$ and $0$ slope of the zeros  we just have to use Newton's polygon Theorem \ref{pro:polygon} :
 
-Applying the Theorem to $N_0(Y)$ we get the number of zeros associated with the slope $\delta-d_2$ is $E_0=q^h(q-2)+1$ and from  \eqref{eq:pol1} we have $B_0(Y)$ have $q-1$ pole with multiplicities $q^h-1$ each but from \eqref{eq:poli2}  we get that $B_0=\frac{1}{\prod\limits_{\substack{s\in \mathbb{F}_q^*}}\left(b_0(z)+sY \right)^{q^h}}N_0(Y)$ the denominator of the fraction part have $q^h$ multiplicity of pole for each $q-1$ distinct pole hence $N_0$ have exactly $(q-1)q^h-(q-1)(q^h-1)=q-1$ common root counted with multiplicities with $\prod\limits_{\substack{s\in \mathbb{F}_q^*}}\left(b_0(z)+sY \right)^{q^h}$ hence $B_0(Y)$ have exactly $q^h(q-2)+1-(q-1)=q^h(q-2)-q+2$ zeroes, thus the number zeroes of $B_0\left(e_A\left(\frac{u_1}{N}z\right) \right)$ on $\mathcal{F}_{d_2-d_1}$ is a multiple of that number .
+Applying the Theorem to $N_0(Y)$ we get the number of zeros associated with the slope $\delta-d_2$ is $E_0=q^h(q-2)+1$ and from  \eqref{eq:pol1} we have $B_0(Y)$ have $q-1$ pole with multiplicities $q^h-1$ each but from \eqref{eq:poli2}  we get that $B_0=\frac{1}{\prod\limits_{\substack{s\in \mathbb{F}_q^*}}\left(b_0(z)+sY \right)^{q^h}}N_0(Y)$ the denominator of the fraction part have $q^h$ multiplicity of pole for each $q-1$ distinct pole hence $N_0$ have exactly $(q-1)q^h-(q-1)(q^h-1)=q-1$ common root counted with multiplicities with $\prod\limits_{\substack{s\in \mathbb{F}_q^*}}\left(b_0(z)+sY \right)^{q^h}$ hence $B_0(Y)$ have exactly $q^h(q-2)+1-(q-1)=q^h(q-2)-q+2$ zeroes, Now for the existence of these zeros in fundamental domain, if we consider $Q(X)=\frac{N_0\left(e_A\left(\frac{u_2}{N}\right)X\right)}{\beta_0e_A\left(\frac{u_2}{N}\right)^{q^h(q-2)+1}}=1-X^{{q^h(q-2)+1}}+\sum\limits_{i=1}^{h-1}\frac{\beta_i}{\beta_0}e_A\left( \frac{u_2}{N}\right)^{q^i-1}(1-X^{q^h(q-2)+q^i}) $, and since $|e_A\left(\frac{u_2}{N}\right)|<1$ modulo the maximal ideal $\frak{m_{\mathbb{C_\infty}}}=\{\omega\in\mathcal{O}_{\mathbb{C}_\infty}| |\omega|<1\}$ (i.e in $\mathcal{O}_{\mathbb{C}_\infty}/\frak{m_{\mathbb{C}_\infty}}$), we get $\bar Q(X)=1-X^{{q^h(q-2)+1}}$ so $\bar Q(X)$ have ${q^h(q-2)+1}$ root in a residue field $\mathbb{F}$ such that $\mathbb{F}_q\subset\mathbb{F}\subset \bar{\mathbb{F}}_q$, thus by Proposition \ref{pro:hensel} (Hensel's Lemma), they lift to distinct roots with the respective distinct residue, hence the $q^h(q-2)-q+2$ roots of $B_0(Y)$ are not $K_\infty$ rational and of the form $\mu +\mu_0$ where $|\mu_0|<<|\mu|=1$ and $\mu\notin K_\infty$ hence these root of $N_0(Y)$ are of the form $e_A\left(\frac{u_2}{N}\right)(\mu +\mu_0)=\frac{u_2}{N}\mu+o(\frac{u_2}{N}\mu)$ so $\frac{u_2\mu-u_1z}{N}=o(\frac{u_2}{N})$ hence we must have $|z|=|z|_i$ otherwise, since $|z|=|\frac{u_2}{u_1}|$, by proposition \ref{pro:imaginary} we would get $|\frac{u_2\mu-u_1z}{N}|=|\frac{u_2}{N}\mu|>o(\frac{u_2}{N})$. Therefore, for any of these roots $y$ such that $e_A\left(\frac{u_1}{N}z\right)=y$, we have $z\in \mathcal{F}_{d_2-d_1}$, also $z$ exists by surjectivity of $e_A$ (proposition \ref{pro:surjective}), thus the number of zeroes of $B_0\left(e_A\left(\frac{u_1}{N}z\right) \right)$ on $\mathcal{F}_{d_2-d_1}$ is a multiple of $q^h(q-2)-q+2$.
 
-For the slope $0$, since $|e_A\left(\frac{u_2}{N} \right)|<1$, $N_0(Y)$ have no common zeros of norm $1$ shared with the denominator so the number of zeros of $B_0(Y)$ in that case is the number of zeros of $N_0(Y)$ of norm $1$ which is $q^{h-1}-1$ so the number of zeros of $B_0\left(e_A\left(\frac{u_1}{N}z\right) \right)$ on $\mathcal{F}_{\delta-d_1}$ is a multiple of that number .
+For the slope $0$, since $|e_A\left(\frac{u_2}{N} \right)|<1$, $N_0(Y)$ have no common zeros of norm $1$ shared with the denominator so the number of zeros of $B_0(Y)$ in that case is the number of zeros of $N_0(Y)$ of norm $1$ which is $q^{h-1}-1$ so if $y$ is such root by Proposition \ref{pro:preimage} there is a $\omega\in \mathcal{F}$, in particualar $|\omega|=|\omega|_i=1$ such that $y=e_A(\omega)=e_A\left(\frac{u_1}{N}\left(\frac{N}{u_1}\omega\right)\right)$
+and if we set $z=\frac{N}{u_1}\omega$ we have by Proposition \ref{pro:imaginary0}
+$|z|_i=|\frac{N}{u_1}||\omega_i|=|\frac{N}{u_1}|=|\frac{N}{u_1}||\omega|=|z|$ thus $z\in \mathcal{F}_{\delta-d_1}$ so the zeros of $B_0\left(e_A\left(\frac{u_1}{N}z\right) \right)$ lies in $\mathcal{F}_{\delta-d_1}$ and their total number is a multiple of $q^{h-1}-1$.  
+%is a multiple of that number and they lie in $\Omega$ since $e_A(K_\infty)$ has no element of norm $1$ $\frac{u_1}{N}z\in \Omega$ in particular from Remark \ref{rem:preimage} we must have $|\frac{u_1}{N}z|=|\frac{u_1}{N}z|_i=1$ otherwise $|e_A\left(\frac{u_1}{N}z\right)|<1$ or $|e_A\left(\frac{u_1}{N}z\right)|>1$ thus $|z|=|z|_i$ and consequentely $z$ lies in $\mathcal{F}_{\delta-d_1}$  .
 
-Now, for the exact number of zeros for each case we have to compute the multiple which are the number of pre-image for each zeros .
+Now, for the exact number of zeros for each case we have to compute the multiple which are the number of pre-image for each zeros of $B_0(Y)$.
 
- If $y=e_A\left(\frac{u_1}{N}z \right)=e_A\left(\frac{u_1}{N}z' \right)$ a zero of $N_0(Y)$, we have  $e_A\left(\frac{u_1}{N}(z-z')\right)=0$ therefore $\frac{u_1}{N}(z-z')\in A$ hence $z'=\frac{N}{u_1}a+z$ and
+ If $y=e_A\left(\frac{u_1}{N}z \right)=e_A\left(\frac{u_1}{N}z' \right)$ a zero of $N_0(Y)$, we have  $e_A\left(\frac{u_1}{N}(z-z')\right)=0$ therefore $\frac{u_1}{N}(z-z')\in A$ hence $z'=\frac{N}{u_1}a+z$ where $a\in A$and
  for the case $z\in\mathcal{F}_{d_2-d_1}$, since $|z|_i=|z|=|z'|=|z'|_i=q^{d_2-d_1}$ we have $|\frac{N}{u_1}a|\leq q^{d_2-d_1}$
 
  so $|a|<q^{-\delta+d_2}$ hence $a=0$ thus the number of pre-image of $y$ in $\mathcal{F}_{d_2-d_1}$ is $1$  
@@ -817,7 +847,7 @@ Now, for the exact number of zeros for each case we have to compute the multiple
  for the case $z\in \mathcal{F}_{\delta-d_1}$
  like in the previous case, we have $|\frac{N}{u_1}a|\leq q^{\delta-d_1}$
 
- so $|a|=1$ and we have the $a$ are in $\mathbb{F}_q$ whose cardinality is $q$, thus the number of pre-image of $y$ in $\mathcal{F}_{\delta-d_1}$ is $q$. 
+ so $|a|\leq1$ and we have the $a$ are in $\mathbb{F}_q$ whose cardinality is $q$, thus the number of pre-image of $y$ in $\mathcal{F}_{\delta-d_1}$ is $q$. 
  Hence the number of zeros of $S_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}^{(k)}$ in $\mathcal{F}_{d_2-d_1}$ and $\mathcal{F}_{\delta-d_1}$ is $q^h(q-2)-q+2$  and $q(q^{h-1}-1)$ respectively.
 \end{proof}
 \begin{comment}
@@ -827,9 +857,9 @@ Now, for the exact number of zeros for each case we have to compute the multiple
 \end{comment}
 
 \begin{rem}
-    As we saw, summing partial eisenstein series can give us new modular form for different subgroup and new location of zeroes, but we will see bellow that not all sum gives us new location of zeroes. 
+    As we saw, summing partial Eisenstein series can give us new modular form for different subgroup and new location of zeroes, but we will see bellow that not all sums gives us new zero locations. 
 \end{rem}
-Set $\frak{n}=(N)$, consider the the quotient group  ${\Gamma(\frak{n}) \setminus \Gamma_0(\frak{n})}\cong \{\begin{pmatrix}.
+Set $\frak{n}=(N)$, consider the the quotient group  ${\Gamma(\frak{n}) \setminus \Gamma_0(\frak{n})}\cong \{\begin{pmatrix}
     a & b \\ 0 & d
 \end{pmatrix}\in GL(2,A/N) \}  $ and now consider \newline $H^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)=\sum\limits_{\gamma \in \Gamma(\frak{n}) \setminus \Gamma_0(\frak{n})} \left(E^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}|\gamma\right)(z)=\sum\limits_{\gamma \in \Gamma(\frak{n}) \setminus \Gamma_0(\frak{n})}\sum\limits_{\substack{(\alpha_1,\alpha_2)\in (N^{-1}A)^2 \\ (\alpha_1,\alpha_2)\equiv u \mod A}}j(z,\gamma)^{-k}\frac{1}{(\alpha_1 (\gamma \cdot z)+\alpha_2)^k}$.
 \begin{pro}
@@ -847,7 +877,7 @@ furthermore for $\gamma=\begin{pmatrix}
 since $\gamma$ is invertible $\begin{cases}
     aP_1 +cP_2 &= x \\
     bP_1 +dP_2 &= y
-\end{cases}$ always have a solution hence $(aP_1 +cP_2,bP_1 +dP_2)$ go through all of $A^2$ thus \newline 
+\end{cases}$ always have a solution hence $(aP_1 +cP_2,bP_1 +dP_2)$ runs through all of $A^2$ thus \newline 
 $\sum\limits_{\substack{(\alpha_1,\alpha_2)\in (N^{-1}A)^2 \\ (\alpha_1,\alpha_2)\equiv u \mod A}}j(z,\gamma)^{-k}\frac{1}{(\alpha_1 (\gamma \cdot z)+\alpha_2)^k}=\sum\limits_{(x,y)\in A^2}\frac{N^k}{((au_1 +cu_2+ xN)z+(bu_1+du_2+yN))^k}$ and since $c=0 \mod \frak{n}$ we have \newline 
 \begin{equation}\label{eq:lasts}\sum\limits_{\substack{(\alpha_1,\alpha_2)\in (N^{-1}A)^2 \\ (\alpha_1,\alpha_2)\equiv u \mod A}}j(z,\gamma)^{-k}\frac{1}{(\alpha_1 (\gamma \cdot z)+\alpha_2)^k}=\sum\limits_{(x,y)\in A^2}\frac{N^k}{((au_1 + xN)z+(bu_1+du_2+yN))^k}
 \end{equation}
@@ -857,7 +887,7 @@ hence $\sum\limits_{\gamma \in \Gamma(\frak{n}) \setminus \Gamma_0(\frak{n})}\su
 thus, as we saw before $H^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)=-N^k\sum\limits_{\bar a\in (A/N)^*}\sum\limits_{a\in \bar a}G_{k,A}(t_A(az))$
 \end{proof}
 \begin{rem}
-    As shown in \cite{Gekeler2012} $G_{k,A}(t_A(az))$ have strictly decreasing spectral norm, hence the dominant term is $\sum\limits_{a\in \mathbb{F}_q^*} G_{k,A}(t_A(az))= -G_{k,A}(t_A(z))$ hence for $H^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)$ the zero location and multiplicity is handled by Theorem \ref{thm:gek_zero} by taking $z=\frac{z'}{N}$ taking $u'_1=\frac{1}{N}$, 
+    As shown in \cite{GEKELER2012127} $G_{k,A}(t_A(az))$ have strictly decreasing spectral norm, hence the dominant term is $\sum\limits_{a\in \mathbb{F}_q^*} G_{k,A}(t_A(az))= -G_{k,A}(t_A(z))$ hence for $H^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)$ the zero location and multiplicity is handled by Theorem \ref{thm:gek_zero} by taking $z=\frac{z'}{N}$ taking $u'_1=\frac{1}{N}$, 
 \end{rem}
 \begin{pro}
     If $\gcd(u_1,N)>1$ then $H^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)=0$.
@@ -1031,7 +1061,7 @@ An intuitive way to see the slash operator is as an operator that send the cusp 
 
 The expansion of a holomorphic function at a cusp $c$ is the expansion of $g=(f|_k\gamma)$ where $c=\gamma\cdot\infty$
 
-for cusp $c$ just like for $\infty$ we want a local parameter that is invariant under the translation of $\Gamma_0(\frak{n})$ in other words we want the matrix of the form $\begin{pmatrix}1 & b \\ 0 & 1 \end{pmatrix}$ in $\text{stab}\gamma^{-1}\Gamma_0(\frak{n})\gamma(\infty)$ and $b$ go throught some fractionnal ideal $\frak{b}$ such that : 
+for cusp $c$ just as for $\infty$ we want a local parameter that is invariant under the translation of $\Gamma_0(\frak{n})$ in other words we want the matrix of the form $\begin{pmatrix}1 & b \\ 0 & 1 \end{pmatrix}$ in $\text{stab}\gamma^{-1}\Gamma_0(\frak{n})\gamma(\infty)$ and $b$ go throught some fractionnal ideal $\frak{b}$ such that : 
 
 
 For the cusp $0$ ket $\gamma=\begin{pmatrix}
@@ -1117,7 +1147,7 @@ where the degree of $u_{i\min}$ is minimal among the orbit and assuming that bot
 \begin{thm}
     Let $\frak{p}=(p)$ be a prime ideal of $A$ define $E^{(p)}_k=\sum\limits_{(a,b)\in A}\frac{1}{(apz+b)^k}$,
 
-     we have the expansion at the cusp $0$ :      $\tilde{\pi}^{-k}E_k^{(P)}(z)=\log_C(t(\frac{1}{z^k}))^k(E_k(L)-\sum\limits_{\textbf{a monic }}G_k(t(\frac{a}{z}))$
+     we have the expansion at the cusp $0$ :      $\tilde{\pi}^{-k}E_k^{(P)}(z)=\log_C(t(\frac{1}{z^k}))^k(E_k(L)-\sum\limits_{a\text{ monic }}G_k(t(\frac{a}{z}))$
 \end{thm}
 
 \end{comment}
