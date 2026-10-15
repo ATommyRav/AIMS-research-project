@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.2.3)  14 OCT 2026 18:03
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.2.3)  16 OCT 2026 01:00
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -821,11 +821,7 @@ LaTeX Font Info:    Trying to load font information for T1+lmss on input line 1
 92.
 (/usr/share/texmf/tex/latex/lm/t1lmss.fd
 File: t1lmss.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-) (./main.aux
-
-LaTeX Warning: Label `eq:pol2' multiply defined.
-
-)
+) (./main.aux)
 \openout1 = `main.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 192.
@@ -964,7 +960,7 @@ File: ulasy.fd 1998/08/17 v2.2e LaTeX symbol font definitions
 )
 LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <8> not available
 (Font)              Font shape `T1/lmss/m/sl' tried instead on input line 210.
-<images/AIMS_SA_Logo.pdf, id=99, 240.9pt x 76.84709pt>
+<images/AIMS_SA_Logo.pdf, id=95, 240.9pt x 76.84709pt>
 File: images/AIMS_SA_Logo.pdf Graphic file (type pdf)
 <use images/AIMS_SA_Logo.pdf>
 Package pdftex.def Info: images/AIMS_SA_Logo.pdf  used on input line 210.
@@ -973,7 +969,7 @@ Package pdftex.def Info: images/AIMS_SA_Logo.pdf  used on input line 210.
 
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/enc/
 dvips/lm/lm-ec.enc} <./images/AIMS_SA_Logo.pdf>] (./abstract.tex
-<images/signature.png, id=116, 2113.8975pt x 1186.4325pt>
+<images/signature.png, id=112, 2113.8975pt x 1186.4325pt>
 File: images/signature.png Graphic file (type png)
 <use images/signature.png>
 Package pdftex.def Info: images/signature.png  used on input line 42.
@@ -994,7 +990,7 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 
  [2
 
-] (./chapter1.tex
+{/usr/share/texmf/fonts/enc/dvips/lm/lm-rm.enc}] (./chapter1.tex
  1.
 LaTeX Font Info:    Trying to load font information for TS1+lmss on input line 
 4.
@@ -1018,9 +1014,8 @@ l.33
       [1
 
 {/usr/share/texmf/fonts/enc/dvips/lm/lm-ts1.enc}{/usr/share/texmf/fonts/enc/dvi
-ps/lm/lm-mathit.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-rm.enc}{/usr/share/
-texmf/fonts/enc/dvips/lm/lm-mathsy.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-
-mathex.enc}]
+ps/lm/lm-mathit.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathsy.enc}{/usr/sh
+are/texmf/fonts/enc/dvips/lm/lm-mathex.enc}]
 
 Package natbib Warning: Citation `GEKELER2012127' on page 2 undefined on input 
 line 37.
@@ -1241,12 +1236,12 @@ Package natbib Warning: Citation `BoschGunzerRemmert1984' on page 7 undefined o
 n input line 74.
 
 
-Overfull \hbox (5.15611pt too wide) in paragraph at lines 76--78
+Overfull \hbox (6.37277pt too wide) in paragraph at lines 76--78
 [][]\T1/lmss/bx/n/10.95 2.2.1 Def-i-ni-tion. []\T1/lmss/m/n/10.95 Let $\OML/lmm
-/m/it/10.95 K$\T1/lmss/m/n/10.95 , be a non archi-me-dian field, a Tate al-ge-b
-ra $\OML/lmm/m/it/10.95 T[]$ \T1/lmss/m/n/10.95 over $\OML/lmm/m/it/10.95 K$ \T
-1/lmss/m/n/10.95 is de-fined $\OML/lmm/m/it/10.95 K\OMS/lmsy/m/n/10.95 h\OML/lm
-m/m/it/10.95 X[]; :::; X[]\OMS/lmsy/m/n/10.95 i \OT1/lmr/m/n/10.95 =
+/m/it/10.95 K$\T1/lmss/m/n/10.95 , be a non-archimedian field, a Tate al-ge-bra
+ $\OML/lmm/m/it/10.95 T[]$ \T1/lmss/m/n/10.95 over $\OML/lmm/m/it/10.95 K$ \T1/
+lmss/m/n/10.95 is de-fined $\OML/lmm/m/it/10.95 K\OMS/lmsy/m/n/10.95 h\OML/lmm/
+m/it/10.95 X[]; :::; X[]\OMS/lmsy/m/n/10.95 i \OT1/lmr/m/n/10.95 =
  []
 
 [7]
@@ -1256,35 +1251,25 @@ n input line 103.
 
 [8]
 
-LaTeX Warning: Reference `pro:bounded_subconverge' on page 9 undefined on input
- line 184.
-
-
-LaTeX Warning: Reference `cor:compact' on page 9 undefined on input line 187.
-
-
 Package natbib Warning: Citation `Goss1998' on page 9 undefined on input line 2
 57.
 
 [9]
-
-LaTeX Warning: Reference `cor:compact' on page 10 undefined on input line 299.
-
-
-LaTeX Warning: Reference `pro:reach_bound' on page 10 undefined on input line 3
-05.
+Overfull \hbox (27.00237pt too wide) in paragraph at lines 279--280
+[][]\T1/lmss/bx/n/10.95 2.4.6 Def-i-ni-tion. []\T1/lmss/m/n/10.95 For $\OML/lmm
+/m/it/10.95 ! \OMS/lmsy/m/n/10.95 2 \OT1/lmr/m/n/10.95 
+[]$\T1/lmss/m/n/10.95 , we de-fine by $\OML/lmm/m/it/10.95 h\OT1/lmr/m/n/10.95 
+(\OML/lmm/m/it/10.95 !\OT1/lmr/m/n/10.95 ) = [] []\OMS/lmsy/m/n/10.95 fj\OML/lm
+m/m/it/10.95 l[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 !\OT1/lmr/m/n/10.95 )\O
+MS/lmsy/m/n/10.95 j \OT1/lmr/m/n/10.95 : \OML/lmm/m/it/10.95 H \OMS/lmsy/m/n/10
+.95 ^^Z \U/msb/m/n/10.95 P[]\OT1/lmr/m/n/10.95 (\U/msb/m/n/10.95 C\OT1/lmr/m/n/
+10.95 )[]\OMS/lmsy/m/n/10.95 g$
+ []
 
 [10]
 
-LaTeX Warning: Reference `cor:compact' on page 11 undefined on input line 314.
-
-
-LaTeX Warning: Reference `pro:maximum_modulus' on page 11 undefined on input li
-ne 316.
-
-
 Package natbib Warning: Citation `Basson2024' on page 11 undefined on input lin
-e 357.
+e 354.
 
 ) (./chapter3.tex [11]
  3.
@@ -1342,10 +1327,6 @@ Package natbib Warning: Citation `Goss1998' on page 14 undefined on input line
 146.
 
 [14]
-
-LaTeX Warning: Reference `pro:alpha_analytic' on page 15 undefined on input lin
-e 204.
-
 ! Missing number, treated as zero.
 <to be read again> 
                    \c@* 
@@ -1419,9 +1400,8 @@ A number should have been here; I inserted `0'.
 (If you can't figure out why I needed to see a number,
 look up `weird error' in the index to The TeXbook.)
 
-[16]
 
-Package natbib Warning: Citation `Basson2024' on page 17 undefined on input lin
+Package natbib Warning: Citation `Basson2024' on page 16 undefined on input lin
 e 293.
 
 
@@ -1434,6 +1414,15 @@ ML/lmm/m/it/10.95 f\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 w\OT1/lmr/m/n/10.95
 ) = \OML/lmm/m/it/10.95 E[] \OT1/lmr/m/n/10.95 = [] [] []$\T1/lmss/m/n/10.95 ,
  []
 
+[16]
+
+Package natbib Warning: Citation `Basson2024' on page 17 undefined on input lin
+e 343.
+
+
+Package natbib Warning: Citation `Basson2024' on page 17 undefined on input lin
+e 348.
+
 
 Package natbib Warning: Citation `Basson2024' on page 17 undefined on input lin
 e 355.
@@ -1442,33 +1431,15 @@ e 355.
 Package natbib Warning: Citation `Basson2024' on page 17 undefined on input lin
 e 359.
 
-
-LaTeX Warning: Reference `pro:u-exp' on page 17 undefined on input line 361.
-
 [17]
 
-LaTeX Warning: Reference `eq:e_equation' on page 18 undefined on input line 381
-.
-
-
-LaTeX Warning: Reference `lem:|omega|_leq_q^n' on page 18 undefined on input li
-ne 383.
-
-
-LaTeX Warning: Reference `pro:geq_1' on page 18 undefined on input line 383.
-
-
 Package natbib Warning: Citation `Basson2024' on page 18 undefined on input lin
-e 395.
-
-
-LaTeX Warning: Reference `pro:Eisenstein_analytic' on page 18 undefined on inpu
-t line 417.
+e 393.
 
 ! Missing number, treated as zero.
 <to be read again> 
                    \c@* 
-l.425     \begin{enumerate}[label=(\roman*)]
+l.423     \begin{enumerate}[label=(\roman*)]
                                             
 A number should have been here; I inserted `0'.
 (If you can't figure out why I needed to see a number,
@@ -1477,7 +1448,7 @@ look up `weird error' in the index to The TeXbook.)
 ! Missing number, treated as zero.
 <to be read again> 
                    \c@* 
-l.427     \item $
+l.425     \item $
                  (f|_{k,m}\gamma)(\omega)=f(\omega)$ for all $\gamma \in \Ga...
 A number should have been here; I inserted `0'.
 (If you can't figure out why I needed to see a number,
@@ -1486,31 +1457,22 @@ look up `weird error' in the index to The TeXbook.)
 ! Missing number, treated as zero.
 <to be read again> 
                    \c@* 
-l.429     \item $
+l.427     \item $
                  f$ is holomorphic on $\Omega^r$
 A number should have been here; I inserted `0'.
 (If you can't figure out why I needed to see a number,
 look up `weird error' in the index to The TeXbook.)
 
-[18]
 ! Missing number, treated as zero.
 <to be read again> 
                    \c@* 
-l.431     \item $
+l.429     \item $
                  f$ is holomorphic at all cusps.
 A number should have been here; I inserted `0'.
 (If you can't figure out why I needed to see a number,
 look up `weird error' in the index to The TeXbook.)
 
-
-LaTeX Warning: Reference `pro:Eisenstein_analytic' on page 19 undefined on inpu
-t line 440.
-
-[19]
-
-LaTeX Warning: Reference `lem:modular' on page 20 undefined on input line 526.
-
-) (./chapter4.tex [20]
+[18] [19]) (./chapter4.tex [20]
  4.
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
@@ -1537,7 +1499,7 @@ look up `weird error' in the index to The TeXbook.)
 <to be read again> 
                    \c@* 
 l.31     \item  $
-                 e_A(X)=\tilde\pi^{-1}e_C(\tilde\pi zX$
+                 e_A(X)=\tilde\pi^{-1}e_C(\tilde\pi zX)$
 A number should have been here; I inserted `0'.
 (If you can't figure out why I needed to see a number,
 look up `weird error' in the index to The TeXbook.)
@@ -1599,55 +1561,38 @@ A number should have been here; I inserted `0'.
 (If you can't figure out why I needed to see a number,
 look up `weird error' in the index to The TeXbook.)
 
-[22]
-
-LaTeX Warning: Reference `pro:surjective' on page 23 undefined on input line 15
-6.
-
-
-LaTeX Warning: Reference `rem:compact' on page 23 undefined on input line 156.
-
-[23]
-
-LaTeX Warning: Reference `pro:imaginary0' on page 24 undefined on input line 17
-8.
-
-[24]
+[22] [23] [24]
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10> on input line 292.
+(Font)              <10> on input line 290.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 292.
+(Font)              <7> on input line 290.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 292.
+(hyperref)                removing `math shift' on input line 290.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 292.
+(hyperref)                removing `math shift' on input line 290.
 
 [25]
 
 Package natbib Warning: Citation `GEKELER2012127' on page 26 undefined on input
- line 364.
+ line 361.
 
 
 Package natbib Warning: Citation `GEKELER2012127' on page 26 undefined on input
- line 374.
+ line 371.
 
 
 Package natbib Warning: Citation `GEKELER2012127' on page 26 undefined on input
- line 378.
+ line 375.
 
 [26]
 LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <6> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 404.
- [27] [28]
-
-LaTeX Warning: Reference `pro:log_A1' on page 29 undefined on input line 474.
-
-[29] [30]
-Overfull \hbox (5.71803pt too wide) in paragraph at lines 576--579
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 399.
+ [27] [28] [29] [30]
+Overfull \hbox (5.71803pt too wide) in paragraph at lines 568--571
 []\T1/lmss/m/n/10.95 so $\OMS/lmsy/m/n/10.95 j [] \OML/lmm/m/it/10.95 ^^L[] [][
 ] \OMS/lmsy/m/n/10.95 ^^@ [] \OML/lmm/m/it/10.95 ^^L[]e[] [][] \OMS/lmsy/m/n/10
 .95 j ^^T []\OT1/lmr/m/n/10.95 (\OMS/lmsy/m/n/10.95 j\OML/lmm/m/it/10.95 ^^L[]e
@@ -1656,104 +1601,71 @@ Overfull \hbox (5.71803pt too wide) in paragraph at lines 576--579
  []
 
 [31]
+Underfull \hbox (badness 10000) in paragraph at lines 609--610
 
-LaTeX Warning: Reference `eq: Ba' on page 32 undefined on input line 604.
-
-
-LaTeX Warning: Reference `eq: Ba2' on page 32 undefined on input line 618.
-
-
-LaTeX Warning: Reference `eq: Ba' on page 32 undefined on input line 618.
-
-
-LaTeX Warning: Reference `pro:e_A1' on page 32 undefined on input line 629.
-
-[32]
-Overfull \hbox (18.19861pt too wide) in paragraph at lines 689--696
-[]\T1/lmss/m/n/10.95 Now if $\OMS/lmsy/m/n/10.95 j[]\OML/lmm/m/it/10.95 z\OMS/l
-msy/m/n/10.95 j \OML/lmm/m/it/10.95 < \OMS/lmsy/m/n/10.95 j[]j$ \T1/lmss/m/n/10
-.95 We have $\OMS/lmsy/m/n/10.95 j\OML/lmm/m/it/10.95 e[]\OT1/lmr/m/n/10.95 ([]
-\OML/lmm/m/it/10.95 z\OT1/lmr/m/n/10.95 )\OMS/lmsy/m/n/10.95 j \OML/lmm/m/it/10
-.95 < \OMS/lmsy/m/n/10.95 j\OML/lmm/m/it/10.95 e[]\OT1/lmr/m/n/10.95 ([])\OMS/l
-msy/m/n/10.95 j$\T1/lmss/m/n/10.95 , and since $\OML/lmm/m/it/10.95 ^^L[] [][] 
-< ^^L[] [][]$
  []
 
-
-Overfull \hbox (29.7044pt too wide) in paragraph at lines 710--711
-\OMS/lmsy/m/n/10.95 j\OML/lmm/m/it/10.95 ^^L[] [][] \OMS/lmsy/m/n/10.95 j \OML/
-lmm/m/it/10.95 > \OMS/lmsy/m/n/10.95 j[] [][] j$ \T1/lmss/m/n/10.95 and $\OMS/l
-msy/m/n/10.95 j\OML/lmm/m/it/10.95 ^^L[] [][] \OMS/lmsy/m/n/10.95 j \OML/lmm/m/
-it/10.95 > \OMS/lmsy/m/n/10.95 j[] [][] j$
+[32]
+Overfull \hbox (18.62453pt too wide) in paragraph at lines 671--679
+\T1/lmss/m/n/10.95 Now if $\OMS/lmsy/m/n/10.95 j[]\OML/lmm/m/it/10.95 z\OMS/lms
+y/m/n/10.95 j \OML/lmm/m/it/10.95 < \OMS/lmsy/m/n/10.95 j[]j$\T1/lmss/m/n/10.95
+ , we have $\OMS/lmsy/m/n/10.95 j\OML/lmm/m/it/10.95 e[]\OT1/lmr/m/n/10.95 ([]\
+OML/lmm/m/it/10.95 z\OT1/lmr/m/n/10.95 )\OMS/lmsy/m/n/10.95 j \OML/lmm/m/it/10.
+95 < \OMS/lmsy/m/n/10.95 j\OML/lmm/m/it/10.95 e[]\OT1/lmr/m/n/10.95 ([])\OMS/lm
+sy/m/n/10.95 j$\T1/lmss/m/n/10.95 , and since $\OML/lmm/m/it/10.95 ^^L[] [][] <
+ ^^L[] [][]$
  []
 
 [33]
-Overfull \hbox (18.79947pt too wide) detected at line 726
+Overfull \hbox (18.79947pt too wide) detected at line 706
 []
  []
 
 
-Overfull \hbox (2.69783pt too wide) in paragraph at lines 728--730
+Overfull \hbox (5.73947pt too wide) in paragraph at lines 708--710
 []\T1/lmss/m/n/10.95 hence $\OMS/lmsy/m/n/10.95 j [][] ^^@ [][] j \OT1/lmr/m/n/
 10.95 = \OMS/lmsy/m/n/10.95 j\OT1/lmr/m/n/10.95 (1 \OMS/lmsy/m/n/10.95 ^^@ \OML
 /lmm/m/it/10.95 []\OT1/lmr/m/n/10.95 ) [][] \OMS/lmsy/m/n/10.95 j \OT1/lmr/m/n
-/10.95 = \OMS/lmsy/m/n/10.95 j [][] j$ 
+/10.95 = \OMS/lmsy/m/n/10.95 j [][] j$\T1/lmss/m/n/10.95 , 
  []
 
 
-LaTeX Warning: Reference `eq:ba3' on page 34 undefined on input line 744.
+Overfull \hbox (81.77173pt too wide) in paragraph at lines 721--724
+\T1/lmss/m/n/10.95 thus $\OMS/lmsy/m/n/10.95 jj\OML/lmm/m/it/10.95 G[] [] \OMS/
+lmsy/m/n/10.95 jj[] \OML/lmm/m/it/10.95 > [] \OMS/lmsy/m/n/10.95 jj\OML/lmm/m/i
+t/10.95 G[] [] \OMS/lmsy/m/n/10.95 jj[]$ \T1/lmss/m/n/10.95 hence $\OMS/lmsy/m/
+n/10.95 jj [] \OML/lmm/m/it/10.95 G[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 t[
+]\OT1/lmr/m/n/10.95 (([] + \OML/lmm/m/it/10.95 s[]z\OT1/lmr/m/n/10.95 ))\OMS/lm
+sy/m/n/10.95 jj[] \OML/lmm/m/it/10.95 > [] \OMS/lmsy/m/n/10.95 jj [] \OML/lmm/m
+/it/10.95 G[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 t[]\OT1/lmr/m/n/10.95 (([]
+ +
+ []
 
 [34]
+LaTeX Font Info:    Font shape `T1/lmss/bx/it' in size <10.95> not available
+(Font)              Font shape `T1/lmss/bx/sl' tried instead on input line 729.
 
-LaTeX Warning: Reference `pro:preimage' on page 35 undefined on input line 750.
-
-
-[35]
-
-LaTeX Warning: Reference `eq:poli2' on page 36 undefined on input line 833.
-
-
-LaTeX Warning: Reference `pro:hensel' on page 36 undefined on input line 833.
-
-
-LaTeX Warning: Reference `pro:imaginary' on page 36 undefined on input line 833
-.
-
-
-LaTeX Warning: Reference `pro:surjective' on page 36 undefined on input line 83
-3.
-
-
-LaTeX Warning: Reference `pro:preimage' on page 36 undefined on input line 835.
-
-
-
-LaTeX Warning: Reference `pro:imaginary0' on page 36 undefined on input line 83
-6.
-
-[36]
-Overfull \hbox (3.35564pt too wide) in paragraph at lines 877--882
-[] \OML/lmm/m/it/10.95 j\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 z; ^^M\OT1/lmr/
+ [35] [36] [37]
+Overfull \hbox (3.35564pt too wide) in paragraph at lines 858--863
+[] \OML/lmm/m/it/10.95 j\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 ^^M; z\OT1/lmr/
 m/n/10.95 )[][] = [] []$ \T1/lmss/m/n/10.95 and since $\OML/lmm/m/it/10.95 c \O
 T1/lmr/m/n/10.95 = 0[]  \U/euf/m/n/10.95 n$
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 877--882
+Underfull \hbox (badness 10000) in paragraph at lines 858--863
 
  []
 
-[37]
 
 Package natbib Warning: Citation `GEKELER2012127' on page 38 undefined on input
- line 890.
+ line 871.
 
 
-LaTeX Warning: Reference `thm:gek_zero' on page 38 undefined on input line 890.
-
-
-
-LaTeX Warning: Reference `eq:lasts' on page 38 undefined on input line 896.
+Overfull \hbox (10.54805pt too wide) in paragraph at lines 877--883
+[]\T1/lmss/m/n/10.95 From equa-tion [] $[] \OML/lmm/m/it/10.95 j\OT1/lmr/m/n/10
+.95 (\OML/lmm/m/it/10.95 ^^M; z\OT1/lmr/m/n/10.95 )[][] = [] []$
+ []
 
 ) (./acknowledgement.tex [38]) (./main.bbl [39
 
@@ -1774,74 +1686,37 @@ Package natbib Warning: There were undefined citations.
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
  ***********
-
-
-LaTeX Warning: There were undefined references.
-
-
-LaTeX Warning: There were multiply-defined labels.
-
-
-Package rerunfilecheck Warning: File `main.out' has changed.
-(rerunfilecheck)                Rerun to get outlines right
-(rerunfilecheck)                or use package `bookmark'.
-
-Package rerunfilecheck Info: Checksums for `main.out':
-(rerunfilecheck)             Before: 4F83CC36E12F7DFA7D3C5DE607C9C267;4987
-(rerunfilecheck)             After:  F5275DE157AB44AF7D52FBE9E341CA85;4519.
+Package rerunfilecheck Info: File `main.out' has not changed.
+(rerunfilecheck)             Checksum: 1E001740552E685DD60010F4B0DD7C9D;4516.
  ) 
 Here is how much of TeX's memory you used:
- 25568 strings out of 474222
- 468773 string characters out of 5748734
- 1954975 words of memory out of 5000000
- 47079 multiletter control sequences out of 15000+600000
- 640878 words of font info for 118 fonts, out of 8000000 for 9000
+ 25567 strings out of 474222
+ 468748 string characters out of 5748734
+ 1956975 words of memory out of 5000000
+ 47080 multiletter control sequences out of 15000+600000
+ 643680 words of font info for 119 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 90i,17n,93p,2472b,784s stack positions out of 10000i,1000n,20000p,200000b,200000s
-
-pdfTeX warning (dest): name{subsection.1.3.18} has been referenced but does not
- exist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{subsection.1.3.17} has been referenced but does not
- exist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{subsection.1.3.16} has been referenced but does not
- exist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{subsection.1.3.14} has been referenced but does not
- exist, replaced by a fixed one
-
-
-pdfTeX warning (dest): name{chapter*.7} has been referenced but does not exist,
- replaced by a fixed one
-
-
-pdfTeX warning (dest): name{section.1.3} has been referenced but does not exist
-, replaced by a fixed one
-
-</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/euler/eufm10.pfb></u
-sr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/euler/eufm7.pfb></usr/s
-hare/texmf/fonts/type1/public/lm/lmex10.pfb></usr/share/texmf/fonts/type1/publi
-c/lm/lmmi10.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi6.pfb></usr/share/t
-exmf/fonts/type1/public/lm/lmmi8.pfb></usr/share/texmf/fonts/type1/public/lm/lm
-r10.pfb></usr/share/texmf/fonts/type1/public/lm/lmr12.pfb></usr/share/texmf/fon
-ts/type1/public/lm/lmr17.pfb></usr/share/texmf/fonts/type1/public/lm/lmr6.pfb><
-/usr/share/texmf/fonts/type1/public/lm/lmr8.pfb></usr/share/texmf/fonts/type1/p
-ublic/lm/lmss10.pfb></usr/share/texmf/fonts/type1/public/lm/lmss12.pfb></usr/sh
-are/texmf/fonts/type1/public/lm/lmss17.pfb></usr/share/texmf/fonts/type1/public
-/lm/lmss8.pfb></usr/share/texmf/fonts/type1/public/lm/lmssbx10.pfb></usr/share/
-texmf/fonts/type1/public/lm/lmsso10.pfb></usr/share/texmf/fonts/type1/public/lm
-/lmsso8.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy10.pfb></usr/share/texm
-f/fonts/type1/public/lm/lmsy6.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy8
-.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.
-pfb>
-Output written on main.pdf (43 pages, 1028828 bytes).
+ 90i,17n,93p,2780b,784s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/euler/eufm10.pfb><
+/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/euler/eufm7.pfb></usr
+/share/texmf/fonts/type1/public/lm/lmex10.pfb></usr/share/texmf/fonts/type1/pub
+lic/lm/lmmi10.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi6.pfb></usr/share
+/texmf/fonts/type1/public/lm/lmmi8.pfb></usr/share/texmf/fonts/type1/public/lm/
+lmr10.pfb></usr/share/texmf/fonts/type1/public/lm/lmr12.pfb></usr/share/texmf/f
+onts/type1/public/lm/lmr17.pfb></usr/share/texmf/fonts/type1/public/lm/lmr6.pfb
+></usr/share/texmf/fonts/type1/public/lm/lmr8.pfb></usr/share/texmf/fonts/type1
+/public/lm/lmss10.pfb></usr/share/texmf/fonts/type1/public/lm/lmss12.pfb></usr/
+share/texmf/fonts/type1/public/lm/lmss17.pfb></usr/share/texmf/fonts/type1/publ
+ic/lm/lmss8.pfb></usr/share/texmf/fonts/type1/public/lm/lmssbo10.pfb></usr/shar
+e/texmf/fonts/type1/public/lm/lmssbx10.pfb></usr/share/texmf/fonts/type1/public
+/lm/lmsso10.pfb></usr/share/texmf/fonts/type1/public/lm/lmsso8.pfb></usr/share/
+texmf/fonts/type1/public/lm/lmsy10.pfb></usr/share/texmf/fonts/type1/public/lm/
+lmsy6.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy8.pfb></usr/share/texlive
+/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
+Output written on main.pdf (43 pages, 1059291 bytes).
 PDF statistics:
- 722 PDF objects out of 1000 (max. 8388607)
- 619 compressed objects within 7 object streams
- 242 named destinations out of 1000 (max. 500000)
- 207 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 766 PDF objects out of 1000 (max. 8388607)
+ 661 compressed objects within 7 object streams
+ 239 named destinations out of 1000 (max. 500000)
+ 199 words of extra memory for PDF output out of 10000 (max. 10000000)
 

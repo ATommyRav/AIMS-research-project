@@ -5,8 +5,8 @@
 \contentsline {chapter}{\numberline {2}Rigid analytic geometry}{6}{chapter.2}%
 \contentsline {section}{\numberline {2.1}Non-archimedean analysis}{6}{section.2.1}%
 \contentsline {section}{\numberline {2.2}Rigid analytic geometry}{7}{section.2.2}%
-\contentsline {section}{\numberline {2.3}Drinfeld upper-half plane}{8}{section.2.3}%
-\contentsline {section}{\numberline {2.4}Drinfeld period domain}{9}{section.2.4}%
+\contentsline {section}{\numberline {2.3}Drinfeld upper half-plane}{8}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Drinfeld Period domain}{9}{section.2.4}%
 \contentsline {chapter}{\numberline {3}Drinfeld modular forms}{12}{chapter.3}%
 \contentsline {section}{\numberline {3.1}Lattice}{12}{section.3.1}%
 \contentsline {section}{\numberline {3.2}Drinfeld modules}{12}{section.3.2}%
@@ -18,5 +18,5 @@
 \contentsline {section}{\numberline {4.2}t-expansion for the Eisenstein series associated to the full modular group}{22}{section.4.2}%
 \contentsline {section}{\numberline {4.3}t-expansion of rank-$2$ partial Eisenstein series for the principal congruence subgroup}{25}{section.4.3}%
 \contentsline {section}{\numberline {4.4}Expansion at other cusps}{26}{section.4.4}%
-\contentsline {section}{\numberline {4.5}Results on zeros location for non principal congruence subgroups}{27}{section.4.5}%
+\contentsline {section}{\numberline {4.5}Results on zero locations for non-principal congruence subgroups}{27}{section.4.5}%
 \contentsline {chapter}{References}{40}{chapter*.6}%
