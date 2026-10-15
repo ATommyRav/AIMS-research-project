@@ -224,7 +224,7 @@ So we define $S_{k,\Lambda}=\sum\limits_{\lambda \in \Lambda}\frac{1}{(z+\lambda
 \end{rem}
 
 \begin{pro}\label{pro:goss}\cite[Proposition 3.4]{Gekeler1988}
-    Let $\Lambda$ be a $\mathbb{F}_q$-lattice in $\mathbb{C}_\infty$, there exists a polynomial $G_k=G_{k,\Lambda}$ with the followings properties : 
+    Let $\Lambda$ be a $\mathbb{F}_q$-lattice in $\mathbb{C}_\infty$, there exists a polynomial $G_{k,\Lambda}$ with the followings properties : 
     \begin{enumerate}[label=(\roman*)]
          
     
@@ -249,26 +249,26 @@ We first assume that the lattice is finite.
     By induction 
     We have $G_{1,\Lambda}(t_\Lambda)=S_{1,\Lambda}$
     suppose $G_{k,\Lambda}(t_\Lambda)=S_{k,\Lambda}$
-    we know from Newton's identity for the polynomial $\tilde{f}$ that $S_{k+1,\Lambda}=t_\Lambda\sum\limits_{\substack{i\geq 0\\k+1-q^i\geq0}}a_iS_{k+1-q^i}=t_\Lambda\sum\limits_{\substack{i\geq 0\\k+1-q^i\geq0}}a_iG_{k+1-q^i}=G_{k+1}(t_\Lambda)$
+    we know from Newton's identity for the polynomial $\tilde{f}$ that $S_{k+1,\Lambda}=t_\Lambda\sum\limits_{\substack{i\geq 0\\k+1-q^i\geq0}}a_iS_{k+1-q^i,\Lambda}=t_\Lambda\sum\limits_{\substack{i\geq 0\\k+1-q^i\geq0}}a_iG_{k+1-q^i,\Lambda}=G_{k+1,\Lambda}(t_\Lambda)$
     with $a_0=1$ thus proving (i),...,(v).
 
-    Since $(G_k(t))^p=(S_k)^p=S_{k^p}=G_{k^p}(T)$ we have (vi)
+    Since $(G_{k,\Lambda}(t))^p=(S_{k,\Lambda})^p=S_{kp,\Lambda}=G_{{kp,\Lambda}}(T)$ we have (vi)
     
     (viii) can be proved by induction :
-    $\frac{d}{dz}S_{k,\Lambda}(z)=-kS_{k+1,\Lambda}(z)=-kG_{k+1}(t_\Lambda)$ but we know that $\frac{dt_\Lambda}{dz}=-\frac{1}{e_\Lambda^2(z)}=-t_\Lambda^2$ so$\frac{d}{dz}S_{k,\Lambda}(z)=\frac{dt_\Lambda}{dz}\frac{d}{dt_\Lambda}S_{k,\Lambda}(z)=\frac{dt_\Lambda}{dz}\frac{d}{dt}G_{k}(t_\Lambda)=t_\Lambda^2G_{k}'(t_\Lambda)=kG_{k+1}(t_\Lambda)$. 
+    $\frac{d}{dz}S_{k,\Lambda}(z)=-kS_{k+1,\Lambda}(z)=-kG_{k+1}(t_\Lambda)$ but we know that $\frac{dt_\Lambda}{dz}=-\frac{1}{e_\Lambda^2(z)}=-t_\Lambda^2$ so$\frac{d}{dz}S_{k,\Lambda}(z)=\frac{dt_\Lambda}{dz}\frac{d}{dt_\Lambda}S_{k,\Lambda}(z)=\frac{dt_\Lambda}{dz}\frac{d}{dt}G_{k,\Lambda}(t_\Lambda)=t_\Lambda^2G_{k,\Lambda}'(t_\Lambda)=kG_{k+1,\Lambda}(t_\Lambda)$. 
 
     Now for a general $\mathbb{F}_q$-lattice if we take $(\Lambda_i)_i$ such that $\Lambda_i\subset\Lambda_j$ if $i\leq j$ and $\cup \Lambda_i=\Lambda$ more precisely we will define $\Lambda_i=\{\lambda \in\ \Lambda | \deg \lambda \leq i\}$ ($\deg=-\nu_\infty=\log_q$).
 
-    Let $e_{\Lambda_i},t_{\Lambda_i},S_{k,\Lambda_i},{G_k}_i$ be the object associated to $\Lambda_i$ we know from Proposition \ref{pro:e_propreties} that $e_{\Lambda_i}\to e_\Lambda$ locally uniformly hence $t_{\Lambda_i}\to t_\Lambda$ and $S_{\Lambda_i}\to S_\Lambda$
+    Let $e_{\Lambda_i},t_{\Lambda_i},S_{k,\Lambda_i},G_{k,\Lambda_i}$ be the object associated to $\Lambda_i$ we know from Proposition \ref{pro:e_propreties} that $e_{\Lambda_i}\to e_\Lambda$ locally uniformly hence $t_{\Lambda_i}\to t_\Lambda$ and $S_{\Lambda_i}\to S_\Lambda$
     by taking the limit $G_{k,\Lambda}(S_{1,\Lambda})=\lim\limits_{i\to\infty}G_{k,\Lambda_i}(S_{1,\Lambda_i})=\lim\limits_{i\to \infty}S_{k,\lambda_i}=S_{k,\Lambda}$
     so we get the same property as in the finite case.     
 \end{proof}
 
 \begin{pro}\label{pro:Gk_coefficient}\cite[Proposition 3.10]{Gekeler1988}
-    with the previous notation, if $k=q^j-1$, we have $$G_k=\sum\limits_{0\leq i< j}\beta_iX^{q^j-q^i}$$ where $\beta_i$ are the coefficients of $\log_\Lambda $.
+    with the previous notation, if $k=q^j-1$, we have $$G_{k,\Lambda}=\sum\limits_{0\leq i< j}\beta_iX^{q^j-q^i}$$ where $\beta_i$ are the coefficients of $\log_\Lambda $.
 \end{pro}
 \begin{proof}
-    If we set $P(X)=G_k(X^{-1})X^{k+1}$ and $Q(X)=\sum\limits_{i<j}\beta_{i}X^{q^i}$, since both polynomials are of degree lesser than $q^j$ so to show $P(X)=Q(X)$, we just have to show $P(e_{\Lambda}(z))=Q(e_\Lambda(z))$ up to the $q^{j-1}$ term.
+    If we set $P(X)=G_{k,\Lambda}(X^{-1})X^{k+1}$ and $Q(X)=\sum\limits_{i<j}\beta_{i}X^{q^i}$, since both polynomials are of degree lesser than $q^j$ so to show $P(X)=Q(X)$, we just have to show $P(e_{\Lambda}(z))=Q(e_\Lambda(z))$ up to the $q^{j-1}$ term.
 
     We have $P(e_\Lambda(z))=G_{k}(e_\Lambda^{-1}(z))e_\Lambda^{q^j}(z)=e_\Lambda^{q^j}(z)\sum\limits_{\lambda\in \Lambda}(z-\lambda)^{1-q^j}$.
 
