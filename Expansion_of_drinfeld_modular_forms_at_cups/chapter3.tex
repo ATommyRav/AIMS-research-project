@@ -23,7 +23,7 @@
     We have $\prod\limits_{\substack{a\in S \\\deg(a)\leq \deg(\omega_n)}}(a-X)=\sum\limits_{i=0}^{n}\ d_iX^{q^i}$ for some $d_i\in \mathbb{C}_\infty$.
 \end{pro}
 \begin{proof}
-    by induction, set $P_n(X)=\prod\limits_{\deg(a)\leq n}(a-X)$, 
+    By induction, set $P_n(X)=\prod\limits_{\deg(a)\leq n}(a-X)$, 
     
     we have 
     $P_0(X)=\prod\limits_{\substack{a\in S \\ \deg(a)\leq \omega_0}}(a-X)=\prod\limits_{a\in\mathbb{F}_q}(a\omega_0-X)$ therefore $P_0=X\omega_0^{q-1}-X^q$
@@ -149,7 +149,7 @@ Here $a$ represents the multiplication by $a$,$\begin{aligned}\Phi^\Lambda:A &\t
      \begin{comment}
      the proof can be found in \cite[ Theorem 4.3.1]{Goss1998}
      \end{comment}
-     by developing left side of the equality $\Phi^{\Lambda}_a(e_{\Lambda}(z))=e_{\Lambda}(az)$ we see that $\Phi_a^{\Lambda}(z)$ is a power series  with only $q^{i}$-th coefficient being non-zero therefore is the same for $\Phi_a(z)$ otherwise there would be a non-zero $mq^i$-th coefficient in $e_{\Lambda}(az)$
+     by developing left side of the equality $\Phi^{\Lambda}_a(e_{\Lambda}(z))=e_{\Lambda}(az)$ we see that $\Phi_a^{\Lambda}(z)$ is a power series  with only $q^{i}$-th coefficient being non-zero therefore the same holds for $\Phi_a(z)$ otherwise there would be a non-zero $mq^i$-th coefficient in $e_{\Lambda}(az)$
      
      We now have to prove that \begin{equation} \label{eq:e_equation}        
      e_\Lambda(ax)=ae_{\Lambda}(x)\prod\limits_{0\neq\alpha\in a^{-1}\Lambda/\Lambda}\left(1-\frac{e_{\Lambda}(x)}{e_\Lambda(\alpha)}\right)
@@ -230,7 +230,7 @@ So we define $S_{k,\Lambda}=\sum\limits_{\lambda \in \Lambda}\frac{1}{(z+\lambda
     
     \item   $S_{k,\Lambda}(X)=G_{k,\Lambda}(S_{1,\Lambda}(X))$, and for $z\in \Omega$ ,$S_{k,\Lambda}(z)=G_{k,\Lambda}(t_\Lambda(z))$ where $t_\Lambda(z)=S_{1,\Lambda}(z)$
     
-    \item  $G_{k,\Lambda}(X)=X(G_{k-1,\Lambda}+\alpha_1G_{k-q,\Lambda}+...+\alpha_iG_{k-q^i,\Lambda}+...)\,,k-q^{i}\geq0;$, $\alpha_i$ are the $q^i$-th coefficient of $e_\Lambda$;
+    \item  $G_{k,\Lambda}(X)=X(G_{k-1,\Lambda}+\alpha_1G_{k-q,\Lambda}+...+\alpha_iG_{k-q^i,\Lambda}+...)\,,k-q^{i}\geq0;$, $\alpha_i$ are the $q^i$-th coefficients of $e_\Lambda$;
     
     \item $G_{k,\Lambda}$ is monic of degree k ;
     
@@ -380,7 +380,7 @@ From \eqref{eq:e_equation}, we get $t_{\Lambda_{\omega'}}{(a_1\omega_1)}=\frac{t
 
 We have $|\alpha|=|\alpha_2\omega_2+...+\alpha_{r}\omega_{r}|\leq\max\limits_{2\leq i \leq r}|\alpha_i||\omega_i|\leq|\omega'|$ since $|\alpha_i|\leq1$ and since $|\omega'|\leq q^n$ by Lemma \ref{lem:|omega|_leq_q^n} we have $|\alpha|\leq q^{n}$ but  we have for $\lambda \in A^{r-1}$ , $\lambda_{\omega'}=\lambda \cdot \omega=\lambda_2\omega_2+...+\lambda_{r}\omega_{r} \in \Lambda_{\omega'}$, and by Proposition \ref{pro:geq_1} $|\lambda_{\omega'}| \geq |\lambda|q^{-n}$ hence $|\frac{\alpha}{\lambda_{\omega'}}|\leq\frac{q^{2n}}{|\lambda|}\leq1$ thus  $|e_{\Lambda_{\omega'}}(\alpha)|\leq \prod\limits_{\substack{\lambda\in A^{r-1}\\|\lambda| \leq q^{2n} }}\frac{q^{2n}}{|\lambda|}= C_n$,
 
-so if we take $t_{\Lambda_{\omega}}(\omega_1)\leq (2C_n)^{-1}$ we get the uniform convergence of $t_{\Lambda_{\omega}}(a_1\omega_1)$ on $B(0,(2C_n)^{-1}),\Omega^{r-1}_n$ hence since $G_k(X)$ is divisible by $X$ by taking the union we get that the expansion converge locally uniformly on $\cup_{n\geq 1} B(0,(2C_n)^{-1}),\Omega^{r-1}_n$ hence $E_{k,\Lambda_\omega}$ is analytic at infinity.
+so if we take $t_{\Lambda_{\omega}}(\omega_1)\leq (2C_n)^{-1}$ we get the uniform convergence of $t_{\Lambda_{\omega}}(a_1\omega_1)$ on $B(0,(2C_n)^{-1}),\Omega^{r-1}_n$ hence since $G_k(X)$ is divisible by $X$ by taking the union we get that the expansion converges locally uniformly on $\cup_{n\geq 1} B(0,(2C_n)^{-1}),\Omega^{r-1}_n$ hence $E_{k,\Lambda_\omega}$ is analytic at infinity.
 \begin{comment}
     
 from \ref{eq:e_equation}, we get $t_{\Lambda_{\omega'}(a_1\omega_1)}=\frac{t_{\Lambda_{\omega'}}(\omega_1)}{a}\prod\limits_{0\neq\alpha\in a^{-1}\Lambda_{\omega'}/\Lambda_{w}}\frac{t_{\Lambda_{\omega'}}(\omega_1)e_{\Lambda_{\omega'}}(\alpha)}{t_{\Lambda_{\omega'}}(\omega_1)e_{\Lambda_{\omega'}}(\alpha)-1}$
@@ -390,7 +390,7 @@ we have $|\alpha|=|\alpha_1\omega_1+...+\alpha_{r-1}\omega_{r-1}|\leq\max\limits
 \end{proof}
 
 \begin{rem}
-    We can generalize Eisenstein series into partial Eisenstein series that we will define for rank 2 later, the argument of the proof of the analyticity on $\Omega^r$ and at infinity are similar but more complicated than the one given above ,the complete proof can be found in \cite{Basson2024}. 
+    We can generalize Eisenstein series into partial Eisenstein series that we will define for rank 2 later, the arguments of the proof of the analyticity on $\Omega^r$ and at infinity are similar but more complicated than those given above ,the complete proof can be found in \cite{Basson2024}. 
 \end{rem} 
 
 \begin{comment}
@@ -428,7 +428,7 @@ Since the $E_{q^i-q^h,\Lambda}$ are know to be analytic on $\Omega^r$ from \ref{
     
     \item $f$ is holomorphic at all cusps.
     \end{enumerate}
-    function which satisfy the first two conditions are called weak modular forms .For the full group $\operatorname{GL}(r,A)$ there is only one cusp since $A=\mathbb{F}_q[T]$.
+    functions which satisfy the first two conditions are called weak modular forms .For the full group $\operatorname{GL}(r,A)$ there is only one cusp since $A=\mathbb{F}_q[T]$.
 \end{defn}
 \begin{exa}
     Let $k\in \mathbb{N}^*_+$,the Eisenstein series $E_k$ defined as :
@@ -501,7 +501,7 @@ $+(l_{r\text{ deg}(a)}(a,\Lambda_\tau)\left( e_{\Lambda_{\tau}}(z) \right)-l_{r\
 \end{comment}
 
 
- If we see the left side of the equation as a polynomial in $e_{\Lambda_{\tau}}(z)$, that polynomial  has infinitely many solutions $e_{\Lambda_{\tau}}(z_0)$ which forces the left side of the equation to be the null polynomial, so we have $l_{i}(a,\Lambda_\tau)-l_{i}(a,{\Lambda_{\gamma.\tau}})\left( \frac{1}{j(\gamma,\tau)} \right)^{q^{i}-1}=0$ for all $0\leq i\leq r\deg(a)$
+ If we see the left-hand side of the equation as a polynomial in $e_{\Lambda_{\tau}}(z)$, that polynomial  has infinitely many solutions $e_{\Lambda_{\tau}}(z_0)$ which forces the left side of the equation to be the null polynomial, so we have $l_{i}(a,\Lambda_\tau)-l_{i}(a,{\Lambda_{\gamma.\tau}})\left( \frac{1}{j(\gamma,\tau)} \right)^{q^{i}-1}=0$ for all $0\leq i\leq r\deg(a)$
 
 thus $l_{i}(a,{\Lambda_{\gamma.\tau}})=\left( {j(\gamma,\tau)} \right)^{q^{i}-1}l_{i}(a,\Lambda_\tau)$ for all $0\leq i\leq r\deg(a)$
 It follows that the $l_{i}(a,\Lambda_\tau)$ are modular for $\operatorname{GL}(r,A) $.    
@@ -542,7 +542,7 @@ developing the expression on the left we can see that expression $z$ only have $
 \end{comment}
 
 \begin{rem}
-    from now on will focus entirely on Drinfeld modular form rank 2 and weight $k\equiv 0 \pmod{q-1}$ and particularly on weight $q^h-1$ Eisenstein series as we have seen earlier that they are very important.
+    from now on, will focus entirely on Drinfeld modular form rank 2 and weight $k\equiv 0 \pmod{q-1}$ and particularly on weight $q^h-1$ Eisenstein series as we have seen earlier that they are very important.
 \end{rem}
 \begin{comment}
     

@@ -1,7 +1,7 @@
 \chapter{Rigid analytic geometry}
-The core arguments for the result in Chaprter 4 rely on non-Archimedean analysis (subsection 2.1) and Drinfeld upper half-plane (subsection 2.2). The rest of the present section supplies only the minimal rigid-analytic language needed to define and understand the structure of the Drinfeld upper half-plane, Drinfeld Period domain and Drinfeld modular forms, and to make the later constructions coherent and to establish in chapter 3 that the coefficient of drinfeld module are drinfeld modular form. Some proofs and precise definition of the general theory are omitted and standard references are given instead.
+The core arguments for the result in Chaprter 4 rely on non-Archimedean analysis (subsection 2.1) and Drinfeld upper half-plane (subsection 2.2). The rest of the present section supplies only the minimal rigid-analytic language needed to define and understand the structure of the Drinfeld upper half-plane, Drinfeld Period domain and Drinfeld modular forms, and to make the later constructions coherent and to establish in chapter 3 that the coefficient of drinfeld modules are drinfeld modular forms. Some proofs and precise definition of the general theory are omitted and standard references are given instead.
 \section{Non-archimedean analysis}
-In this subsection, we build a metric and a structure over $\mathbb{F}_q(T)$, which will allow us later to define concepts analogous to holomprhy/analyticity in $\mathbb{C}$.
+In this subsection, we build a metric and a structure over $\mathbb{F}_q(T)$, which will allow us later to define concepts analogous to holomorphy/analyticity in $\mathbb{C}$.
 
 \begin{defn}
     Let $K$ be a field, an ultrametric norm $|.|$ on $K$ is a norm which satisfies for all $(x,y)\in K^2 $, $|x+y|\leq \max(|x|,|y|)$, in that context, $K$ is called a non-archimedean valued field.
@@ -71,7 +71,7 @@ Let $K$ be a field endowed with a non-archimedean valuation $v$ and $f\in K[X]$ 
 \end{comment}
 
 \section{Rigid analytic geometry}
-In this section, we try make the definition as simple and intuitive as possible, but for a more precise and general definition, we strongly advise the reader to look in the document \cite{BoschGunzerRemmert1984}, epsecially for the precise defintion of Grothendieck Topology.
+In this section, we try to make the definition as simple and intuitive as possible, but for more general definitions, we strongly advise the reader to consult \cite{BoschGunzerRemmert1984}, especially for the precise definition of Grothendieck Topology.
 \begin{defn}
     Let $K$, be a non-archimedian field, a Tate algebra $T_n$ over $K$ is defined ${K}\langle X_1,...,X_n\rangle =\{\sum\limits_{i\in \mathbb{N}^n}a_iX^i|a_i\in {K} \,, |a_i| \to 0\} $ where $X^{(i_1,..i_n)}:=\prod\limits_{j=1}^n X_j^{i_j}$      
     %The Tate algebra for the disk$D(0,r)$ is defined as $T_r=\{\sum\limits_{i\in \mathbb{Z}^n}a_iX^i|a_i\in \bar{K} \,, |a_ix^i| \to 0 \, \forall x \in D(0,r)\} $.
@@ -84,13 +84,13 @@ In this section, we try make the definition as simple and intuitive as possible,
 
 
 \begin{defn}
-    A K-algebra $A$ is called affinoid if there is a surjective morphism of $K$-algebra from a Tate algebra $T_n$ into $A$, in other words an affinoid is a quotient of a Tate algebra.
+    A $K$-algebra $A$ is called affinoid if there is a surjective morphism of $K$-algebras from a Tate algebra $T_n$ into $A$, in other words an affinoid is a quotient of a Tate algebra.
 \end{defn}
 \begin{rem}
-    Intuitively the element of an affinoid algebra can be seeing as a prototype of "analytic/holomorphic function", we will define more precisely later what analyticity in rigid sense means.
+    Intuitively the elements of an affinoid algebra can be seeing as a prototype of "analytic/holomorphic function", we will define more precisely later what analyticity in rigid sense means.
 \end{rem}
 \begin{defn}
-    An affinoid space $X$ is the spaces of maximal ideals of an affinoid Algebra $A$ ($X=Sp_m(A)$).
+    An affinoid space $X$ is the space of maximal ideals of an affinoid Algebra $A$ ($X=Sp_m(A)$).
 \end{defn}
 
 \begin{rem}
@@ -143,11 +143,11 @@ A rational affinoid of a space $X$ is a space $U$ such that there exist $f_1,...
 
 \section{Drinfeld upper half-plane}
 
-The Drinfeld upper half-plane is constructed using object from function field arithmetic.
+The Drinfeld upper half-plane is constructed using objects from function field arithmetic.
 Let $K$ be a rational function field over $\mathbb{F}_q$, in our case $K=\mathbb{F}_q(T)$. Let $\nu_\infty$ be a valuation of $\mathbb{F}_q(T)$ such that $\nu_\infty\left(\frac{f}{g}\right)=\deg(g)-\deg(f)$ and $|.|_\infty$ be the associated norm defined in example  \ref{exa:infinity} .Denote by $\mathcal{O}_{\infty}$ the valuation ring associated with $\nu_\infty$ (i.e., $\{x \in\mathbb{F}_q(T)|(\nu_{\infty}(x)\geq 0)\Leftrightarrow(|x|_{\infty}\leq1)\}$). Let $\pi$ be a uniformizer (i.e., $\nu_{\infty}(\pi)=1$, for example $\pi = T^{-1}$) and denote by $\frak{m}_{\infty}=(\pi)=\{x \in\mathbb{F}_q(T)|(\nu_{\infty}(x)> 0)\Leftrightarrow(|x|_{\infty}<1)\}$ the place at infinity (i.e., the maximal ideal of $\mathcal{O}_{\infty}$). We can associate the valuation with its corresponding place and intuitively directly call the place $\infty$.
 We can now evaluate functions of $\mathbb{F}_q(T)$ at "infinity" :$\infty$ by defining for $x \in \mathbb{F}_q(T)$, $x(\infty)$ to be the value of $x$ in the residue field $\frac{\mathcal{O}_{\infty}}{\frak{m_{\infty}}}$ if $x \in \mathcal{O_{\infty}}$ and $x(\infty)=\infty$ otherwise.
-We can intuitively see and define the elements which are "regular away from infinity" (i.e., don't blow up except at infinity ) ,for $K=\mathbb{F}_q(T)$ ,that ring is $A=\mathbb{F}_q[T]$ ,$A$ will the be analogue of $\mathbb{Z}$.
-Now we want to define something equivalent to $\mathbb{C}$ in function field setting to get a complete algebraically closed field, which means, we need to complete $K=\mathbb{F}_q(T)$ with respect to $|.|_\infty$ let that completion be $K_\infty$ which is $\mathbb{F}_q((\pi))=\{\sum\limits_{k=n}^{\infty}a_k\pi^k \mid a_k\in\mathbb{F}_q,n\in\mathbb{Z}\}$ the field of Laurent series in $\pi$ if $K=\mathbb{F}_q(T)$ (analogue of $\mathbb{R}$) and denote by $C_{\infty}$ the completion of an algebraic closure of $K_\infty$, ($C_{\infty}$ is the analogue of $\mathbb{C}$.
+We can intuitively see and define the elements which are "regular away from infinity" (i.e., don't blow up except at infinity ) ,for $K=\mathbb{F}_q(T)$ ,that ring is $A=\mathbb{F}_q[T]$ ,$A$ will be the analogue of $\mathbb{Z}$.
+Now we want to define something equivalent to $\mathbb{C}$ in function field setting to get a complete algebraically closed field, which means, we need to complete $K=\mathbb{F}_q(T)$ with respect to $|.|_\infty$ let that completion be $K_\infty$ which is $\mathbb{F}_q((\pi))=\{\sum\limits_{k=n}^{\infty}a_k\pi^k \mid a_k\in\mathbb{F}_q,n\in\mathbb{Z}\}$ the field of Laurent series in $\pi$ if $K=\mathbb{F}_q(T)$ (analogue of $\mathbb{R}$) and denote by $C_{\infty}$ the completion of an algebraic closure of $K_\infty$, ($C_{\infty}$ is the analogue of $\mathbb{C}$).
 Now the Drinfeld upper half-plane is defined as $\Omega=\mathbb{C}_\infty\setminus K_\infty$ and equivalently as $\Omega=\mathbb{P}^1(\mathbb{C}_\infty)\setminus \mathbb{P}^1(\mathbb{K}_\infty)$.
 \begin{rem}
     From now we denote $|.|_\infty$ by $|.|$ ,our function field will be $K=\mathbb{F}_q(T)$.
@@ -174,7 +174,7 @@ As we saw before we can evaluate functions at the place $\infty$ and we can have
     Let $(u_n)_{n\in \mathbb{N}}$ be a bounded sequence in $K_\infty$ then $(u_n)_{n\mathbb{}}$ has a convergent subsequence
 \end{pro}
 \begin{proof}
-    since $(u_n)_n\subset K_\infty$ is bounded then there is a $k_0$ such that $u_n=\sum\limits_{k=k_0}^\infty \omega_{n,k}(\pi)^k$ where $\pi$ is the uniformizer of the place of $\mathcal{O}_\infty$ for example $\pi=\frac{1}{T}$ and $\omega_{n,k}\in \mathbb{F}_q$, so each $(\omega_{n,k})_n$ are subsequence of $\mathbb{F}_q$ which is finite so for any cluster point $v_0$ of $\omega_{n,k_0}$ there are infinitely many subsequence $u_{n_0}=\sum\limits_{k=k_0}^\infty \omega_{n_0,k}(\pi)^k$ such that $\omega_{n_{(0)},k_0}=v_0$ now if we take $(u_{n_0,k})_{n_0}$ we get that the $k_0$ coefficient of each element of the sequence is constant and if apply the same construction we did for the $k_0$ coefficient of $(u_{n,k})_n$ to the $k_0+1$ coefficient of $(u_{n_0,k})_n$ we get  subsequence of $(u_{n,k})_n$ where the $k_0$ and $k_0+1$ coefficient of each element of the subsequence are constant by doing the same reasoning we can construct subsequence of $(u_{n,k})_n$ whose coefficient stabilize one after another hence that sequence admits a convergent subsequence.
+    since $(u_n)_n\subset K_\infty$ is bounded then there is a $k_0$ such that $u_n=\sum\limits_{k=k_0}^\infty \omega_{n,k}(\pi)^k$ where $\pi$ is the uniformizer of the place of $\mathcal{O}_\infty$ for example $\pi=\frac{1}{T}$ and $\omega_{n,k}\in \mathbb{F}_q$, so each $(\omega_{n,k})_n$ are subsequence of $\mathbb{F}_q$ which is finite so for any cluster point $v_0$ of $\omega_{n,k_0}$ there are infinitely many sub-sequences with general terms of the form $u_{n_0}=\sum\limits_{k=k_0}^\infty \omega_{n_0,k}(\pi)^k$ such that $\omega_{n_{0},k_0}=v_0$ now if we take $(u_{n_0,k})_{n_0}$ we get that the $k_0$ coefficient of each element of the sequence is constant and if we apply the same construction we did for the $k_0$ coefficient of $(u_{n,k})_n$ to the $k_0+1$ coefficient of $(u_{n_0,k})_n$ we get  subsequence of $(u_{n,k})_n$ where the $k_0$ and $k_0+1$ coefficient of each element of the subsequence are constant by doing the same reasoning we can construct subsequence of $(u_{n,k})_n$ whose coefficients stabilize one after another hence that sequence admits a convergent subsequence.
 \end{proof}
 \begin{cor}\label{cor:compact}
     The set $B=\{(R_1,...,R_r) \in K_\infty^r | \max\limits_{1\leq i\leq r}|R_i|=1 ,\forall i\in \{1,...,r\}\}$ is compact
@@ -286,7 +286,7 @@ For $r=2$, $\Omega^2$ is $\Omega$.
 \end{proof}
 
 \begin{pro}\label{pro:geq_1}
-    For $x\in K_\infty$ and $\omega \in \Omega^r_n$, we have $|x\cdot\omega|\geq|x|q^{-n}$. 
+    For $x\in K_\infty^r$ and $\omega \in \Omega^r_n$, we have $|x\cdot\omega|\geq|x|q^{-n}$. 
     
 \end{pro}
 \begin{proof}
@@ -303,7 +303,7 @@ For $r=2$, $\Omega^2$ is $\Omega$.
 \end{pro}
 \begin{proof}
     First, we obviously have that $\Omega^r_n=\{\omega\in \mathbb{C}_\infty^r| h(\omega)|\geq |\pi|^{n}\}$ otherwise $h(\omega)=0$ and by Proposition \ref{pro:attains_bound} there is an $(l_i)_{1 \leq i \leq r}\in K_\infty^r$ such that $|\omega||h(\omega)|=l_1\omega_1+...+l_r\omega_r$
-     \newline so $\Omega^r_n=\{\omega\in \mathbb{\mathbb{P}}^{r-1}(\mathbb{C}_\infty)| \frac{1}{|\omega|}|l^\omega_1\omega_1+...+l^\omega_r\omega_r|\geq |\pi|^{n}\}$ since the $l_H$ are unimodular, its coefficient are element of $\mathcal{O}_{K_\infty}$ hence $l_H$ can be viewed as an element of $\mathcal{O}_{K_\infty}^r$ so the set \newline $\mathcal{H}=\{l_H \text{ unimodular that defines a hyperplane H}\}$ is finite in $\mathcal{O}_{K_\infty}^r/\pi^{n+1}\mathcal{O}_{K_\infty}^r$ since $K_\infty=F_q((T))$, hence there exists a finite set of representative $l_{H_1},...,l_{H_m}$ such that for all $l_H \in \mathcal{H}$ there exists an $0\leq i\leq m_n$ such that $l_H=ul_{H_{i,n}}+\pi^{n+1}l_{H'}$ ($u\in \mathcal{O}_{K_\infty}^*$) and in particular $\frac{1}{|\omega|}|l_H(\omega)|\geq \pi ^n$ is equivalent to $\frac{1}{|\omega|}|l_{H_{i,n}}(\omega)|\geq \pi ^n$ since $\frac{1}{|\omega|}|\pi^{n+1}l_{H'}(\omega)|< |\pi|^n$
+     \newline so $\Omega^r_n=\{\omega\in \mathbb{\mathbb{P}}^{r-1}(\mathbb{C}_\infty)| \frac{1}{|\omega|}|l^\omega_1\omega_1+...+l^\omega_r\omega_r|\geq |\pi|^{n}\}$ since the $l_H$ are unimodular, its coefficients are elements of $\mathcal{O}_{K_\infty}$ hence $l_H$ can be viewed as an element of $\mathcal{O}_{K_\infty}^r$ so the set \newline $\mathcal{H}=\{l_H \text{ unimodular that defines a hyperplane H}\}$ is finite in $\mathcal{O}_{K_\infty}^r/\pi^{n+1}\mathcal{O}_{K_\infty}^r$ since $K_\infty=F_q((T))$, hence there exists a finite set of representative $l_{H_1},...,l_{H_m}$ such that for all $l_H \in \mathcal{H}$ there exists a $0\leq i\leq m_n$ such that $l_H=ul_{H_{i,n}}+\pi^{n+1}l_{H'}$ ($u\in \mathcal{O}_{K_\infty}^*$) and in particular $\frac{1}{|\omega|}|l_H(\omega)|\geq \pi ^n$ is equivalent to $\frac{1}{|\omega|}|l_{H_{i,n}}(\omega)|\geq \pi ^n$ since $\frac{1}{|\omega|}|\pi^{n+1}l_{H'}(\omega)|< |\pi|^n$
     \newline hence $\Omega^r_n=\{\omega\in \mathbb{\mathbb{P}}^{r-1}(\mathbb{C}_\infty)| \frac{1}{|\omega|}|l_{H_{i,n}}(\omega)|\geq |\pi|^{n}\} \, \forall i\in\{1,...,m_n\}\}$ and
     %since $h(\omega)$ is attainsed (Proposition \ref{pro:geq_1}) we can take the representative such that $1\geq l_{H,i}(\omega)=|\pi|^n$,
     $1\geq \frac{1}{|\omega|}|l_{H_{i,n}}(\omega)|$,

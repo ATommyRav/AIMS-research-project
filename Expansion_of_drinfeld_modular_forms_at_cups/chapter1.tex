@@ -21,20 +21,20 @@
 
 \tommy{I'll try to get suggestions from AI for the grammar and the phrasing As for AIMS policy, i think it should be fine as long as I don't copy the output directly into the file and use my own explanations and ideas.}
 
-In the 1800s, the studies of elliptic function and theta function revealed the importance of some function with a specific transformation under some discrete groups of matrix. In the 1840s, Eisenstein with the introduction of Eisenstein series gave the first concrete example of such function which are now known as modular forms.
+In the 1800s, the studies of elliptic functions and theta functions revealed the importance of some function with a specific transformation under some discrete groups of matrices. In the 1840s, Eisenstein with the introduction of Eisenstein series gave the first concrete example of such functions, which are now known as modular forms.
 
-Classical modular forms are holomorphic and holomorphic at "cusps" function defined over the upper-half complex plane $\mathbb{H}$, having the particular symmetric property such as for every element $\gamma=\begin{pmatrix}
+Classical modular forms are function holomorphic on upper half-plane and holomorphic at "cusps", and some subgroup $\Gamma$ of $SL(2,\mathbb{Z})$, they satisfy the particular symmetric property $f\left( \begin{pmatrix}
         a & b\\ c & d
-    \end{pmatrix}$ of some subgroup $\Gamma$ of $SL(2,\mathbb{Z})$, they satisfy $f\left( \begin{pmatrix}
+    \end{pmatrix}\cdot z  \right)= (cz +d)^kf(z)$, for every element $\gamma=\begin{pmatrix}
         a & b\\ c & d
-    \end{pmatrix}\cdot z  \right)= (cz +d)^kf(z)$ where the action $\gamma\cdot z$ is defined as $\begin{pmatrix}
+    \end{pmatrix}\in \Gamma$, where the action $\gamma\cdot z$ is defined as $\begin{pmatrix}
         a & b\\ c & d
-    \end{pmatrix}\cdot z= \dfrac{az+b}{cz+d}$, this is called the Möbius transformation. As these holomorphic function are pseudo-invariant by the Möbius action, they enjoy the property of being $\mathbb{Z}$-periodic thus allowing them to have Fourier expansion in the analytic parameter $e^{i2\pi z}$, one of the importance of these expansion reside in the fact that their coefficient encode arithmetic information about elliptic curve which is what the modularity Theorem states. The theory of modular forms have been generalized over different global field and local field, while some analogous properties and definition are immediate, in certain setting the definition of holomorphy especially at cusps can be more delicate. 
+    \end{pmatrix}\cdot z= \dfrac{az+b}{cz+d}$ and is called the Möbius transformation. As these holomorphic functions are pseudo-invariant by the Möbius action, they enjoy the property of being $\mathbb{Z}$-periodic thus allowing them to have a Fourier expansion in the analytic parameter $e^{i2\pi z}$, one of the important features of these expansion reside in the fact that their coefficients encode arithmetic information about elliptic curves, which is what the modularity Theorem states. The theory of modular forms has been generalized over different global fields and local fields, while some analogous properties and definition are immediate, in certain setting the definition of holomorphy especially at cusps can be more delicate. 
 
 
 %The theory of modular forms plays a central role in modern Number Theory and Arithmetic geometry as the high degree of symmetry of these forms provides arithmetic information necessary for the study of elliptic curve and acts as a bridge between Number theory, Geometry and Harmonic analysis. 
 
-Introduced by Vladimir Drinfeld in 1974 to prove the Langlands conjectures for $GL_2$ over Global function fields, Drinfeld modules serves as the function field analogous to elliptic curves. On the other hand, the foundational theory of rank 2 Drinfeld modular forms, analogous to classical modular forms defined over the Drinfeld upper half-plane, was established by the work of Goss and Gekeler in \cite{Gekeler1986} and \cite{Gekeler1988}. Some of this foundational work includes cusp expansion in parameter $t$ which leads to a better understanding of properties such as the distribution of their zeros and their vanishing order at cusps \cite{GEKELER2012127}. Later , F.Breuer , D.Basson  \cite{Basson2024} and R.Pink developed the theory of higher rank Drinfeld modular forms where they generalised the expansion at cusps on the Drinfeld Period domain using $u$-expansion (called $t$-expansion in Gekeler's work) and defined holomorphy at cusps as having a non-negative vanishing order in those expansion.
+Introduced by Vladimir Drinfeld in 1974 to prove the Langlands conjectures for $GL_2$ over global function fields, Drinfeld modules serves as the function field analogous to elliptic curves. On the other hand, the foundational theory of rank 2 Drinfeld modular forms, analogous to classical modular forms defined over the Drinfeld upper half-plane, was established by the work of Goss and Gekeler in \cite{Gekeler1986} and \cite{Gekeler1988}. Some of this foundational work includes cusp expansions in parameter $t$ which leads to a better understanding of properties such as the distribution of their zeros and their vanishing order at cusps \cite{GEKELER2012127}. Later , F. Breuer , D. Basson and R. Pink \cite{Basson2024} developed the theory of higher rank Drinfeld modular forms where they generalised the expansion at cusps on the Drinfeld Period domain using $u$-expansion (called $t$-expansion in Gekeler's work) and defined holomorphy at cusps as having a non-negative vanishing order in those expansions.
 
 The main new results of this project are the zero locations for certain partial Eisenstein series associated with congruence subgroups which are not covered by previous works. However, before discussing that result, we provide an introduction to the theory of Drinfeld modular forms and their expansion at cusps, while relating them to Drinfeld modules.
 
@@ -97,7 +97,7 @@ Before elaborating on what Drinfeld modular forms are and their properties, we n
 \end{rem}
 
 \begin{exa}
-    For some prime power $q$, the fraction field $\mathbb{F}_q(T)$ of the ring of polynomial in $T$ over the field $\mathbb{F}_q$ is the rational function field that we will consider.
+    For some prime power $q$, the fraction field $\mathbb{F}_q(T)$ of the ring of polynomials in $T$ over the field $\mathbb{F}_q$ is the rational function field that we will consider.
 \end{exa}
 
 \begin{defn}
@@ -148,7 +148,7 @@ Before elaborating on what Drinfeld modular forms are and their properties, we n
 \end{defn}
 
 \begin{rem}
-    Valuation rings are naturally endowed with discrete valuation $\nu_\frak{p}$
+    Valuation rings are naturally endowed with a discrete valuation $\nu_\frak{p}$
     such that $\nu_\frak{p}(x)=n$ where $n$ is the unique $n$ such that $x=a\pi^n$ where $a\in \mathcal{O}_\frak{p}^*$.
 \end{rem}
 
@@ -216,12 +216,12 @@ Before elaborating on what Drinfeld modular forms are and their properties, we n
     Let $f(X)$ be formal series over some field $\mathbb{F}$, if $f(0)=0$ and $f'(0)\neq 0 $  then there exists a formal series $g(X)\in \mathbb{F}[[X]]$ such that $g(f(X))=f(g(X))=X$ (i.e., $g$ is the inverse of $f$.
 \end{pro}
 \begin{proof}
-since $f(0)=0\neq f'(0)$, we have :
+Since $f(0)=0\neq f'(0)$, we have :
 $f(X)=\sum\limits_{n\geq1} a_nX^n$ (we can assume without loss of generality that $a_1=1$)
 Now let us construct the inverse $g(X)$ such that $f(g(X))=X$,
-\newline Set $g(X)=\sum\limits_{n\geq1} b_nX^n$, will construct the $b_i$ such that :
+\newline Set $g(X)=\sum\limits_{n\geq1} b_nX^n$,we  will construct the $b_i$ such that :
 $$f(g(X))= g(X) + a_2g(X)^2+...+a_ng(X)^n+...=X$$  
-In the above equation, we can see that the only term which contributes to the coefficient of  $X$(on the right side of the equation) is the first $g(X)$ since $X^2|(g(X))^n \,\forall n\geq2$. So we can determine $b_1$, now the term that contribute to the coefficient of $X^n$ are at most the first $n-i$ coefficient of the $(g(X))^{i}$ which only depend on $b_1,...,b_{n-i} $,  so we get $P(b_1,...,b_n)=0 X^n=0$ where $P$ is a finite degree polynomial which is also a polynomial of degree $1$ in $b_n$ (since $b_n$ appear only on the coefficient we get from $g(X)$ and not in the coefficient we get from the $g(X)^{n-i}$ with $i\neq 0$ because only the $n-i$ term from $(g(X))^i$ can contribute the coefficient of a power of $X^n$ ) so we can compute $b_n$ by knowing $b_1,...,b_{n-1}$, other words $b_n=Q(b_1,...,b_{n-1})$ where $Q\in K[X_1,...,X_{n-1}]$ hence we can compute all the coefficient $b_i$ recursively thus the construction of the inverse $g$ such that $f(g(X))=X$ 
+In the above equation, we can see that the only terms which contributes to the coefficients of  $X$(on the right side of the equation) is the first $g(X)$ since $X^2|(g(X))^n \,\forall n\geq2$. So we can determine $b_1$, now the term that contribute to the coefficient of $X^n$ are at most the first $n-i$ coefficients of the $(g(X))^{i}$ which only depend on $b_1,...,b_{n-i} $,  so we get $P(b_1,...,b_n)=0 X^n=0$ where $P$ is a finite degree polynomial which is also a polynomial of degree $1$ in $b_n$ (since $b_n$ appear only on the coefficient we get from $g(X)$ and not in the coefficient we get from the $g(X)^{n-i}$ with $i\neq 0$ because only the $n-i$ term from $(g(X))^i$ can contribute the coefficient of a power of $X^n$ ) so we can compute $b_n$ by knowing $b_1,...,b_{n-1}$,in other words $b_n=Q(b_1,...,b_{n-1})$ where $Q\in K[X_1,...,X_{n-1}]$ hence we can compute all the coefficients $b_i$ recursively thus the construction of the inverse $g$ such that $f(g(X))=X$ 
 we have $f'(g(X))g'(X)=(f(g(X)))'=1$ so $g'(0)\neq 0$ and since $b_0=0$, from the above proof, there is a $g^{-1}(X)$ such that $g(g^{1}(X))=X$ then $g(f(X))=g(f(g(g^{-1}(X))))=g(g^{-1}(X))=X$ hence $f(g(X)=g(f(X))=X$.  
 \end{proof}
 \begin{rem}\label{rem:Fq_sum_q^i}

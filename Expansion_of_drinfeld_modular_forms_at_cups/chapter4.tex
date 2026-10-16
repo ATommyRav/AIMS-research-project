@@ -19,7 +19,7 @@
     from the equality $e_{\tilde\pi A}(z)=e_C(z)$ we get 
 
     $\frac{e_C(z)}{z}=\prod\limits_{0\neq a\in A}\left( 1-\frac{z}{\tilde\pi a} \right)=\prod\limits_{\text{a monic}}\prod\limits_{s\in\mathbb{F}_q^*}\left( 1- \frac{z}{s\tilde\pi a}\right)=\prod\limits_{\text{a monic}}\left(1-\frac{z^{q-1}}{(\tilde\pi a)^{q-1}}\right)$,
-    so from the coefficient of $z^{q-1}$ on both side , we get the equality
+    so from the coefficient of $z^{q-1}$ on both sides , we get the equality
             $\frac{1}{T^q-T}=-\sum\limits_{\text{a monic}}\frac{1}{\tilde\pi ^{q-1}a^{q-1}}$, so $\tilde\pi^{q-1}=-\left(T^q-T\right)\sum\limits_{\text{a monic}}\frac{1}{a^{q-1}}$
 
             Hence $\tilde\pi^{q-1}=-\left(T^q-T\right)\sum\limits_{\substack{0\neq a \in A\\\text{$a$ monic}}}\frac{1}{a^{q-1}}$
@@ -29,7 +29,7 @@
     With the notation from above, we have :
     \begin{enumerate}[label=(\roman*)]
     \item  $e_A(X)=\tilde\pi^{-1}e_C(\tilde\pi zX)$
-    \item the $i$-th coefficient of $e_A$ is $\frac{\pi^{q^i-1}}{D_i}$
+    \item the $i$-th coefficient of $e_A$ is $\frac{\tilde\pi^{q^i-1}}{D_i}$
     \item $|\frac{\tilde\pi^{q^i-1}}{D_i}|=\begin{cases}
         1 \text{ if $i\in \{0,1\}$} \\
         c<1 \text{ for some $c$}
@@ -37,7 +37,7 @@
     \end{enumerate}
 \end{pro}
 \begin{proof}
-    For (i), We know that $e_C(\pi X)=e_{\tilde\pi A}(\tilde\pi X)=\tilde\pi e_A(X)$
+    For (i), We know that $e_C(\tilde\pi X)=e_{\tilde\pi A}(\tilde\pi X)=\tilde\pi e_A(X)$
     \newline For (ii) Since the $q^i$-th coefficient of $e_C$ is $\frac{1}{D_i}$ hence from (i) we get that the coefficient of $\frac{\tilde\pi^{q^i-1}}{D_i}$
     \newline For (iii) the case $i=0$ is evident so for $i>0$ from Proposition \ref{pro:pi} we get that $|\tilde\pi^{q^i-1}|=q^{q\frac{q^i-1}{q-1}}$ and $|D_i|=|\prod\limits_{j=1}^i[T^{q^j}-T]^{q^{i-j}}|=q^{iq^i}$,
     hence $|\frac{\tilde\pi^{q^i-1}}{D_i}|=q^{q\frac{q^i-1}{q-1}-iq^i}=q^{\frac{q^{i+1}-q-iq^{i+1}+iq^i}{q-1}}=q^{\frac{(1-i)q^{i+1}-q+iq^i}{q-1}}$ thus this value is strictly less than  one for $i$ greater than $1$ and equal to 1 otherwise. 
@@ -290,7 +290,7 @@ $\tilde{\pi}^{-k}E_k(z)=E_k(L)-\sum\limits_{\substack{\textbf{ a monic }\\deg(a)
 \section{t-expansion of rank-$2$ partial Eisenstein series for the principal congruence subgroup}
 \begin{defn}
     Let $k$ be a positive integer and $u=(\frac{u_1}{N},\frac{u_2}{N})\in \frak{n}^{-1}A^2 - A^2$, the rank-$2$ partial Eisenstein series $E_u^{(k)}$ of weight $k$ for the congruence subgroup $\Gamma(\frak{n})$ is defined by \newline
-    $E_u^{(k)}(z)=\sum\limits_{\substack{(a_1,a_2)\in K^2 \\ (a_1,a_2)\equiv u \mod A}}\frac{1}{(a_1z+a_2)^k}$, these series are modular for $\Gamma(\frak{n})$.
+    $E_u^{(k)}(z)=\sum\limits_{\substack{(a_1,a_2)\in K^2 \\ (a_1,a_2)\equiv u \mod A}}\frac{1}{(a_1z+a_2)^k}$, these series are modular forms for $\Gamma(\frak{n})$ \cite{GEKELER2012127}.
 \end{defn}
 
 \begin{pro}
@@ -378,19 +378,22 @@ with multiplicity) in $\mathcal{F}_{\delta-d_1+i}$ and no other zeros in $\mathc
 \end{thm}
 
 \section{Expansion at other cusps}
-For proper subgroup $\Gamma$ of $\operatorname{GL}(2,A)$, in particular, for the principal congruence subgroup,  we can have more than one cusp on the modular curve defined by $\Gamma$ therefore it is natural for us to define expansion at other cusps 
+For proper subgroup $\Gamma$ of $\operatorname{GL}(2,A)$, in particular, for the principal congruence subgroup,  we can have more than one cusp on the modular curve defined by $\Gamma$, it is therefore natural for us to define expansion at other cusps 
 
 
-Expansion at other cusps is defined using the slash operator, 
-An intuitive way to see the slash operator is as an operator that sends the cusp $c$ to infinity, hence to study the behaviour of $f$ near $c$ we can study the behaviour of $(f|\gamma(k))$ near infinity in particular its expansion at infinity.
+Expansion at other cusps is defined using the slash operator. 
+An intuitive way to see the slash operator is as an operator that sends the cusp $c$ to infinity. Hence, to study the behaviour of $f$ near $c$ we can study the behaviour of $(f|_k\gamma)$ near infinity in particular its expansion at infinity.
 
 The expansion of a holomorphic function at a cusp $c$ is defined as the expansion of $g=(f|_k\gamma)$ at infinity where $c=\gamma\cdot\infty$.
-For cusp $c$ just as for $\infty$ we want a local parameter that is invariant under the translation of $\Gamma_0(\frak{n})$. In other words, we want the matrix of the form $\begin{pmatrix}1 & b \\ 0 & 1 \end{pmatrix}$ in $\text{stab}\gamma^{-1}\Gamma_0(\frak{n})\gamma(\infty)$ and $b$ runs through some maximal fractional ideal $\frak{b}$ and we build our uniformizer as $t_{\frak{b}}(z)=\frac{1}{e_\frak{b}(z)}$ and if $\frak{b}=N^{-1}(P)=\frac{P}{N}A$ we have $t_\frak{b}(z)=\left(\frac{P}{N}\right)^{-1}t_A(\frac{N}{P}z)=\left( \frac{P}{N} \right)^{-1}\tilde\pi^{-1}t(\frac{N}{p}z)$. Therefore, we can apply the same expansion method we have seen before.   
+For cusp $c$, just as for $\infty$, we want a local parameter that is invariant under the translation of $\Gamma_0(\frak{n})$. In other words, we want the matrix of the form $\begin{pmatrix}1 & b \\ 0 & 1 \end{pmatrix}$ in $\text{stab}\gamma^{-1}\Gamma_0(\frak{n})\gamma(\infty)$ and $b$ runs through some maximal fractional ideal $\frak{b}$ and we build our uniformizer as $t_{\frak{b}}(z)=\frac{1}{e_\frak{b}(z)}$ and if $\frak{b}=N^{-1}(P)=\frac{P}{N}A$ we have $t_\frak{b}(z)=\left(\frac{P}{N}\right)^{-1}t_A(\frac{N}{P}z)=\left( \frac{P}{N} \right)^{-1}\tilde\pi^{-1}t(\frac{N}{p}\tilde\pi z)$. Therefore, we can apply the same expansion method we have seen before.   
 
+\begin{rem}
+    By applying the slash operator $|_k\gamma$ where $\gamma\cdot z=\frac{1}{z}$ we can locate the zeros of $E_u^{(k)}$ outside the fundamental domain. 
+\end{rem}
 
 \section{Results on zero locations for non-principal congruence subgroups}
 
-Similarly to the congruence subgroup $\Gamma(\frak{n})$, where $\frak{n}=(N)$, we would like to construct partial eisenstein series modular for $\Gamma'=\{\gamma\in \operatorname{GL}(2,A)\mid \gamma\equiv \begin{pmatrix}a&0\\0&d\end{pmatrix} \left(\mod\frak{n}\right) \text{ and }a,d\in \mathbb{F}_q^*\}$.  
+Similarly to the congruence subgroup $\Gamma(\frak{n})$, where $\frak{n}=(N)$, we would like to construct partial Eisenstein series modular for $\Gamma'=\{\gamma\in \operatorname{GL}(2,A)\mid \gamma\equiv \begin{pmatrix}a&0\\0&d\end{pmatrix} \left(\mod\frak{n}\right) \text{ and }a,d\in \mathbb{F}_q^*\}$.  
 
 A natural candidate is $S^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)=\sum\limits_{s \in \mathbb{F}_q^*} E^{(k)}_{\left(s\frac{u_1}{N},\frac{u_2}{N}\right)}(z)$
 
@@ -421,7 +424,7 @@ and since $k=q^h-1$, we have
 
 $E^{(k)}_{\left(s\frac{u_1}{N},\frac{u_2}{N}\right)}(\gamma\cdot z)=(cz+d)^k\sum\limits_{\substack{(b_1'',b_2'')\in A^2 }}\frac{1}{((b''_1+d_*^{-1}a_*s\frac{u_1}{N})z+(b_2''+\frac{u_2}{N}))^k}=(cz+d)^kE^{(k)}_{\left(d_*^{-1}a_*s\frac{u_1}{N},\frac{u_2}{N}\right)}(z)$
 
-therefore for $\Gamma$ the Möbius transformation or more precisely slash operator permutes for $s\in \mathbb{F}_q^*$ the $E^{(k)}_{\left(s\frac{u_1}{N},\frac{u_2}{N}\right)}$ hence the sum
+therefore for $\Gamma$, the Möbius transformation or more precisely, slash operator permutes for $s\in \mathbb{F}_q^*$ the $E^{(k)}_{\left(s\frac{u_1}{N},\frac{u_2}{N}\right)}$ hence the sum
 
 $S^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}=\sum\limits_{s \in \mathbb{F}_q^*} E^{(k)}_{\left(s\frac{u_1}{N},\frac{u_2}{N}\right)}$ is invariant by the slash operator for any matrix in $\Gamma'$ thus $S^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}$ is modular for $\Gamma'$.
 \begin{comment}
@@ -429,13 +432,13 @@ $E^{(k)}_{\left(s\frac{u_1}{N},\frac{u_2}{N}\right)}(\gamma\cdot z)=(cz+d)^k\sum
 \end{comment}
 \end{proof}
 
-For $q=2$, or $u_1=0$ or $u_2=0$ these become normal partial Eisenstein series already handled by Gekeler's Theorem
+For $q=2$, or $u_1=0$ or $u_2=0$ this becomes an ordinary partial Eisenstein series already handled by Gekeler's Theorem
 
 For this kind of series, we can assume that $|u_1|,|u_2|<|N|$ (Remark \ref{rem:finite_paetial})
 
 We can easily see that $S^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)=\sum\limits_{s \in \mathbb{F}_q^*} \sum\limits_{a \in A}G_k(t_A((\frac{u_2}{N}+(s\frac{u_1}{N}+a)z))$
 
-Gekeler Theorem for the location of zero cannot be applied directly to this kind of modular form for the congruence subgroup defined above, but the method he used can be taking inspiration from to state and prove a Theorem analogous to his for the location of zeros of the partial Eisenstein series defined above for the group $\Gamma$.
+Gekeler's theorem for the location of zeros cannot be applied directly to this kind of modular form for the congruence subgroup defined above, but his method can serve as inspiration to state and prove a Theorem analogous to his for the location of zeros of the partial Eisenstein series defined above for the group $\Gamma$.
 
 
 \begin{thm}\label{thm:zeros}
@@ -454,7 +457,7 @@ Before proving the above theorem, we have to prove the following  lemma and prop
 \begin{lem}\label{lem:calculation}
     With the notation from \ref{thm:zeros},
     define $G_a\left(e_A\left( \frac{u_1}{N}z \right)\right)=\sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z+az))$, if we set $Y=e_A\left( \frac{u_1}{N}z \right)$, then we have $G_a(Y)=-\frac{\left( \sum\limits_{i=0}^{h-1}\beta_i  \left( e_{A}\left(\frac{u_2}{N}\right)+e_{A}(az) \right)^{q^h(q-2)+q^i}-\sum\limits_{i=0}^{h-1}\beta_i Y^{q^{h}(q-2)+q^i} \right)}{\left( e_{A}\left(\frac{u_2}{N}\right)+e_{A}(az) \right)^{q^h(q-1)}-Y^{q^h(q-1)}}$
-    where $\beta_i$ are the $q^i$-th coefficient of $\log_A$  
+    where $\beta_i$ is the $q^i$-th coefficient of $\log_A$  
 \end{lem}
 \begin{proof}
     \allowdisplaybreaks
@@ -462,7 +465,7 @@ First, from Proposition \ref{pro:Gk_coefficient}, we have \begin{align*}
     \sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z+az))&=\sum\limits_{s \in \mathbb{F}_q^*}\sum\limits_{i=0}^{h-1}\beta_i\left( t\left(\frac{u_2}{N}+s\frac{u_1}{N}z +az\right) \right)^{q^h-q^i} \\
     \sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z+az))&=\sum\limits_{s \in \mathbb{F}_q^*}\sum\limits_{i=0}^{h-1}\beta_i\left( \frac{1}{e_{A}\left(\frac{u_2}{N}\right)+se_{A}\left(\frac{u_1}{N}z\right)+e_{A}(az)} \right)^{q^h-q^i} \\
 \end{align*}
-where $\beta_i$ are the $q^i$-th coefficient of $\log_A$  %and from  equation \eqref{pro:log_A1} we have $\beta_i=(-1)^i\frac{\tilde\pi^{q^i-1}}{L_i} $ and $\nu_\infty(\beta_i)=0$
+where $\beta_i$ is the $q^i$-th coefficient of $\log_A$  %and from  equation \eqref{pro:log_A1} we have $\beta_i=(-1)^i\frac{\tilde\pi^{q^i-1}}{L_i} $ and $\nu_\infty(\beta_i)=0$
 \newline
 now let us set $g_a(z)=e_{A}\left(\frac{u_2}{N}\right)+e_{A}(az)$
 \newline
@@ -767,7 +770,7 @@ $m=\frac{\nu_\infty\left(\beta_{i+1}\right)-\nu_\infty\left( \beta_{i} \right)}{
 
 so
 $$m=0$$
-(all the valuation except the first one are on a straight line)
+(all the valuations except the first one are lie on a straight line)
 
 therefore the convex hull exists only if $m_0\leq m$ which is equivalent to $-\nu_\infty(e_A(\frac{u_2}{N}))\leq 0$,
 
@@ -811,7 +814,7 @@ Therefore, for the region $\mathcal{F}_x$ which has zero associated with the slo
 
 For the number of zero, for the associated $d_2-\delta$ and $0$ slope of the zeros  we just have to use Newton's polygon Theorem \ref{pro:polygon} :
 
-Applying the Theorem to $\mathcal{N}_0(Y)$ we get the number of zeros associated with the slope $d_2-\delta$ is $E_0=q^h(q-2)+1$ and from   equation \eqref{eq:pol1} we have $G_0(Y)$ has $q-1$ pole with multiplicities $q^h-1$ each but from  equation \eqref{eq:poli2}  we get that $G_0=\frac{1}{\prod\limits_{\substack{s\in \mathbb{F}_q^*}}\left(g_0(z)+sY \right)^{q^h}}\mathcal{N}_0(Y)$ the denominator of the fraction part has $q^h$ multiplicity of pole for each $q-1$ distinct pole hence $\mathcal{N}_0$ has exactly $(q-1)q^h-(q-1)(q^h-1)=q-1$ common roots counted with multiplicity with $\prod\limits_{\substack{s\in \mathbb{F}_q^*}}\left(g_0(z)+sY \right)^{q^h}$ hence $G_0(Y)$ has exactly $q^h(q-2)+1-(q-1)=q^h(q-2)-q+2$ zeros of norm $q^{d_2-\delta}$, Now for the existence of these zeros in fundamental domain, if we consider $Q(X)=\frac{\mathcal{N}_0\left(e_A\left(\frac{u_2}{N}\right)X\right)}{\beta_0e_A\left(\frac{u_2}{N}\right)^{q^h(q-2)+1}}=1-X^{{q^h(q-2)+1}}+\sum\limits_{i=1}^{h-1}\frac{\beta_i}{\beta_0}e_A\left( \frac{u_2}{N}\right)^{q^i-1}(1-X^{q^h(q-2)+q^i}) $, and since $|e_A\left(\frac{u_2}{N}\right)|<1$ modulo the maximal ideal $\frak{m_{\mathbb{C_\infty}}}=\{\omega\in\mathcal{O}_{\mathbb{C}_\infty}| |\omega|<1\}$ (i.e., in $\mathcal{O}_{\mathbb{C}_\infty}/\frak{m_{\mathbb{C}_\infty}}$), we get $\bar Q(X)=1-X^{{q^h(q-2)+1}}$ so $\bar Q(X)$ has ${q^h(q-2)+1}$ root in a residue field $\mathbb{F}$ such that $\mathbb{F}_q\subset\mathbb{F}\subset \bar{\mathbb{F}}_q$, thus by Proposition \ref{pro:hensel} (Hensel's Lemma), they lift to distinct roots with the respective distinct residue, hence the $q^h(q-2)-q+2$ roots of $G_0(Y)$ are not $K_\infty$ rational and of the form $\mu +\mu_0$ where $|\mu_0|<|\mu|=1$ and $\mu\notin K_\infty$ hence these root of $\mathcal{N}_0(Y)$ are of the form $e_A\left(\frac{u_2}{N}\right)(\mu +\mu_0)=\frac{u_2}{N}\mu+o(\frac{u_2}{N}\mu)$ their norm are $q^{d_2-\delta}$ so if $y=\frac{u_2}{N}\mu+o(\frac{u_2}{N}\mu)$ is such a root and $y=e_A\left(\frac{u_1}{N}z\right)$, as $|\frac{u_1}{N}z|=|\frac{u_2}{N}|$, we get $y=\frac{u_1}{N}z+o\left(\frac{u_2}{N}\right)$ then $\frac{u_2\mu-u_1z}{N}=o(\frac{u_2}{N})$ hence we must have $|z|=|z|_i$ otherwise, since $|z|=|\frac{u_2}{u_1}|$, by proposition \ref{pro:imaginary} we would get $|\frac{u_2\mu-u_1z}{N}|=|\frac{u_2}{N}\mu|>o(\frac{u_2}{N})$. Therefore, for any of these roots $y$ such that $e_A\left(\frac{u_1}{N}z\right)=y$, we have $z\in \mathcal{F}_{d_2-d_1}$, also $z$ exists by surjectivity of $e_A$ (proposition \ref{pro:surjective}), thus the number of zeros of $G_0\left(e_A\left(\frac{u_1}{N}z\right) \right)$ on $\mathcal{F}_{d_2-d_1}$ is a multiple of $q^h(q-2)-q+2$.
+Applying the Theorem to $\mathcal{N}_0(Y)$ we get the number of zeros associated with the slope $d_2-\delta$ is $E_0=q^h(q-2)+1$ and from   equation \eqref{eq:pol1} we have $G_0(Y)$ has $q-1$ pole with multiplicities $q^h-1$ each but from  equation \eqref{eq:poli2}  we get that $G_0=\frac{1}{\prod\limits_{\substack{s\in \mathbb{F}_q^*}}\left(g_0(z)+sY \right)^{q^h}}\mathcal{N}_0(Y)$ the denominator of the fraction part has $q^h$ multiplicity of pole for each $q-1$ distinct pole hence $\mathcal{N}_0$ has exactly $(q-1)q^h-(q-1)(q^h-1)=q-1$ common roots counted with multiplicity with $\prod\limits_{\substack{s\in \mathbb{F}_q^*}}\left(g_0(z)+sY \right)^{q^h}$ hence $G_0(Y)$ has exactly $q^h(q-2)+1-(q-1)=q^h(q-2)-q+2$ zeros of norm $q^{d_2-\delta}$, Now for the existence of these zeros in the fundamental domain, if we consider $Q(X)=\frac{\mathcal{N}_0\left(e_A\left(\frac{u_2}{N}\right)X\right)}{\beta_0e_A\left(\frac{u_2}{N}\right)^{q^h(q-2)+1}}=1-X^{{q^h(q-2)+1}}+\sum\limits_{i=1}^{h-1}\frac{\beta_i}{\beta_0}e_A\left( \frac{u_2}{N}\right)^{q^i-1}(1-X^{q^h(q-2)+q^i}) $, and since $|e_A\left(\frac{u_2}{N}\right)|<1$ modulo the maximal ideal $\frak{m_{\mathbb{C_\infty}}}=\{\omega\in\mathcal{O}_{\mathbb{C}_\infty}| |\omega|<1\}$ (i.e., in $\mathcal{O}_{\mathbb{C}_\infty}/\frak{m_{\mathbb{C}_\infty}}$), we get $\bar Q(X)=1-X^{{q^h(q-2)+1}}$ so $\bar Q(X)$ has ${q^h(q-2)+1}$ roots in a residue field $\mathbb{F}$ such that $\mathbb{F}_q\subset\mathbb{F}\subset \bar{\mathbb{F}}_q$, thus by Proposition \ref{pro:hensel} (Hensel's Lemma), they lift to distinct roots with distinct respective residues, hence the $q^h(q-2)-q+2$ roots of $G_0(Y)$ are not $K_\infty$ rational and of the form $\mu +\mu_0$ where $|\mu_0|<|\mu|=1$ and $\mu\notin K_\infty$ hence these roots of $\mathcal{N}_0(Y)$ are of the form $e_A\left(\frac{u_2}{N}\right)(\mu +\mu_0)=\frac{u_2}{N}\mu+o(\frac{u_2}{N}\mu)$ their norms are $q^{d_2-\delta}$ so if $y=\frac{u_2}{N}\mu+o(\frac{u_2}{N}\mu)$ is such a root and $y=e_A\left(\frac{u_1}{N}z\right)$, as $|\frac{u_1}{N}z|=|\frac{u_2}{N}|$, we get $y=\frac{u_1}{N}z+o\left(\frac{u_2}{N}\right)$ then $\frac{u_2\mu-u_1z}{N}=o(\frac{u_2}{N})$ hence we must have $|z|=|z|_i$ otherwise, since $|z|=|\frac{u_2}{u_1}|$, by Proposition \ref{pro:imaginary} we would get $|\frac{u_2\mu-u_1z}{N}|=|\frac{u_2}{N}\mu|>o(\frac{u_2}{N})$. Therefore, for any of these roots $y$ such that $e_A\left(\frac{u_1}{N}z\right)=y$, we have $z\in \mathcal{F}_{d_2-d_1}$, also $z$ exists by surjectivity of $e_A$ (Proposition \ref{pro:surjective}), thus the number of zeros of $G_0\left(e_A\left(\frac{u_1}{N}z\right) \right)$ on $\mathcal{F}_{d_2-d_1}$ is a multiple of $q^h(q-2)-q+2$.
 
 For the slope $0$, since $|e_A\left(\frac{u_2}{N} \right)|<1$, $\mathcal{N}_0(Y)$ has no common zeros of norm $1$ shared with the denominator so the number of zeros of $G_0(Y)$ in that case is the number of zeros of $\mathcal{N}_0(Y)$ of norm $1$ which is $q^{h-1}-1$ so if $y$ is such a root by Proposition \ref{pro:preimage} there is a $\omega\in \mathcal{F}$, in particular $|\omega|=|\omega|_i=1$ such that $y=e_A(\omega)=e_A\left(\frac{u_1}{N}\left(\frac{N}{u_1}\omega\right)\right)$
 and if we set $z=\frac{N}{u_1}\omega$ we have by Proposition \ref{pro:imaginary0}
@@ -849,7 +852,7 @@ Set $\frak{n}=(N)$, consider the the quotient group  ${\Gamma(\frak{n}) \setminu
 \begin{proof}
     
 
-from \cite[3.1 definition]{Gekeler1986}, the slash operator is associative as it defines a right operation which makes the series defined above invariant for $\Gamma_0(\frak{n})$ as it is already invariant for $\Gamma(\frak{n})$,
+From \cite[3.1 definition]{Gekeler1986}, the slash operator is associative as it defines a right operation which makes the series defined above invariant for $\Gamma_0(\frak{n})$ as it is already invariant for $\Gamma(\frak{n})$,
 \newline
 furthermore for $\gamma=\begin{pmatrix}
     a & b \\ c & d
@@ -862,7 +865,7 @@ since $\gamma$ is invertible $\begin{cases}
 $\sum\limits_{\substack{(\alpha_1,\alpha_2)\in (N^{-1}A)^2 \\ (\alpha_1,\alpha_2)\equiv u \mod A}}j(\gamma,z)^{-k}\frac{1}{(\alpha_1 (\gamma \cdot z)+\alpha_2)^k}=\sum\limits_{(x,y)\in A^2}\frac{N^k}{((au_1 +cu_2+ xN)z+(bu_1+du_2+yN))^k}$ and since $c=0 \mod \frak{n}$ we have \newline 
 \begin{equation}\label{eq:lasts}\sum\limits_{\substack{(\alpha_1,\alpha_2)\in (N^{-1}A)^2 \\ (\alpha_1,\alpha_2)\equiv u \mod A}}j(\gamma,z)^{-k}\frac{1}{(\alpha_1 (\gamma \cdot z)+\alpha_2)^k}=\sum\limits_{(x,y)\in A^2}\frac{N^k}{((au_1 + xN)z+(bu_1+du_2+yN))^k}
 \end{equation}
-we know that $ d=\epsilon a^{-1} \mod (N)$ where $\epsilon \in \mathbb{F}_q^*$  and since $u_1$ invertible modulo $\frak{n}$, $y$ run through all $A$ and $b$ run through the set representative of class modulo $\frak{n}$, we have $bu_1+du_2+yN$ run through all of $A$,
+we know that $ d=\epsilon a^{-1} \mod (N)$ where $\epsilon \in \mathbb{F}_q^*$  and since $u_1$ is invertible modulo $\frak{n}$, $y$ runs through all $A$ and $b$ runs through a set representatives of class modulo $\frak{n}$, we have $bu_1+du_2+yN$ runs through all of $A$,
 
 hence $\sum\limits_{\gamma \in \Gamma(\frak{n}) \setminus \Gamma_0(\frak{n})}\sum\limits_{\substack{(\alpha_1,\alpha_2)\in (N^{-1}A)^2 \\ (\alpha_1,\alpha_2)\equiv u \mod A}}j(\gamma,z)^{-k}\frac{1}{(\alpha_1 (\gamma \cdot z)+\alpha_2)^k}=(q-1)\sum\limits_{\bar a\in (A/N)^*}\sum\limits_{a\in \bar a}\sum\limits_{y\in A}\frac{N^k}{(az+y)^k}$,
 thus, as we saw before $H^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)=-N^k\sum\limits_{\bar a\in (A/N)^*}\sum\limits_{a\in \bar a}G_{k,A}(t_A(az))$
@@ -877,7 +880,7 @@ thus, as we saw before $H^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)=-N
    From  equation \eqref{eq:lasts} $\sum\limits_{\substack{(\alpha_1,\alpha_2)\in (N^{-1}A)^2 \\ (\alpha_1,\alpha_2)\equiv u \mod A}}j(\gamma,z)^{-k}\frac{1}{(\alpha_1 (\gamma \cdot z)+\alpha_2)^k}=\sum\limits_{(x,y)\in A^2}\frac{N^k}{((au_1 + xN)z+(bu_1+du_2+yN))^k}$
     if we set $\gcd(u_1,N)=g_1$ and $u_1=u_1'g_1$ and $N=N'g_1$ we have \newline
     $\sum\limits_{\substack{(\alpha_1,\alpha_2)\in (N^{-1}A)^2 \\ (\alpha_1,\alpha_2)\equiv u \mod A}}j(\gamma,z)^{-k}\frac{1}{(\alpha_1 (\gamma \cdot z)+\alpha_2)^k}=\sum\limits_{(x,y)\in A^2}\frac{N^k}{((au_1 + xN)z+g_1(bu'_1+d\frac{u_2}{g_1}+yN'))^k}$
-    since $u'_1$ invertible modulo $(N')$, $y$ runs through all $A$ and $b$ runs through the set representatives of classes modulo $(N)$ thus through each representative of class modulo $(N')$ $[(N):(N')]$ times (as it is the size of the kernel of $A/N\to A/N'$) which is divisible by $q$, we have $bu_1+du_2+yN$ run through all of $d\frac{u_2}{N}+A$ so we get \newline  
+    since $u'_1$ invertible modulo $(N')$, $y$ runs through all $A$ and $b$ runs through a set representatives of classes modulo $(N)$, thus through each representative of a class modulo $(N')$ $[(N):(N')]$ times (as it is the size of the kernel of $A/N\to A/N'$) which is divisible by $q$, we have $bu_1+du_2+yN$ runs through all of $d\frac{u_2}{N}+A$ so we get \newline  
     $\sum\limits_{b\in A/N}\sum\limits_{(x,y)\in A^2}\frac{N^k}{((au_1 + xN)z+g_1(bu'_1+d\frac{u_2}{g_1}+yN'))^k}=[(N):(N')]\sum\limits_{(x,y)\in A^2}\frac{N^k}{((au_1 + xN)z+g_1(+d\frac{u_2}{g_1}+y))^k}=0$\newline
     thus $H^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)=0$.
 \end{proof}
