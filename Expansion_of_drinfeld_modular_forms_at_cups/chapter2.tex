@@ -100,7 +100,7 @@ In this section, we try to make the definition as simple and intuitive as possib
 \begin{defn}
 The supremum norm is defined as $||f||_{\sup}=\sup\limits_{x\in X}|f(x)|$.
 \end{defn}
-\begin{pro}\cite{BoschGunzerRemmert1984}\label{pro:maximum_modulus}
+\begin{pro}\cite[6.2.1 Proposition 4]{BoschGunzerRemmert1984}\label{pro:maximum_modulus}
     Let $A$ be an affinoid algebra, then maximum modulus principal holds for $||.||_{\sup}$ on $A$. An equivalent statement is that analytic function on the affinoid space $X = Sp(A)$ are bounded and must attains their bound. 
 \end{pro}
 \begin{comment}    
@@ -113,16 +113,16 @@ The supremum norm is defined as $||f||_{\sup}=\sup\limits_{x\in X}|f(x)|$.
 
 
 
-\begin{defn}
+\begin{defn}\cite{Tian2016Rigid}
     A subset $U \subset Sp(A)$ is called an affinoid subomain if there exists an injective morphism of affinoid $K$-space $i:S_p(A_U)\to Sp(A)$ such that $i(Sp(A_U))=U$ and for every morphism of affinoid $k$-spaces $f:Y\to X$ with $f(Y) \subset U$, there exists a unique $f': Y\to X'$ such that $i \circ f'=f$. 
 \end{defn}
-\begin{defn}
+\begin{defn}\cite{Tian2016Rigid}
 A rational affinoid of a space $X$ is a space $U$ such that there exist $f_1,...,f_n,g$ and $U=\{x\in X||f_i(x)|\leq |g(x)|\neq 0 ,\forall i \in\{1,...,n\}\}$.
 \end{defn}
 \begin{rem}
-    Rational affinoid are affinoid subdomain.
+    Rational affinoid are affinoid subdomain \cite[7.2 Proposition 4]{BoschGunzerRemmert1984} 
 \end{rem}
-\begin{defn}
+\begin{defn}\cite{Tian2016Rigid}
     An open subset $U\subset X$ is called admissible if there exists a covering $\cup_{i}U_i=U$ by affinoid subdomains such that for all morphism $\varphi:Y \to X$ of affinoid $K$-spaces, the covering $(\varphi^{-1}(U_i)_i)$ of $Y$ admit a refinement by finite affinoid subdomains . A family of admissible subset of $X$ is called admissible covering if $\cup_i U_i=U$ and for any morphisms of affinoid spaces $\varphi : Y\to X $ with $\varphi(Y) \subset U$ the covering $\varphi^{-1}(U_i)$ of $Y$ admits a refinement by finitely many affinoid subdomains.
 \end{defn}
 %\begin{pro}\label{pro:banach_tate}
@@ -272,20 +272,20 @@ For $r=2$, $\Omega^2$ is $\Omega$.
 \begin{defn}
     Let $s\in =\mathbb{P}^{r-1}(\mathbb{C}_\infty)$, $s$ is said to be a cusp if there is $\gamma\in \operatorname{GL}(r,A)$ such that $s=\gamma\cdot\infty$ equivalently $s\in \mathbb{P}^{r-1}(K)$.
 \end{defn}
-\begin{defn}
+\begin{defn}\cite{Basson2024}
     The norm on $\Omega^r$ is defined as For $\omega=(\omega_1,...,\omega_r)^{T}\in \Omega^r$, $|\omega|=\max\limits_{1\leq i\leq r}|\omega_i|$.
 \end{defn}
-\begin{defn}
+\begin{defn}\cite{Basson2024}
  For $\omega \in \Omega^r$, we define by $h(\omega)=\frac{1}{|\omega|}\inf\{|l_H(\omega)|:H \subset \mathbb{P}^{r-1}(\mathbb{C}) \text{ a $K_\infty$-rational Hyperplan}\}$ where $l_H$ is a unimodular linear form (i.e., $\max\limits_i|l_i|=1$) that defines $H$
 \end{defn}
-\begin{lem}\label{lem:|omega|_leq_q^n}
+\begin{lem}\label{lem:|omega|_leq_q^n}\cite{Basson2024}
    Let $\Omega^r_n=\{\omega\in \Omega^r| h(\omega)\geq |\pi|^{n}\}$ , then for all $\omega\in \Omega^r_n$ we have $1\leq|\omega|\leq q^n$
 \end{lem}
 \begin{proof}
     Since $\omega_r=1$ and $\omega\mapsto \omega_r $ is unimodular, we have $1\geq\frac{1}{|\omega|}\geq |\pi|^n$, hence $1\leq{|\omega|}\leq |\pi|^{-n}$
 \end{proof}
 
-\begin{pro}\label{pro:geq_1}
+\begin{pro}\label{pro:geq_1}\cite{Basson2024}
     For $x\in K_\infty^r$ and $\omega \in \Omega^r_n$, we have $|x\cdot\omega|\geq|x|q^{-n}$. 
     
 \end{pro}
@@ -296,35 +296,35 @@ For $r=2$, $\Omega^2$ is $\Omega$.
     there is an $(l_i)_{1 \leq i \leq r}\in K_\infty^r$ such that $h(\omega)=\frac{1}{|\omega|}|l_1\omega_1+...+l_r\omega_r|$.
 \end{pro}
 \begin{proof}
-    The function defined by $f :(l_1',...,l_r')\to \frac{1}{|\omega|}|l_1'\omega+...+l'_r\omega_r|$ is a continuous map from $K_\infty$ to $\mathbb{C}_\infty$ hence by \ref{cor:compact} attains its bound on the set of elements of $K_\infty$ whose norms are less than  or equal to $1$ thus there exist such $(l^\omega_i)_{1 \leq i \leq r}\in K_\infty^r$ such that $h(\omega)=\frac{1}{|\omega|}|l^\omega_1\omega_1+...+l^\omega_r\omega_r|$.
+    The function defined by $f :(l_1',...,l_r')\to \frac{1}{|\omega|}|l_1'\omega+...+l'_r\omega_r|$ is a continuous map from $K^r_\infty$ to $\mathbb{C}_\infty$ hence by \ref{cor:compact} attains its bound on the set of elements of $K_\infty$ whose norms are less than  or equal to $1$ thus there exist such $(l^\omega_i)_{1 \leq i \leq r}\in K_\infty^r$ such that $h(\omega)=\frac{1}{|\omega|}|l^\omega_1\omega_1+...+l^\omega_r\omega_r|$.
 \end{proof}
 \begin{pro}
-    The subset $\Omega^r_n=\{\omega\in \Omega^r| h(\omega)\geq |\pi|^{n}\}$ is affinoid subdomain in particular a rational affinoid of $\mathbb{C}_\infty$ and together form an admissible covering. 
+    The subset $\Omega^r_n=\{\omega\in \Omega^r| h(\omega)\geq |\pi|^{n}\}$ are affinoid subdomain in particular rational affinoid of $\mathbb{C}_\infty$ and together form an admissible covering. 
 \end{pro}
 \begin{proof}
-    First, we obviously have that $\Omega^r_n=\{\omega\in \mathbb{C}_\infty^r| h(\omega)|\geq |\pi|^{n}\}$ otherwise $h(\omega)=0$ and by Proposition \ref{pro:attains_bound} there is an $(l_i)_{1 \leq i \leq r}\in K_\infty^r$ such that $|\omega||h(\omega)|=l_1\omega_1+...+l_r\omega_r$
-     \newline so $\Omega^r_n=\{\omega\in \mathbb{\mathbb{P}}^{r-1}(\mathbb{C}_\infty)| \frac{1}{|\omega|}|l^\omega_1\omega_1+...+l^\omega_r\omega_r|\geq |\pi|^{n}\}$ since the $l_H$ are unimodular, its coefficients are elements of $\mathcal{O}_{K_\infty}$ hence $l_H$ can be viewed as an element of $\mathcal{O}_{K_\infty}^r$ so the set \newline $\mathcal{H}=\{l_H \text{ unimodular that defines a hyperplane H}\}$ is finite in $\mathcal{O}_{K_\infty}^r/\pi^{n+1}\mathcal{O}_{K_\infty}^r$ since $K_\infty=F_q((T))$, hence there exists a finite set of representative $l_{H_1},...,l_{H_m}$ such that for all $l_H \in \mathcal{H}$ there exists a $0\leq i\leq m_n$ such that $l_H=ul_{H_{i,n}}+\pi^{n+1}l_{H'}$ ($u\in \mathcal{O}_{K_\infty}^*$) and in particular $\frac{1}{|\omega|}|l_H(\omega)|\geq \pi ^n$ is equivalent to $\frac{1}{|\omega|}|l_{H_{i,n}}(\omega)|\geq \pi ^n$ since $\frac{1}{|\omega|}|\pi^{n+1}l_{H'}(\omega)|< |\pi|^n$
-    \newline hence $\Omega^r_n=\{\omega\in \mathbb{\mathbb{P}}^{r-1}(\mathbb{C}_\infty)| \frac{1}{|\omega|}|l_{H_{i,n}}(\omega)|\geq |\pi|^{n}\} \, \forall i\in\{1,...,m_n\}\}$ and
+    First, we obviously have that $\Omega^r_n=\{\omega\in \mathbb{C}_\infty^r| h(\omega)|\geq |\pi|^{n}\}$ otherwise $h(\omega)=0$ and by Proposition \ref{pro:attains_bound} there is an $(l_i)_{1 \leq i \leq r}\in K_\infty^r$ such that $|\omega||h(\omega)|=l_1\omega_1+...+l_r\omega_r$,
+     \newline so $\Omega^r_n=\{\omega\in \mathbb{\mathbb{P}}^{r-1}(\mathbb{C}_\infty)| \frac{1}{|\omega|}|l^\omega_1\omega_1+...+l^\omega_r\omega_r|\geq |\pi|^{n}\}$. Since the $l_H$ are unimodular, its coefficients are elements of $\mathcal{O}_{K_\infty}$, hence $l_H$ can be viewed as an element of $\mathcal{O}_{K_\infty}^r$, consequentely, the set \newline $\mathcal{H}=\{l_H \text{ unimodular that defines a hyperplane H}\}$ is finite in $\mathcal{O}_{K_\infty}^r/\pi^{n+1}\mathcal{O}_{K_\infty}^r$ (where $K_\infty=F_q((T))$), hence there exists a finite set of representative $l_{H_1},...,l_{H_m}$ such that for all $l_H \in \mathcal{H}$ there exists a $0\leq i\leq m_n$ such that $l_H=ul_{H_{i,n}}+\pi^{n+1}l_{H'}$ ($u\in \mathcal{O}_{K_\infty}^*$) and in particular $\frac{1}{|\omega|}|l_H(\omega)|\geq |\pi| ^n$ is equivalent to $\frac{1}{|\omega|}|l_{H_{i,n}}(\omega)|\geq |\pi| ^n$ since $\frac{1}{|\omega|}|\pi^{n+1}l_{H'}(\omega)|< |\pi|^n$.
+    \newline Thus, $\Omega^r_n=\{\omega\in \mathbb{\mathbb{P}}^{r-1}(\mathbb{C}_\infty)| \frac{1}{|\omega|}|l_{H_{i,n}}(\omega)|\geq |\pi|^{n}\} \, \forall i\in\{1,...,m_n\}\}$ and
     %since $h(\omega)$ is attainsed (Proposition \ref{pro:geq_1}) we can take the representative such that $1\geq l_{H,i}(\omega)=|\pi|^n$,
-    $1\geq \frac{1}{|\omega|}|l_{H_{i,n}}(\omega)|$,
+    $1\geq \frac{1}{|\omega|}|l_{H_{i,n}}(\omega)|$ and
     we have $\Omega^r_n\subset \{\omega\in \mathbb{\mathbb{P}}^{r-1}(\mathbb{C}_\infty)| |\pi|^{-n}\geq|\frac{l_{H_{i,n}}(\omega)|}{l_{H_{j,n}}(\omega)|} \, \forall i,j\in\{1,...,m_n\}\}$,
-    for the equality if we take $\omega$ in the set defined by the $\frac{l_{H_{i,n}}(\omega)}{l_{H_{j,n}}(\omega)}$ $(i,j\in\{1,...,m_n\})$ , if we take $|\omega|=|\omega_k|$ and we take $l_\omega(\omega)=\omega_k$ unimodular thus , there is an $l_{H,j}$ representative such that $l_\omega=ul_{H_{i,n}}+\pi^{n+1}l_{H'}$ wehre $u\in \mathcal{O}_K^*$ and $l_{H}'\in \mathcal{O}_K^*$and since $|l_\omega(\omega)|=|\omega|\geq |l_{H'}(\omega)|>|\pi^{n+1}l_{H'}(\omega)|$ , we have $|\omega|=|l_{H,j}(\omega)|$ hence for all $i\in \{1,...,m_n\}$ $\pi^{-n}\geq \frac{|\omega|}{|l_{H,i}(\omega)|}$ thus $\omega\in \Omega^r_n$ hence the equality     $\Omega^r_n= \{\omega\in \mathbb{\mathbb{P}}^{r-1}(\mathbb{C}_\infty)| |\pi|^{-n}\geq|\frac{l_{H_{i,n}}(\omega)|}{l_{H_{j,n}}(\omega)|} \, \forall i,j\in\{1,...,m_n\}\}$ and
+    for the equality if we take $\omega$ in the set defined by the $\frac{l_{H_{i,n}}(\omega)}{l_{H_{j,n}}(\omega)}$ $(i,j\in\{1,...,m_n\})$, and take $k$ such that $|\omega|=|\omega_k|$ and set $l_\omega(\omega):=\omega_k$ unimodular. Thus, there is an $l_{H,j}$ representative such that $l_\omega=ul_{H_{i,n}}+\pi^{n+1}l_{H'}$ where $u\in \mathcal{O}_K^*$ and $l_{H}'\in \mathcal{O}_K$ and since $|l_\omega(\omega)|=|\omega|\geq |l_{H'}(\omega)|>|\pi^{n+1}l_{H'}(\omega)|$, we have $|\omega|=|l_{H,j}(\omega)|$. Hence, for all $i\in \{1,...,m_n\}$, we have $\pi^{-n}\geq \frac{|\omega|}{|l_{H,i}(\omega)|}$, thus $\omega\in \Omega^r_n$ hence the equality $\Omega^r_n= \{\omega\in \mathbb{\mathbb{P}}^{r-1}(\mathbb{C}_\infty)| |\pi|^{-n}\geq|\frac{l_{H_{i,n}}(\omega)|}{l_{H_{j,n}}(\omega)|} \, \forall i,j\in\{1,...,m_n\}\}$ and
      each $\Omega_n^r$ is a rational subdomain of $\mathbb{\mathbb{P}}^{r-1}(\mathbb{C}_\infty)$. 
 
-    Now let $f:Y\to X\subset \mathbb{C}_\infty^r$ a morphism of affinoid space such that $f(Y)\subset \Omega^r$ and set \newline $S=\{l\in \mathcal{O}_{K_\infty}^r:\max\limits_i|l_i|=1\}$ as we have seen previously (Corollary \ref{cor:compact}) $S$ is compact.
-
-    Let $l\in S$ and define $g_l=l\circ f$ because $f(Y)\subset \Omega^r$, $g_l$ has no zero in $Y$ ,since $Y$ is an affinoid space $g_l$ is an analytic non vanishing regular function on $Y$, by Proposition \ref{pro:maximum_modulus} $g_l$ is bounded and attains its bound which means there exist  $M_{l},m_{l}$ such that for all $y\in Y$ ,$\infty >M_{l}\geq|g_{l}(y)|\geq m_{l}>0$ then there exists an $n(l)$ such that $\infty >|\pi|^{-n(l)}>M_{l}\geq|g_{l}(y)|\geq m_{l}>|\pi|^{n(l)}>0$
-    Now, if we set $U_l=\{l'\in S:l'=ul+\pi^{n(l)+1}x \text{ for some } u\in \mathcal{O}^*_\infty, x\in \mathcal{O}^r_\infty \}. $
-    These $U_l$ are open neighbourhoods of $l\in S$ if $l'\in U_l$ then $l'(f(y))=ul(f(y))+\pi^{n(l)+1}x(f(y))$.
-
+    Now, for the proof of the covering being admissible, let $f:Y\to X\subset \mathbb{C}_\infty^r$ a morphism of affinoid space such that $f(Y)\subset \Omega^r$ and set $S=\{l\in \mathcal{O}_{K_\infty}^r:\max\limits_i|l_i|=1\}$ as we have seen previously (Corollary \ref{cor:compact}), $S$ is compact.
+\newline
+    Let $l\in S$ and define $g_l=l\circ f$ because $f(Y)\subset \Omega^r$, $g_l$ has no zero in $Y$. Since $Y$ is an affinoid space and $g_l$ is an analytic non vanishing regular function on $Y$, by Proposition \ref{pro:maximum_modulus} $g_l$ is bounded and attains its bound; which means, there exist  $M_{l},m_{l}$ such that for all $y\in Y$ ,$\infty >M_{l}\geq|g_{l}(y)|\geq m_{l}>0$. Then, there exists an $n(l)$ such that $\infty >|\pi|^{-n(l)}>M_{l}\geq|g_{l}(y)|\geq m_{l}>|\pi|^{n(l)}>0$.
+    Now, if we set $U_l=\{l'\in S:l'=ul+\pi^{n(l)+1}x \text{ for some } u\in \mathcal{O}^*_\infty, x\in \mathcal{O}^r_\infty \}$, these $U_l$ are open neighbourhoods of $l\in S$ if $l'\in U_l$ then $l'(f(y))=ul(f(y))+\pi^{n(l)+1}x(f(y))$.
+\newline
     Since $f$ is a morphism , each $f_i$ is analytic thus $|f_i(y)|$ is bounded by Some $B$ and by taking $n(l)+1$ to be large enough such that $|\pi^{n(l)+1}|B<m_l$  , we have $|\pi^{n(l)+1}x(f(y))|< |\pi|^{n(l)+1}|f(y)|\leq|\pi|^{n(l)+1}B<m_l\leq| g_l(y)|= |l(f(y))|$, and 
     \begin{comment}
     Since $\frac{1}{|f(y)|}|x(f(y))|\leq 1$ ,
 
     we have $\frac{1}{|f(y)|}|\pi^{n(l)+1}x(f(y))|\leq \frac{1}{|f(y)|}|\pi|^{n(l)+1}<\frac{1}{|f(y)|}|\pi|^{n(l)}\leq\frac{1}{|f(y)|} |l(f(y))|$ 
     \end{comment}
-    by the ultrametric inequality, $|\pi|^{-n(l)} \geq |l'(f(y)|=|l(f(y))|\geq |\pi|^{n(l)}$ thus every $l'\in U_l$ has the same lower bound . the $U_l$ cover $S$ and $S$ is compact . Hence there are finitely many $l^{(1)},...,l^{(s)}$ such that $S=U_{l^{(1)}}\cup...\cup U_{l^{(s)}}$ .
-
+    by the ultrametric inequality, $|\pi|^{-n(l)} \geq |l'(f(y)|=|l(f(y))|\geq |\pi|^{n(l)}$ thus every $l'\in U_l$ has the same lower bound. 
+    \newline Since The $U_l$ cover $S$ and $S$ is compact, there are finitely many $l^{(1)},...,l^{(s)}$ such that $S=U_{l^{(1)}}\cup...\cup U_{l^{(s)}}$.
+\newline
     If we put $N=\max\limits_{j}n(l^{(j)})$ then every unimodular $l\in S$ satisfy $  |\pi|^{-N} \geq |l(f(y))|\geq |\pi|^{N}$ $\forall y \in Y$, hence for all $l^{(1)},l^{(2)}$ unimodular, we have $  |\pi|^{-2N} \geq \frac{|l^{(1)}(f(y))}{|l^{(2)}(f(y))}|\geq |\pi|^{2N}$ $\forall y \in Y$ and since $\Omega^r_{2N}=\{\omega\in \mathbb{\mathbb{P}}^{r-1}(\mathbb{C}_\infty)| |\pi|^{-2N}\geq|\frac{l_{H_{i,2N}}(\omega)|}{l_{H_{j,2N}}(\omega)|} \, \forall i\in\{1,...,m_N\}\}$, $f(Y)\subset \Omega^r_{2N}$ hence $f^{-1}(\Omega^r_{2N})$ cover $Y$ hence $(\Omega_n^r)_n$ is an admissible covering.  
  \begin{comment}
      

@@ -89,7 +89,7 @@ Through chapter 4, we introduce rank 2 partial Eisenstein series $E^{(k)}_{\left
 In the Drinfeld setting, we work over the function field $\mathbb{F}_q(T)$ (the analogue of $\mathbb{Q}$) for some prime power $q$, Consequently, a field of positive characteristic. It is necessary to develop analytic and algebraic theory analogous to $\mathbb{C}$ in order to define the Drinfeld upper half-plane (the analogue of $\mathbb{H})$ and perform computations on it.
 Before elaborating on what Drinfeld modular forms are and their properties, we need to review and construct some tools and structures necessary for their definition.
 
-\begin{defn}
+\begin{defn}\cite{Stichtenoth2009}
     Let $K$ be a field, a field $F/K$ is called an algebraic function field if there exist $x\in F$ transcendental over $K$ such that $F$ is a finite extension of $K(x)$. $F$ is said to be a rational function field if $F=K(x)$.
 \end{defn}
 \begin{rem}
@@ -100,7 +100,7 @@ Before elaborating on what Drinfeld modular forms are and their properties, we n
     For some prime power $q$, the fraction field $\mathbb{F}_q(T)$ of the ring of polynomials in $T$ over the field $\mathbb{F}_q$ is the rational function field that we will consider.
 \end{exa}
 
-\begin{defn}
+\begin{defn}\cite{Stichtenoth2009}
     A valuation ring $\mathcal{O}$ of a function field $F/K$ is a ring with the following properties :
 \begin{enumerate}[label=(\roman*)]
      
@@ -135,7 +135,7 @@ Before elaborating on what Drinfeld modular forms are and their properties, we n
 \begin{rem}
     For the maximal ideal $\frak{p}$ of a valuation ring $\mathcal{O}_\frak{p}$ we call $\pi \in \mathcal{O}_\frak{p}$ a uniformizer such that $(\pi)=\frak{p}$.  
 \end{rem}
-\begin{defn}
+\begin{defn}\cite{Stichtenoth2009}
     discrete valuation of $F/K$ is a map $\nu_\frak{p}:F\to \mathbb{Z} \cup \infty$ such that :
     \begin{enumerate}[label=(\roman*)]
          
@@ -169,7 +169,7 @@ Before elaborating on what Drinfeld modular forms are and their properties, we n
 \end{pro}
 \begin{proof}
     We have $f(X+Y)=f(X)+f(Y)$, so $f=\sum\limits_{i\geq 0}a_i(X+Y)^{k_i}=\sum\limits_{i\geq 0}a_i(X)^{k_i}+\sum\limits_{i\geq 0}a_i(Y)^{k_i}$ such that $a_i\neq 0$, from that, since only $(X+Y)^{k_i}$ can contribute to the monomial in $X,Y$ of degree $k_i$ on right side, we have the $(X+Y)^{k_i}=X^{k_i}+Y^{k_i}$ 
-    therefore $\binom{k_i}{j}\equiv 0$ for $j\notin\{ k_i,0\}$ therefore we have $k_i\equiv0\mod p$ hence $k_i=pr_1$. Hence, $(X+Y)^{pr_1}=(X^p+Y^p)^r_1$. By doing the same reasoning, we get $p^2r_2=k_i$ and by iterating this process, we finally get $p^m=k_i$.
+    therefore $\binom{k_i}{j}\equiv 0$ for $j\notin\{ k_i,0\}$ therefore we have $k_i\equiv0\mod p$ hence $k_i=pr_1$. Hence, $(X+Y)^{pr_1}=(X^p+Y^p)^r_1$. By doing the same reasoning, we get $r=pr_2$ thus $p^2r_2=k_i$ and by iterating this process, we finally get $p^m=k_i$.
     \newline
     Now since $f$ is $\mathbb{F}_q$ linear, we get $(\lambda X)^{p^m}=\lambda^{p^m}X^{p^m}$ for $\lambda \in \mathbb{F}_q$ so $\lambda$ is a root of $P=X^{p^m}-X$ so from finite field extension theory we get $\mathbb{F}_q=\mathbb{F}_{p^{n}}\subset \mathbb{F}_{p^m}$ and in particular $n|m$ this $k_i$ is of the form $p^{nt}=q^t$ proving the Proposition.    
 \end{proof}
