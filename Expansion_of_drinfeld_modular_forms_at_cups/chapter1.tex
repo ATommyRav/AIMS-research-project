@@ -29,7 +29,7 @@ Classical modular forms are holomorphic functions on the upper half-plane and ho
         a & b\\ c & d
     \end{pmatrix}\in \Gamma$, where the action $\gamma\cdot z$ is defined as $\begin{pmatrix}
         a & b\\ c & d
-    \end{pmatrix}\cdot z= \dfrac{az+b}{cz+d}$ and is called the Möbius transformation. As these holomorphic functions are pseudo-invariant by the Möbius action, they enjoy the property of being $\mathbb{Z}$-periodic thus allowing them to have a Fourier expansion in the analytic parameter $e^{i2\pi z}$, one of the important features of these expansions reside in the fact that their coefficients encode arithmetic information about elliptic curves, which is what the modularity theorem states. The theory of modular forms has been generalized over different global fields and local fields, while some analogous properties and definitions are immediate, in certain settings the definition of holomorphy especially at cusps can be more delicate. 
+    \end{pmatrix}\cdot z= \dfrac{az+b}{cz+d}$ and is called the Möbius transformation. As these holomorphic functions are pseudo-invariant by the Möbius action, they enjoy the property of being $\mathbb{Z}$-periodic thus allowing them to have a Fourier expansion in the analytic parameter $e^{i2\pi z}$, one of the important features of these expansions resides in the fact that their coefficients encode arithmetic information about elliptic curves, which is what the modularity theorem states. The theory of modular forms has been generalized over different global fields and local fields. While some analogous properties and definitions are immediate, in certain settings the definition of holomorphy especially at cusps can be more delicate. 
 
 
 %The theory of modular forms plays a central role in modern Number Theory and Arithmetic geometry as the high degree of symmetry of these forms provides arithmetic information necessary for the study of elliptic curve and acts as a bridge between Number theory, Geometry and Harmonic analysis. 
@@ -90,7 +90,7 @@ In the Drinfeld setting, we work over the function field $\mathbb{F}_q(T)$ (the 
 Before elaborating on what Drinfeld modular forms are and their properties, we need to review and construct some tools and structures necessary for their definition.
 
 \begin{defn}\cite{Stichtenoth2009}
-    Let $K$ be a field, a field $F/K$ is called an algebraic function field if there exist $x\in F$ transcendental over $K$ such that $F$ is a finite extension of $K(x)$. $F$ is said to be a rational function field if $F=K(x)$.
+    Let $K$ be a field, a field $F/K$ is called an algebraic function field if there exists $x\in F$ transcendental over $K$ such that $F$ is a finite extension of $K(x)$. $F$ is said to be a rational function field if $F=K(x)$.
 \end{defn}
 \begin{rem}
     In this thesis, we consider only rational function fields.
@@ -116,7 +116,7 @@ Before elaborating on what Drinfeld modular forms are and their properties, we n
 \end{pro}
 \begin{proof}
     We merly have to prove that $\mathcal{O}\setminus \mathcal{O}^*$ is closed under addition since it already has the multiplicative property of an ideal and every ideal is included in that set.
-    Let $x,y \in \mathcal{O}\setminus \mathcal{O}^*$ we have $\frac{x}{y}\in \mathcal{O}$ or $\frac{y}{x}\in \mathcal{O}$, suppose $\frac{y}{x}\in \mathcal{O}$ we have $x+y = x(1+\frac{y}{x})$ and since $x\in \mathcal{O}\setminus \mathcal{O}^{*}$ and $1+\frac{y}{x} \in \mathcal{O}$ we have $x+y \in \mathcal{O}\setminus \mathcal{O}^{*}$ thus $\frak{p}=\mathcal{O}\setminus\mathcal{O}^{*}$ is the maximal ideal.
+    Let $x,y \in \mathcal{O}\setminus \mathcal{O}^*$, we have $\frac{x}{y}\in \mathcal{O}$ or $\frac{y}{x}\in \mathcal{O}$, suppose $\frac{y}{x}\in \mathcal{O}$ we have $x+y = x(1+\frac{y}{x})$ and since $x\in \mathcal{O}\setminus \mathcal{O}^{*}$ and $1+\frac{y}{x} \in \mathcal{O}$ we have $x+y \in \mathcal{O}\setminus \mathcal{O}^{*}$ thus $\frak{p}=\mathcal{O}\setminus\mathcal{O}^{*}$ is the maximal ideal.
 \end{proof}
 \begin{rem}
     The maximal ideal of a valuation ring is called its place; we denote by $\mathcal{O}_{\frak{p}}$ the valuation ring associated with the place $\frak{p}$. If $F/K$ is an algebraic function field $\mathcal{O}_\frak{p}$ is called a discrete valuation ring.
@@ -243,7 +243,7 @@ we have $f'(g(X))g'(X)=(f(g(X)))'=1$ so $g'(0)\neq 0$ and since $b_0=0$, from th
 
 
 For (i), %first we can assume that $l<q-1$ since $l$ can be written as $(q-1)l'+l_0$ by euclidean division and we will get $s^{l}=s^{l_0}$ 
-Suppose $q-1 \nmid l$, then $l$ can be written as $(q-1)l'+l_0$ where $0<l_0<q-1$. Since $\mathbb{F}_q^*$ is a cyclic group, there is a generator $g\in \mathbb{F}_q^*$ such that for all $s\in \mathbb{F}_q^*$, there is a $i\in\mathbb{N}$ such that $s=g^i$ and we have $g^l=g^{(q-1)l'+l_0}=g^{l_0}\neq 1$ so $\sum\limits_{s\in \mathbb{F}_q^*}s^{l}=\sum\limits_{i=0}^{q-2}(g^{l})^i=\frac{1-g^{l(q-1)}}{1-g^l}=\frac{1-1}{1-g^l}=0$.\newline Now suppose $q-1|l$, we have $s^l=1$ for all $s\in \mathbb{F}_q^*$ and $\sum\limits_{i=0}^{q-2}1=1+...+1=-1$ ($q-1$ times the sum of $1$).
+Suppose $q-1 \nmid l$, then $l$ can be written as $(q-1)l'+l_0$ where $0<l_0<q-1$. Since $\mathbb{F}_q^*$ is a cyclic group, there is a generator $g\in \mathbb{F}_q^*$ such that for all $s\in \mathbb{F}_q^*$, there is an $i\in\mathbb{N}$ such that $s=g^i$ and we have $g^l=g^{(q-1)l'+l_0}=g^{l_0}\neq 1$ so $\sum\limits_{s\in \mathbb{F}_q^*}s^{l}=\sum\limits_{i=0}^{q-2}(g^{l})^i=\frac{1-g^{l(q-1)}}{1-g^l}=\frac{1-1}{1-g^l}=0$.\newline Now suppose $q-1|l$, we have $s^l=1$ for all $s\in \mathbb{F}_q^*$ and $\sum\limits_{i=0}^{q-2}1=1+...+1=-1$ ($q-1$ times the sum of $1$).
 
   For (ii) ,$\prod\limits_{\substack{c\in \mathbb{F}^*_q\\c\neq s}}\left( X-cY \right)=\frac{\prod\limits_{\substack{c\in \mathbb{F}_q}}\left( X-cY \right)}{X(X-sY)}$ but  we know that :\newline 
   $\prod\limits_{\substack{c\in \mathbb{F}_q}}\left( X-cY \right)=Y^q\prod\limits_{\substack{c\in \mathbb{F}_q}}\left( \frac{X}{Y}-c \right)=Y^q\left( \frac{X^q}{Y^q}-\frac{X}{Y}\right)=X^q-XY^{q-1}=X(X^{q-1}-Y^{q-1})$ 

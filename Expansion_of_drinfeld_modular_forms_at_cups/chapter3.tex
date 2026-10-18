@@ -157,12 +157,12 @@ Here $a$ represents the multiplication by $a$,$\begin{aligned}\Phi^\Lambda:A &\t
      
      Denote $P(x)=x\prod\limits_{0\neq\alpha\in a^{-1}\Lambda/\Lambda}\left(1-\frac{x}{e_\Lambda(\alpha)}\right)$
 
-     Since $a^{-1}\Lambda/\Lambda$ is an $\mathbb{F}_q$ vector space, in particular finite since it is a quotient of lattice, we have by Proposition 3.2.1  $P(x)$ is an $\mathbb{F}_q$-linear polynomial with only non-zero coefficient being the $q^i$-th coefficient and $P'(x)=1$, $aP(e_\Lambda(x)) $ and $e_\Lambda (ax)$ has the same set of zeros and both their derivative is one (no double roots), they have the same set of zero with multiplicity so they are the same .
+     Since $a^{-1}\Lambda/\Lambda$ is an $\mathbb{F}_q$ vector space, in particular finite since it is a quotient of lattice, we have by Proposition 3.2.1  $P(x)$ is an $\mathbb{F}_q$-linear polynomial with only non-zero coefficients being the $q^i$-th coefficient and $P'(x)=1$, $aP(e_\Lambda(x)) $ and $e_\Lambda (ax)$ has the same set of zeros and both of their derivative is one (no double roots), they have the same set of zeros with multiplicity so they are the same .
      and since we have the isomorphism $a^{-1}\Lambda/\Lambda\cong \bigoplus_{i=1}^{r}A/(a)$, we get $\deg\Phi_a(z)=q^{r\deg a}$.
      \end{proof}
 
 \begin{exa}
-    In the the proof of the Proposition \ref{pro:pi}, we show that $e_C$ is the exponential associated to the lattice $\tilde{\pi}A$ which means $e_C(z)=e_{\tilde{\pi}A}(z)$, where $\tilde\pi A $ is the kernel of $e_C$ the Drinfeld module associated to $e_{\tilde{\pi}A}(z)$ is called the Carlitz module $\rho$, defined by $\rho_T=T+\tau$.
+    In the the proof of the Proposition \ref{pro:pi}, we show that $e_C$ is the exponential associated to the lattice $\tilde{\pi}A$ which means $e_C(z)=e_{\tilde{\pi}A}(z)$, where $\tilde\pi A $ is the kernel of $e_C$. The Drinfeld module associated to $e_{\tilde{\pi}A}(z)$ is called the Carlitz module $\rho$, defined by $\rho_T=T+\tau$.
 \end{exa}
 
 \section{Goss polynomial}
@@ -201,7 +201,7 @@ by multiplying the equality by $\lambda_i^{k-n}$ and summing over all $\lambda_i
  \end{proof}
 
 We can generalize $S_k$ for power series, if we first suppose $\Lambda$ is finite of dimension $m$ over $\mathbb{F}_q$ take $e_\wedge(X-z)$ which has $\{z+\lambda | \lambda \in \land\}$ as set of zeros, we define $\tilde{f}(X)=(e(X^{-1}-z))X^{q^m}$ the inverse polynomial of $e_\wedge(X-z)$, with set of zero being $\{(z+\lambda)^{-1} | \lambda \in \land\}$
-So we define $S_{k,\Lambda}=\sum\limits_{\lambda \in \Lambda}\frac{1}{(z+\lambda)^k}$ and by newton’s identity $S_{k}=t\sum\limits_{\substack{i\\k-q^i\geq0}}a_iS_{k-q^i}$ (the proof is similar to \ref{pro:alpha_analytic})where $a_0=1$ and the $a_i$ are the $q^i$-th coefficients of $e_C$, and since the the sum $S_k$ converges for $n$ (over an infinite lattice)  we can take the limit and generalize the identity for an infinite lattice.
+So we define $S_{k,\Lambda}=\sum\limits_{\lambda \in \Lambda}\frac{1}{(z+\lambda)^k}$ and by newton’s identity $S_{k}=t\sum\limits_{\substack{i\\k-q^i\geq0}}a_iS_{k-q^i}$ (the proof is similar to \ref{pro:alpha_analytic})where $a_0=1$ and the $a_i$ are the $q^i$-th coefficients of $e_\Lambda$, and since the the sum $S_k$ converges for $n$ (over an infinite lattice)  we can take the limit and generalize the identity for an infinite lattice.
 
 
 
@@ -542,7 +542,7 @@ developing the expression on the left we can see that expression $z$ only have $
 \end{comment}
 
 \begin{rem}
-    from now on, will focus entirely on Drinfeld modular form rank 2 and weight $k\equiv 0 \pmod{q-1}$ and particularly on weight $q^h-1$ Eisenstein series as we have seen earlier that they are very important.
+    from now on, we will focus entirely on Drinfeld modular form rank 2 and weight $k\equiv 0 \pmod{q-1}$ and particularly on weight $q^h-1$ Eisenstein series as we have seen earlier that they are very important.
 \end{rem}
 \begin{comment}
     

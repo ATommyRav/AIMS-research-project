@@ -58,7 +58,7 @@ Let $K$ be a field endowed with a non-archimedean valuation $v$ and $f\in K[X]$ 
     \cite[Chapter 6, section 3  ]{Cassels_1986}
 \end{proof}
 \begin{pro}(Hensel's-lemma)\label{pro:hensel}
-    Let $(K,|.|)$ a complete valued field and $\mathcal{O}_K$ its corresponding valuation ring with maximal ideal $\frak{m}$ and let $k=\mathcal{O}_K/\frak{m}$. Let $f=a_0+a_1X+...+a_nX^n\in \mathcal{O}_K[X]$ such that $\max{|a_0|,...,|a_n|}=1$ then, if $f$ admit modulo $\frak{m}$ a factorization $f(X)=\bar{g}(X)\bar{h}(X) \mod \frak{m}$ into relatively prime polynomial $\bar g ,\bar h\in k[X]$ then $f$ admit a factorization $f(X)=g(X)h(X)$ into polynomials $g,h\in \mathcal{O}_K[X]$ such that $\deg(g)=\deg(\bar g)$ and $g(X)\equiv \bar g(X)$ and $g(X)\equiv \bar g(X) \mod \frak{m}$ and $h(X)\equiv\bar h(X) \mod \frak{m}$
+    Let $(K,|.|)$ be a complete valued field and $\mathcal{O}_K$ its corresponding valuation ring with maximal ideal $\frak{m}$ and let $k=\mathcal{O}_K/\frak{m}$. Let $f=a_0+a_1X+...+a_nX^n\in \mathcal{O}_K[X]$ such that $\max{|a_0|,...,|a_n|}=1$ then, if $f$ admits modulo $\frak{m}$ a factorization $f(X)=\bar{g}(X)\bar{h}(X) \mod \frak{m}$ into relatively prime polynomials $\bar g ,\bar h\in k[X]$ then $f$ admit a factorization $f(X)=g(X)h(X)$ into polynomials $g,h\in \mathcal{O}_K[X]$ such that $\deg(g)=\deg(\bar g)$ and $g(X)\equiv \bar g(X)$ and $g(X)\equiv \bar g(X) \mod \frak{m}$ and $h(X)\equiv\bar h(X) \mod \frak{m}$
 \end{pro}
 \begin{proof}
     \cite[4.6]{neukirch1999ant}
@@ -87,7 +87,7 @@ In this section, we try to make the definition as simple and intuitive as possib
     A $K$-algebra $A$ is called affinoid if there is a surjective morphism of $K$-algebras from a Tate algebra $T_n$ into $A$, in other words an affinoid is a quotient of a Tate algebra.
 \end{defn}
 \begin{rem}
-    Intuitively the elements of an affinoid algebra can be seeing as a prototype of "analytic/holomorphic function", we will define more precisely later what analyticity in rigid sense means.
+    Intuitively the elements of an affinoid algebra can be seen as a prototype of "analytic/holomorphic function", we will define more precisely later what analyticity in rigid sense means.
 \end{rem}
 \begin{defn}
     An affinoid space $X$ is the space of maximal ideals of an affinoid Algebra $A$ ($X=Sp_m(A)$).
@@ -101,7 +101,7 @@ In this section, we try to make the definition as simple and intuitive as possib
 The supremum norm is defined as $||f||_{\sup}=\sup\limits_{x\in X}|f(x)|$.
 \end{defn}
 \begin{pro}\cite[6.2.1 Proposition 4]{BoschGunzerRemmert1984}\label{pro:maximum_modulus}
-    Let $A$ be an affinoid algebra, then maximum modulus principal holds for $||.||_{\sup}$ on $A$. An equivalent statement is that analytic function on the affinoid space $X = Sp(A)$ are bounded and must attains their bound. 
+    Let $A$ be an affinoid algebra, then maximum modulus principle holds for $||.||_{\sup}$ on $A$. An equivalent statement is that analytic function on the affinoid space $X = Sp(A)$ are bounded and must attain their bound. 
 \end{pro}
 \begin{comment}    
 \begin{defn}
@@ -120,7 +120,7 @@ The supremum norm is defined as $||f||_{\sup}=\sup\limits_{x\in X}|f(x)|$.
 A rational affinoid of a space $X$ is a space $U$ such that there exist $f_1,...,f_n,g$ and $U=\{x\in X||f_i(x)|\leq |g(x)|\neq 0 ,\forall i \in\{1,...,n\}\}$.
 \end{defn}
 \begin{rem}
-    Rational affinoid are affinoid subdomain \cite[7.2 Proposition 4]{BoschGunzerRemmert1984} 
+    Rational affinoids are affinoid subdomains \cite[7.2 Proposition 4]{BoschGunzerRemmert1984} 
 \end{rem}
 \begin{defn}\cite{Tian2016Rigid}
     An open subset $U\subset X$ is called admissible if there exists a covering $\cup_{i}U_i=U$ by affinoid subdomains such that for all morphism $\varphi:Y \to X$ of affinoid $K$-spaces, the covering $(\varphi^{-1}(U_i)_i)$ of $Y$ admit a refinement by finite affinoid subdomains . A family of admissible subset of $X$ is called admissible covering if $\cup_i U_i=U$ and for any morphisms of affinoid spaces $\varphi : Y\to X $ with $\varphi(Y) \subset U$ the covering $\varphi^{-1}(U_i)$ of $Y$ admits a refinement by finitely many affinoid subdomains.
@@ -150,7 +150,7 @@ We can intuitively see and define the elements which are "regular away from infi
 Now we want to define something equivalent to $\mathbb{C}$ in function field setting to get a complete algebraically closed field, which means, we need to complete $K=\mathbb{F}_q(T)$ with respect to $|.|_\infty$ let that completion be $K_\infty$ which is $\mathbb{F}_q((\pi))=\{\sum\limits_{k=n}^{\infty}a_k\pi^k \mid a_k\in\mathbb{F}_q,n\in\mathbb{Z}\}$ the field of Laurent series in $\pi$ if $K=\mathbb{F}_q(T)$ (analogue of $\mathbb{R}$) and denote by $C_{\infty}$ the completion of an algebraic closure of $K_\infty$, ($C_{\infty}$ is the analogue of $\mathbb{C}$).
 Now the Drinfeld upper half-plane is defined as $\Omega=\mathbb{C}_\infty\setminus K_\infty$ and equivalently as $\Omega=\mathbb{P}^1(\mathbb{C}_\infty)\setminus \mathbb{P}^1(\mathbb{K}_\infty)$.
 \begin{rem}
-    From now we denote $|.|_\infty$ by $|.|$ ,our function field will be $K=\mathbb{F}_q(T)$.
+    From now on we denote $|.|_\infty$ by $|.|$ ,our function field will be $K=\mathbb{F}_q(T)$.
 \end{rem}
 \begin{rem}
     The norm $|.|$ on $K_\infty$ extend on $\mathbb{C}_\infty$ in a way such that for $z\in \mathbb{C}_\infty$ $|z|=|\frac{a_0}{a_n}|^{\frac{1}{n}}$ where $n$ and $a_0$ are respectively the degree and the constant term of the minimal polynomial of $z$ over $K_\infty$.
@@ -174,7 +174,7 @@ As we saw before we can evaluate functions at the place $\infty$ and we can have
     Let $(u_n)_{n\in \mathbb{N}}$ be a bounded sequence in $K_\infty$ then $(u_n)_{n\mathbb{}}$ has a convergent subsequence
 \end{pro}
 \begin{proof}
-    since $(u_n)_n\subset K_\infty$ is bounded then there is a $k_0$ such that $u_n=\sum\limits_{k=k_0}^\infty \omega_{n,k}(\pi)^k$ where $\pi$ is the uniformizer of the place of $\mathcal{O}_\infty$ for example $\pi=\frac{1}{T}$ and $\omega_{n,k}\in \mathbb{F}_q$, so each $(\omega_{n,k})_n$ are subsequence of $\mathbb{F}_q$ which is finite so for any cluster point $v_0$ of $\omega_{n,k_0}$ there are infinitely many sub-sequences with general terms of the form $u_{n_0}=\sum\limits_{k=k_0}^\infty \omega_{n_0,k}(\pi)^k$ such that $\omega_{n_{0},k_0}=v_0$ now if we take $(u_{n_0,k})_{n_0}$ we get that the $k_0$ coefficient of each element of the sequence is constant and if we apply the same construction we did for the $k_0$ coefficient of $(u_{n,k})_n$ to the $k_0+1$ coefficient of $(u_{n_0,k})_n$ we get  subsequence of $(u_{n,k})_n$ where the $k_0$ and $k_0+1$ coefficient of each element of the subsequence are constant by doing the same reasoning we can construct subsequence of $(u_{n,k})_n$ whose coefficients stabilize one after another hence that sequence admits a convergent subsequence.
+    since $(u_n)_n\subset K_\infty$ is bounded then there is a $k_0$ such that $u_n=\sum\limits_{k=k_0}^\infty \omega_{n,k}(\pi)^k$ where $\pi$ is the uniformizer of the place of $\mathcal{O}_\infty$ for example $\pi=\frac{1}{T}$ and $\omega_{n,k}\in \mathbb{F}_q$, so each $(\omega_{n,k})_n$ is a subsequence of $\mathbb{F}_q$ which is finite so for any cluster point $v_0$ of $\omega_{n,k_0}$ there are infinitely many sub-sequences with general terms of the form $u_{n_0}=\sum\limits_{k=k_0}^\infty \omega_{n_0,k}(\pi)^k$ such that $\omega_{n_{0},k_0}=v_0$ now if we take $(u_{n_0,k})_{n_0}$ we get that the $k_0$ coefficient of each element of the sequence is constant and if we apply the same construction we did for the $k_0$ coefficient of $(u_{n,k})_n$ to the $k_0+1$ coefficient of $(u_{n_0,k})_n$ we get  subsequence of $(u_{n,k})_n$ where the $k_0$ and $k_0+1$ coefficient of each element of the subsequence are constant by doing the same reasoning we can construct subsequence of $(u_{n,k})_n$ whose coefficients stabilize one after another hence that sequence admits a convergent subsequence.
 \end{proof}
 \begin{cor}\label{cor:compact}
     The set $B=\{(R_1,...,R_r) \in K_\infty^r | \max\limits_{1\leq i\leq r}|R_i|=1 ,\forall i\in \{1,...,r\}\}$ is compact
@@ -184,7 +184,7 @@ As we saw before we can evaluate functions at the place $\infty$ and we can have
     Since every sequence in $B_j$ are bounded, by Proposition \ref{pro:bounded_subconverge} admit a convergent subsequence whose limit is in $B_j$ as the norm of the $r$-th coordinate is constant, hence the compactness of the $B_j$ and since $B=\cup_{1\leq j\leq r}B_j$, $B$ is compact
 \end{proof}
 \begin{rem}\label{rem:compact}
-    \ref{cor:compact} also implies that bounded ball of $K_\infty$ are compact
+    \ref{cor:compact} also implies that bounded balls of $K_\infty$ are compact
 \end{rem}
 \begin{comment}
 
@@ -201,7 +201,7 @@ As we saw before we can evaluate functions at the place $\infty$ and we can have
 
 
 \begin{thm}\label{thm : norm1}
-    Let $\alpha\in \bar{\mathbb{F}}_q \subset \mathbb{\mathbb{C}_\infty}$ such that minimal polynomial of $\alpha$ over $\mathbb{F}_q$ as degree $n\in\mathbb{N}\setminus\{0,1\}$, then we have, for all $\beta_0,...,\beta_{n-1}$, $|\sum\limits_{j=0}^{n-1}\beta_j\alpha^j|=\max\limits_{j}(|\beta_j|)$
+    Let $\alpha\in \bar{\mathbb{F}}_q \subset \mathbb{\mathbb{C}_\infty}$ such that minimal polynomial of $\alpha$ over $\mathbb{F}_q$ has degree $n\in\mathbb{N}\setminus\{0,1\}$, then we have, for all $\beta_0,...,\beta_{n-1}$, $|\sum\limits_{j=0}^{n-1}\beta_j\alpha^j|=\max\limits_{j}(|\beta_j|)$
 \end{thm}
 \begin{proof}
     Let $\beta_0,...,\beta_{n-1} \in K_\infty $ such that  $\beta_i=\sum\limits_{k\geq k_0} b_{i,k}(\frac{1}{T})^{k}$, and at least one of the $b_{i,k_0}$ is non-zero in other words there is an $i_{k_0}$ such that $|\left( \frac{1}{T} \right)^{k_0}|=|\beta_{i_{k_0}}|\geq|\beta_{j}|$ for $0\leq j \leq n-1$
@@ -276,7 +276,7 @@ For $r=2$, $\Omega^2$ is $\Omega$.
     The norm on $\Omega^r$ is defined as For $\omega=(\omega_1,...,\omega_r)^{T}\in \Omega^r$, $|\omega|=\max\limits_{1\leq i\leq r}|\omega_i|$.
 \end{defn}
 \begin{defn}\cite{Basson2024}
- For $\omega \in \Omega^r$, we define by $h(\omega)=\frac{1}{|\omega|}\inf\{|l_H(\omega)|:H \subset \mathbb{P}^{r-1}(\mathbb{C}) \text{ a $K_\infty$-rational Hyperplan}\}$ where $l_H$ is a unimodular linear form (i.e., $\max\limits_i|l_i|=1$) that defines $H$
+ For $\omega \in \Omega^r$, we define by $h(\omega)=\frac{1}{|\omega|}\inf\{|l_H(\omega)|:H \subset \mathbb{P}^{r-1}(\mathbb{C}) \text{ a $K_\infty$-rational Hyperplane}\}$ where $l_H$ is a unimodular linear form (i.e., $\max\limits_i|l_i|=1$) that defines $H$
 \end{defn}
 \begin{lem}\label{lem:|omega|_leq_q^n}\cite{Basson2024}
    Let $\Omega^r_n=\{\omega\in \Omega^r| h(\omega)\geq |\pi|^{n}\}$ , then for all $\omega\in \Omega^r_n$ we have $1\leq|\omega|\leq q^n$
@@ -325,7 +325,7 @@ For $r=2$, $\Omega^2$ is $\Omega$.
     by the ultrametric inequality, $|\pi|^{-n(l)} \geq |l'(f(y)|=|l(f(y))|\geq |\pi|^{n(l)}$ thus every $l'\in U_l$ has the same lower bound. 
     \newline Since The $U_l$ cover $S$ and $S$ is compact, there are finitely many $l^{(1)},...,l^{(s)}$ such that $S=U_{l^{(1)}}\cup...\cup U_{l^{(s)}}$.
 \newline
-    If we put $N=\max\limits_{j}n(l^{(j)})$ then every unimodular $l\in S$ satisfy $  |\pi|^{-N} \geq |l(f(y))|\geq |\pi|^{N}$ $\forall y \in Y$, hence for all $l^{(1)},l^{(2)}$ unimodular, we have $  |\pi|^{-2N} \geq \frac{|l^{(1)}(f(y))}{|l^{(2)}(f(y))}|\geq |\pi|^{2N}$ $\forall y \in Y$ and since $\Omega^r_{2N}=\{\omega\in \mathbb{\mathbb{P}}^{r-1}(\mathbb{C}_\infty)| |\pi|^{-2N}\geq|\frac{l_{H_{i,2N}}(\omega)|}{l_{H_{j,2N}}(\omega)|} \, \forall i\in\{1,...,m_N\}\}$, $f(Y)\subset \Omega^r_{2N}$ hence $f^{-1}(\Omega^r_{2N})$ cover $Y$ hence $(\Omega_n^r)_n$ is an admissible covering.  
+    If we put $N=\max\limits_{j}n(l^{(j)})$ then every unimodular $l\in S$ satisfy $  |\pi|^{-N} \geq |l(f(y))|\geq |\pi|^{N}$ $\forall y \in Y$, hence for all $l^{(1)},l^{(2)}$ unimodular, we have $  |\pi|^{-2N} \geq \frac{|l^{(1)}(f(y))|}{|l^{(2)}(f(y))|}\geq |\pi|^{2N}$ $\forall y \in Y$ and since $\Omega^r_{2N}=\{\omega\in \mathbb{\mathbb{P}}^{r-1}(\mathbb{C}_\infty)| |\pi|^{-2N}\geq\frac{|l_{H_{i,2N}}(\omega)|}{|l_{H_{j,2N}}(\omega)|} \, ,\forall i\in\{1,...,m_N\}\}$, $f(Y)\subset \Omega^r_{2N}$ hence $f^{-1}(\Omega^r_{2N})$ cover $Y$ hence $(\Omega_n^r)_n$ is an admissible covering.  
  \begin{comment}
      
     Now
