@@ -82,7 +82,7 @@
     With the notation from above, we have :
     \begin{enumerate}[label=(\roman*)]
     \item $\log_A(X)=\tilde\pi^{-1}\log_C(\tilde\pi X)$
-    \item the $i$-th coefficient of $\log_A$ is $(-1)^i\frac{\pi^{q^i-1}}{L_i}$
+    \item the $i$-th coefficient of $\log_A$ is $(-1)^i\frac{\tilde\pi^{q^i-1}}{L_i}$
     \item $|\frac{\tilde\pi^{q^i-1}}{L_i}|=1$
     \end{enumerate}
 \end{pro}
@@ -94,7 +94,7 @@
     \end{align*}
     hence $\log_A(X)=\tilde\pi^{-1}\log_C(\tilde\pi X)$.\newline
     For (ii) since the coefficients of $\log_C$ are $(-1)^i\frac{1}{L_i}$ (ii) follows from (i).\newline
-    For (iii) the case for $i=0$ is evident so if $i>0$, we have $|L_i|=|\prod\limits_{j=1}^i(T^{q^j}-T)|=q^{\sum\limits_{j=1}^iq^j}=q^{q\frac{1-q^i}{1-q}}$ thus $|-\frac{\pi^{q^i-1}}{L_i}|=1$.
+    For (iii) the case for $i=0$ is evident so if $i>0$, we have $|L_i|=|\prod\limits_{j=1}^i(T^{q^j}-T)|=q^{\sum_{j=1}^iq^j}=q^{q\frac{1-q^i}{1-q}}$ thus $|-\frac{\tilde\pi^{q^i-1}}{L_i}|=1$.
 \end{proof}
 \section{t-expansion for the Eisenstein series associated to the full modular group}
 \begin{defn}\cite{Gekeler1986}
@@ -465,9 +465,9 @@ First, from Proposition \ref{pro:Gk_coefficient}, we have \begin{align*}
     \sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z+az))&=\sum\limits_{s \in \mathbb{F}_q^*}\sum\limits_{i=0}^{h-1}\beta_i\left( t\left(\frac{u_2}{N}+s\frac{u_1}{N}z +az\right) \right)^{q^h-q^i} \\
     \sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z+az))&=\sum\limits_{s \in \mathbb{F}_q^*}\sum\limits_{i=0}^{h-1}\beta_i\left( \frac{1}{e_{A}\left(\frac{u_2}{N}\right)+se_{A}\left(\frac{u_1}{N}z\right)+e_{A}(az)} \right)^{q^h-q^i} \\
 \end{align*}
-where $\beta_i$ is the $q^i$-th coefficient of $\log_A$  %and from  equation \eqref{pro:log_A1} we have $\beta_i=(-1)^i\frac{\tilde\pi^{q^i-1}}{L_i} $ and $\nu_\infty(\beta_i)=0$
+where $\beta_i$ is the $q^i$-th coefficient of $\log_A$.  %and from  equation \eqref{pro:log_A1} we have $\beta_i=(-1)^i\frac{\tilde\pi^{q^i-1}}{L_i} $ and $\nu_\infty(\beta_i)=0$
 \newline
-now let us set $g_a(z)=e_{A}\left(\frac{u_2}{N}\right)+e_{A}(az)$
+Set $g_a(z)=e_{A}\left(\frac{u_2}{N}\right)+e_{A}(az)$
 \newline
 %$k$ is of the form $q^h-1$ and $G_{k,L}\left(\frac{t_A(z)}{\tilde\pi}\right)=\tilde\pi^{-k}G_{k,A}\left( t_A(z)\right)$
 \begin{comment}
@@ -479,7 +479,7 @@ we have
 \begin{align*}
     \sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z +az)))&=\sum\limits_{s \in \mathbb{F}_q^*}\sum\limits_{i=0}^{h-1}\beta_i\left( \frac{1}{g_a(z)+se_{A}\left(\frac{u_1}{N}z\right)} \right)^{q^h-q^i} \\
 \end{align*}
-Now let us set $e_{A}(\frac{u_1}{N}z)=Y$, we have $G_a(Y)=\sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z+e_A(az)))$ then
+By setting $e_{A}(\frac{u_1}{N}z)=Y$, we have $G_a(Y)=\sum\limits_{s \in \mathbb{F}_q^*}G_{k,A}(t_{A}((\frac{u_2}{N}+s\frac{u_1}{N}z+e_A(az)))$ then
 \begin{equation}
 G_a(Y)=\sum\limits_{s \in \mathbb{F}_q^*}\sum\limits_{i=0}^{h-1}\beta_i\left( \frac{1}{g_a(z)+sY} \right)^{q^h-q^i}\label{eq:pol1}
 \end{equation}
@@ -492,12 +492,9 @@ we get :
         &=\frac{1}{\prod\limits_{\substack{s\in \mathbb{F}_q^*}}\left(g_a(z)+sY \right)^{q^h}}\sum\limits_{s \in \mathbb{F}_q^*}\sum\limits_{i=0}^{h-1}\beta_i\prod\limits_{\substack{c\in \mathbb{F}_q^*\\c\neq s}}\left(g_a(z)^{q^h}+cY^{q^h} \right) \left(g_a(z)^{q^i}+sY^{q^i} \right)\nonumber\\
         G_a(Y)&=\frac{1}{\prod\limits_{\substack{s\in \mathbb{F}_q^*}}\left(g_a(z)+sY \right)^{q^h}}\sum\limits_{s \in \mathbb{F}_q^*}\prod\limits_{\substack{c\in \mathbb{F}_q^*\\c\neq s}}\left(g_a(z)^{q^h}+cY^{q^h} \right)\sum\limits_{i=0}^{h-1}\beta_i \left(g_a(z)^{q^i}+sY^{q^i} \right)\nonumber
         \end{align}
-
-
-Now we set
-$$
-\mathcal{N}_a(Y)=\sum\limits_{s \in \mathbb{F}_q^*}\prod\limits_{\substack{c\in \mathbb{F}_q^*\\c\neq s}}\left(g_a(z)^{q^h}+cY^{q^h} \right)\sum\limits_{i=0}^{h-1}\beta_i \left(g_a(z)^{q^i}+sY^{q^i} \right)$$ 
-from Proposition \ref{pro:group}, we have $\prod\limits_{\substack{c\in \mathbb{F}_q^*\\c\neq s}}\left(g_a(z)^{q^h}+cY^{q^h} \right) =\sum\limits_{l=0}^{q-2}(-1)^ls^{l}g_a(z)^{q^h(q-2-l)}Y^{q^hl} $ , so
+Now, set
+$$ \mathcal{N}_a(Y)=\sum\limits_{s \in \mathbb{F}_q^*}\prod\limits_{\substack{c\in \mathbb{F}_q^*\\c\neq s}}\left(g_a(z)^{q^h}+cY^{q^h} \right)\sum\limits_{i=0}^{h-1}\beta_i \left(g_a(z)^{q^i}+sY^{q^i}\right) $$ 
+from Proposition \ref{pro:group}, we have $\prod\limits_{\substack{c\in \mathbb{F}_q^*\\c\neq s}}\left(g_a(z)^{q^h}+cY^{q^h} \right) =\sum\limits_{l=0}^{q-2}(-1)^ls^{l}g_a(z)^{q^h(q-2-l)}Y^{q^hl} $, so
 
 \begin{align*}
 \mathcal{N}_a(Y)&=\sum\limits_{s \in \mathbb{F}_q^*}\left( \sum\limits_{l=0}^{q-2}(-1)^ls^{l}g_a(z)^{q^h(q-2-l)}Y^{q^hl} \right)\sum\limits_{i=0}^{h-1}\beta_i \left(g_a(z)^{q^i}+sY^{q^i} \right)\\
@@ -585,7 +582,7 @@ and since $|a|>|\frac{u_1}{N}|$, from Proposition \ref{pro:e_inequalities} we ha
 
 %thus $\frac{|G_0\left(e_A\left( \frac{u_1}{N}z\right)\right)|}{|G_a\left(e_A\left( \frac{u_1}{N}z\right)\right)|}=\frac{|\beta_{h-1}|| e_{A}\left(\frac{u_1}{N}z\right)^{-q^{h}+q^{h-1}}|}{|\beta_{h-1}||e_{A}(az)^{-q^h+q^{h-1}}|}>1$
 
-and since these value are constant on $\mathcal{F}_x$,we have 
+and since these values are constant on $\mathcal{F}_x$,we have 
 $${||G_0\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x}>{||G_a\left(e_A\left( \frac{u_1}{N}z\right)\right)||_x}\text{ for $a\neq 0$ and for $|\frac{u_1}{N}z|> |\frac{u_2}{N}|$ and $|e_A(\frac{u_1}{N}z)|>1$ }.$$
 %if $\log_q(|e_A(\frac{u_1}{N}z)|)<0$
 In the case where $|\frac{u_1}{N}z|> |\frac{u_2}{N}|$ and $|e_A(\frac{u_1}{N}z)|<1$, since $|\frac{u_1}{N}z|> |\frac{u_2}{N}|$ we have $|e_A(\frac{u_2}{N})|<|e_A(\frac{u_1}{N}z)|$  so
@@ -702,7 +699,7 @@ if $n=0$,the n-th coefficient is $\sum\limits_{i=0}^{h-1}\beta_i  e_{A}\left(\fr
 \newline
 if $n=q^{h}(q-2)+q^i$ the n-th coefficient is $\beta_i$, we also denote $E_i=q^{h}(q-2)+q^i$. 
 
-So the slope are now :
+So the slopes are now :
 
 for the first slope $m_0=\frac{\nu_\infty(\beta_0)-\nu_\infty(c)}{E_0-0}$,
 %$\nu_\infty(e_{A}\left(\frac{u_2}{N}\right)^{q^h(q-2)})+\nu_\infty(\sum\limits_{i=0}^{h-1}\beta_i  e_{A}\left(\frac{u_2}{N}\right)^{q^i})={q^h(q-2)}\nu_\infty\left( e_{A}\left(\frac{u_2}{N}\right) \right)+\nu_\infty\left( e_{A}\left(\frac{u_2}{N}\right) \right)=(q^{h}(q-2)+1)\nu_\infty\left(e_{A}\left(\frac{u_2}{N}\right)\right)$
@@ -721,7 +718,7 @@ For the other slope, since $\nu_\infty(\beta_i)=0$ for all $i$, we have :
 $m=\frac{\nu_\infty\left(\beta_{i+1}\right)-\nu_\infty\left( \beta_{i} \right)}{E_{i+1}-E_{i}}=0$, so
 %=\frac{\frac{q\left( q^{i+1}-1 \right)}{q-1}- \frac{q\left( q^{i}-1 \right)}{q-1} }{(q^{i+1}+q^{h}(q-2))-(q^{i}+q^{h}(q-2))}=\frac{\frac{q}{q-1}\left( q^{i+1}-q^i \right)}{(q^{i+1}-q^{i})}=\frac{q}{q-1}$ 
 $$m=0$$
-(all the valuations except the first one are lie on a straight line)
+(all the valuations except the first one lie on a straight line)
 \newline
 therefore the convex hull exists only if $m_0\leq m$ which is equivalent to $-\nu_\infty(e_A(\frac{u_2}{N}))\leq 0$,
 \newline
@@ -760,7 +757,7 @@ Therefore, for the region $\mathcal{F}_x$ which has zero associated with the slo
 
 For the number of zero, for the associated $d_2-\delta$ and $0$ slope of the zeros  we just have to use Newton's polygon Theorem \ref{pro:polygon} :
 
-Applying the Theorem to $\mathcal{N}_0(Y)$ we get the number of zeros associated with the slope $d_2-\delta$ is $E_0=q^h(q-2)+1$ and from   equation \eqref{eq:pol1} we have $G_0(Y)$ has $q-1$ pole with multiplicities $q^h-1$ each but from  equation \eqref{eq:poli2}  we get that $G_0=\frac{1}{\prod\limits_{\substack{s\in \mathbb{F}_q^*}}\left(g_0(z)+sY \right)^{q^h}}\mathcal{N}_0(Y)$ the denominator of the fraction part has $q^h$ multiplicity of pole for each $q-1$ distinct pole hence $\mathcal{N}_0$ has exactly $(q-1)q^h-(q-1)(q^h-1)=q-1$ common roots counted with multiplicity with $\prod\limits_{\substack{s\in \mathbb{F}_q^*}}\left(g_0(z)+sY \right)^{q^h}$ hence $G_0(Y)$ has exactly $q^h(q-2)+1-(q-1)=q^h(q-2)-q+2$ zeros of norm $q^{d_2-\delta}$, Now for the existence of these zeros in the fundamental domain, if we consider $Q(X)=\frac{\mathcal{N}_0\left(e_A\left(\frac{u_2}{N}\right)X\right)}{\beta_0e_A\left(\frac{u_2}{N}\right)^{q^h(q-2)+1}}=1-X^{{q^h(q-2)+1}}+\sum\limits_{i=1}^{h-1}\frac{\beta_i}{\beta_0}e_A\left( \frac{u_2}{N}\right)^{q^i-1}(1-X^{q^h(q-2)+q^i}) $, and since $|e_A\left(\frac{u_2}{N}\right)|<1$ modulo the maximal ideal $\frak{m_{\mathbb{C_\infty}}}=\{\omega\in\mathcal{O}_{\mathbb{C}_\infty}| |\omega|<1\}$ (i.e., in $\mathcal{O}_{\mathbb{C}_\infty}/\frak{m_{\mathbb{C}_\infty}}$), we get $\bar Q(X)=1-X^{{q^h(q-2)+1}}$ so $\bar Q(X)$ has ${q^h(q-2)+1}$ roots in a residue field $\mathbb{F}$ such that $\mathbb{F}_q\subset\mathbb{F}\subset \bar{\mathbb{F}}_q$, thus by Proposition \ref{pro:hensel} (Hensel's Lemma), they lift to distinct roots with distinct respective residues, hence the $q^h(q-2)-q+2$ roots of $G_0(Y)$ are not $K_\infty$ rational and of the form $\mu +\mu_0$ where $|\mu_0|<|\mu|=1$ and $\mu\notin K_\infty$ hence these roots of $\mathcal{N}_0(Y)$ are of the form $e_A\left(\frac{u_2}{N}\right)(\mu +\mu_0)=\frac{u_2}{N}\mu+o(\frac{u_2}{N}\mu)$ their norms are $q^{d_2-\delta}$ so if $y=\frac{u_2}{N}\mu+o(\frac{u_2}{N}\mu)$ is such a root and $y=e_A\left(\frac{u_1}{N}z\right)$, as $|\frac{u_1}{N}z|=|\frac{u_2}{N}|$, we get $y=\frac{u_1}{N}z+o\left(\frac{u_2}{N}\right)$ then $\frac{u_2\mu-u_1z}{N}=o(\frac{u_2}{N})$ hence we must have $|z|=|z|_i$ otherwise, since $|z|=|\frac{u_2}{u_1}|$, by Proposition \ref{pro:imaginary} we would get $|\frac{u_2\mu-u_1z}{N}|=|\frac{u_2}{N}\mu|>o(\frac{u_2}{N})$. Therefore, for any of these roots $y$ such that $e_A\left(\frac{u_1}{N}z\right)=y$, we have $z\in \mathcal{F}_{d_2-d_1}$, also $z$ exists by surjectivity of $e_A$ (Proposition \ref{pro:surjective}), thus the number of zeros of $G_0\left(e_A\left(\frac{u_1}{N}z\right) \right)$ on $\mathcal{F}_{d_2-d_1}$ is a multiple of $q^h(q-2)-q+2$.
+Applying the Theorem to $\mathcal{N}_0(Y)$ we get the number of zeros associated with the slope $d_2-\delta$ is $E_0=q^h(q-2)+1$ and from   equation \eqref{eq:pol1} we have $G_0(Y)$ has $q-1$ pole with multiplicities $q^h-1$ each but from  equation \eqref{eq:poli2}  we get that $G_0=\frac{1}{\prod\limits_{\substack{s\in \mathbb{F}_q^*}}\left(g_0(z)+sY \right)^{q^h}}\mathcal{N}_0(Y)$ the denominator of the fraction part has $q^h$ multiplicity of pole for each $q-1$ distinct pole hence $\mathcal{N}_0$ has exactly $(q-1)q^h-(q-1)(q^h-1)=q-1$ common roots counted with multiplicity with $\prod\limits_{\substack{s\in \mathbb{F}_q^*}}\left(g_0(z)+sY \right)^{q^h}$ hence $G_0(Y)$ has exactly $q^h(q-2)+1-(q-1)=q^h(q-2)-q+2$ zeros of norm $q^{d_2-\delta}$, Now for the existence of these zeros in the fundamental domain, if we consider $Q(X)=\frac{\mathcal{N}_0\left(e_A\left(\frac{u_2}{N}\right)X\right)}{\beta_0e_A\left(\frac{u_2}{N}\right)^{q^h(q-2)+1}}=1-X^{{q^h(q-2)+1}}+\sum\limits_{i=1}^{h-1}\frac{\beta_i}{\beta_0}e_A\left( \frac{u_2}{N}\right)^{q^i-1}(1-X^{q^h(q-2)+q^i}) $, and since $|e_A\left(\frac{u_2}{N}\right)|<1$ modulo the maximal ideal $\frak{m_{\mathbb{C_\infty}}}=\{\omega\in\mathcal{O}_{\mathbb{C}_\infty}| |\omega|<1\}$ (i.e., in $\mathcal{O}_{\mathbb{C}_\infty}/\frak{m_{\mathbb{C}_\infty}}$), we get $\bar Q(X)=1-X^{{q^h(q-2)+1}}$ so $\bar Q(X)$ has ${q^h(q-2)+1}$ roots in a residue field $\mathbb{F}$ such that $\mathbb{F}_q\subsetneq\mathbb{F}\subset \bar{\mathbb{F}}_q$, and these roots are distinct as the only root of the formal derivative of $\bar Q$ is $0$, thus by Proposition \ref{pro:hensel} (Hensel's Lemma), they lift to distinct roots with distinct respective residues, hence the $q^h(q-2)-q+2$ roots of $G_0(Y)$ are not $K_\infty$ rational and of the form $\mu +\mu_0$ where $|\mu_0|<|\mu|=1$ and $\mu\notin K_\infty$ hence these roots of $\mathcal{N}_0(Y)$ are of the form $e_A\left(\frac{u_2}{N}\right)(\mu +\mu_0)=\frac{u_2}{N}\mu+o(\frac{u_2}{N}\mu)$ their norms are $q^{d_2-\delta}$ so if $y=\frac{u_2}{N}\mu+o(\frac{u_2}{N}\mu)$ is such a root and $y=e_A\left(\frac{u_1}{N}z\right)$, as $|\frac{u_1}{N}z|=|\frac{u_2}{N}|$, we get $y=\frac{u_1}{N}z+o\left(\frac{u_2}{N}\right)$ then $\frac{u_2\mu-u_1z}{N}=o(\frac{u_2}{N})$ hence we must have $|z|=|z|_i$ otherwise, since $|z|=|\frac{u_2}{u_1}|$, by Proposition \ref{pro:imaginary} we would get $|\frac{u_2\mu-u_1z}{N}|=|\frac{u_2}{N}\mu|>o(\frac{u_2}{N})$. Therefore, for any of these roots $y$ such that $e_A\left(\frac{u_1}{N}z\right)=y$, we have $z\in \mathcal{F}_{d_2-d_1}$, also $z$ exists by surjectivity of $e_A$ (Proposition \ref{pro:surjective}), thus the number of zeros of $G_0\left(e_A\left(\frac{u_1}{N}z\right) \right)$ on $\mathcal{F}_{d_2-d_1}$ is a multiple of $q^h(q-2)-q+2$.
 
 For the slope $0$, since $|e_A\left(\frac{u_2}{N} \right)|<1$, $\mathcal{N}_0(Y)$ has no common zeros of norm $1$ shared with the denominator so the number of zeros of $G_0(Y)$ in that case is the number of zeros of $\mathcal{N}_0(Y)$ of norm $1$ which is $q^{h-1}-1$ so if $y$ is such a root by Proposition \ref{pro:preimage} there is a $\omega\in \mathcal{F}$, in particular $|\omega|=|\omega|_i=1$ such that $y=e_A(\omega)=e_A\left(\frac{u_1}{N}\left(\frac{N}{u_1}\omega\right)\right)$
 and if we set $z=\frac{N}{u_1}\omega$ we have by Proposition \ref{pro:imaginary0}

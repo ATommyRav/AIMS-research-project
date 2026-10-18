@@ -1,5 +1,5 @@
 \chapter{Rigid analytic geometry}
-The core arguments for the result in Chaprter 4 rely on non-Archimedean analysis (subsection 2.1) and Drinfeld upper half-plane (subsection 2.2). The rest of the present section supplies only the minimal rigid-analytic language needed to define and understand the structure of the Drinfeld upper half-plane, Drinfeld Period domain and Drinfeld modular forms, and to make the later constructions coherent and to establish in chapter 3 that the coefficient of drinfeld modules are drinfeld modular forms. Some proofs and precise definition of the general theory are omitted and standard references are given instead.
+The core arguments for the result in Chaprter 4 rely on non-Archimedean analysis (subsection 2.1) and Drinfeld upper half-plane (subsection 2.2). The rest of the present section supplies only the minimal rigid-analytic language needed to define and understand the structure of the Drinfeld upper half-plane, Drinfeld Period domain and Drinfeld modular forms, and to make the later constructions coherent and to establish in chapter 3 that the coefficients of Drinfeld modules are Drinfeld modular forms. Some proofs and precise definition of the general theory are omitted and standard references are given instead.
 \section{Non-archimedean analysis}
 In this subsection, we build a metric and a structure over $\mathbb{F}_q(T)$, which will allow us later to define concepts analogous to holomorphy/analyticity in $\mathbb{C}$.
 
@@ -20,7 +20,7 @@ In this subsection, we build a metric and a structure over $\mathbb{F}_q(T)$, wh
 \end{exa}
 \end{comment}
 \begin{exa}\label{exa:infinity}
-    $|.|_\infty$ defined as $|\frac{P}{Q}|_\infty=q^{-(\deg(Q)-\deg(P))}$ for some power of a prime $q$ and $P,Q\in\mathbb{F}_q[T]$ is an ultrametric norm on $\mathbb{F}_q(T)$.
+    $|.|_\infty$ defined as $|\frac{P}{Q}|_\infty=q^{-(\deg(Q)-\deg(P))}$ for a fixed power of a prime $q$ and $P,Q\in\mathbb{F}_q[T]$ is an ultrametric norm on $\mathbb{F}_q(T)$.
 \end{exa}
 \begin{pro}\label{pro:rigid-convergence}
     Let $(F,|.|)$ be a complete (with respect to the norm) non-archimedean valued field and $(a_n)_{n\in N}\subset F$then the series $\sum\limits_{n=0}^\infty a_n$ converges if and only if $a_n \to 0$. 
@@ -208,7 +208,7 @@ As we saw before we can evaluate functions at the place $\infty$ and we can have
     we have $
             \sum\limits_{i=0}^{n-1}\beta_i\alpha^i=\sum\limits_{i=0}^{n-1}(\sum\limits_{k\geq k_0} b_{i,k}(\frac{1}{T})^{k})\alpha^i\
             =\sum\limits_{k\geq k_0}((\sum\limits_{i=0}^{n-1} \alpha^ib_{i,k})(\frac{1}{T})^{k})$
-since the $\alpha^i$ are $\mathbb{F}_q$-linearly independent if, for a fixed $k$ one of the $b_{i,k}$ is non-zero then $\sum\limits_{i=0}^{n-1} \alpha^ib_{i,k}$ is non-zero hence since at least one of the $b_{i,k_o}\neq 0$ we have $\sum\limits_{i=0}^{n-1} \alpha^ib_{i,k}\neq 0$ thus $|\sum\limits_{i=0}^{n-1}\beta_i\alpha^i|=|\left(\sum\limits_{i=0}^{n-1} \alpha^ib_{i,k}\right)\left( \frac{1}{T}\right)^{k_0}|$ 
+since the $\alpha^i$ are $\mathbb{F}_q$-linearly independent if, for a fixed $k$, one of the $b_{i,k}$ is non-zero then $\sum\limits_{i=0}^{n-1} \alpha^ib_{i,k}$ is non-zero hence since at least one of the $b_{i,k_o}\neq 0$ we have $\sum\limits_{i=0}^{n-1} \alpha^ib_{i,k}\neq 0$ thus $|\sum\limits_{i=0}^{n-1}\beta_i\alpha^i|=|\left(\sum\limits_{i=0}^{n-1} \alpha^ib_{i,k}\right)\left( \frac{1}{T}\right)^{k_0}|$ 
 and since the elements of $\bar{\mathbb{F}_q}$ have absolute value one, we have
 $|\sum\limits_{i=0}^{n-1}\beta_i\alpha^i|=|\left( \frac{1}{T}\right)^{k_0}|=|\beta_{i_{k_0}}|=\max\limits_{j}|\beta_j|$. 
 
@@ -296,7 +296,7 @@ For $r=2$, $\Omega^2$ is $\Omega$.
     there is an $(l_i)_{1 \leq i \leq r}\in K_\infty^r$ such that $h(\omega)=\frac{1}{|\omega|}|l_1\omega_1+...+l_r\omega_r|$.
 \end{pro}
 \begin{proof}
-    The function defined by $f :(l_1',...,l_r')\to \frac{1}{|\omega|}|l_1'\omega+...+l'_r\omega_r|$ is a continuous map from $K^r_\infty$ to $\mathbb{C}_\infty$ hence by \ref{cor:compact} attains its bound on the set of elements of $K_\infty$ whose norms are less than  or equal to $1$ thus there exist such $(l^\omega_i)_{1 \leq i \leq r}\in K_\infty^r$ such that $h(\omega)=\frac{1}{|\omega|}|l^\omega_1\omega_1+...+l^\omega_r\omega_r|$.
+    The function defined by $f :(l_1',...,l_r')\to \frac{1}{|\omega|}|l_1'\omega+...+l'_r\omega_r|$ is a continuous map from $K^r_\infty$ to $\mathbb{C}_\infty$ hence by \ref{cor:compact} attains its bound on the set of elements of $K_\infty^r$ whose norms is equal to $1$ thus there exist such $(l^\omega_i)_{1 \leq i \leq r}\in K_\infty^r$ such that $h(\omega)=\frac{1}{|\omega|}|l^\omega_1\omega_1+...+l^\omega_r\omega_r|$.
 \end{proof}
 \begin{pro}
     The subset $\Omega^r_n=\{\omega\in \Omega^r| h(\omega)\geq |\pi|^{n}\}$ are affinoid subdomain in particular rational affinoid of $\mathbb{C}_\infty$ and together form an admissible covering. 
