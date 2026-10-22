@@ -292,10 +292,12 @@ FUNCTION {format.url}
 FUNCTION {format.doi}
 { doi empty$
     { "" }
-    { new.block "\doi{" doi * "}" * }
+    { new.block
+      "\href{https://doi.org/" doi *
+      "}{" * "doi:" * doi * "}" *
+    }
   if$
 }
-
 FUNCTION {format.title}
 { title empty$
     { "" }

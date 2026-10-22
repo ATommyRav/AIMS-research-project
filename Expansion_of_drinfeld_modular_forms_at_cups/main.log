@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.2.3)  16 OCT 2026 14:44
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.2.3)  23 OCT 2026 00:18
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -428,16 +428,25 @@ Package: parskip 2021-03-14 v2.0h non-zero parskip adjustments
 Package: enumerate 2023/07/04 v3.00 enumerate extensions (DPC)
 \@enLab=\toks33
 )
+(/usr/share/texlive/texmf-dist/tex/latex/enumitem/enumitem.sty
+Package: enumitem 2019/06/20 v3.9 Customized lists
+\labelindent=\skip63
+\enit@outerparindent=\dimen174
+\enit@toks=\toks34
+\enit@inbox=\box54
+\enit@count@id=\count300
+\enitdp@description=\count301
+)
 (/usr/share/texlive/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
 (/usr/share/texlive/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
 (/usr/share/texlive/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex
-\pgfutil@everybye=\toks34
-\pgfutil@tempdima=\dimen174
-\pgfutil@tempdimb=\dimen175
+\pgfutil@everybye=\toks35
+\pgfutil@tempdima=\dimen175
+\pgfutil@tempdimb=\dimen176
 )
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def
-\pgfutil@abb=\box54
+\pgfutil@abb=\box55
 )
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/pgf.revision.tex)
@@ -451,33 +460,33 @@ Package: pgf 2023-01-15 v3.1.10 (3.1.10)
 Package: pgfsys 2023-01-15 v3.1.10 (3.1.10)
 
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
-\pgfkeys@pathtoks=\toks35
-\pgfkeys@temptoks=\toks36
+\pgfkeys@pathtoks=\toks36
+\pgfkeys@temptoks=\toks37
 
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered
 .code.tex
-\pgfkeys@tmptoks=\toks37
+\pgfkeys@tmptoks=\toks38
 ))
-\pgf@x=\dimen176
-\pgf@y=\dimen177
-\pgf@xa=\dimen178
-\pgf@ya=\dimen179
-\pgf@xb=\dimen180
-\pgf@yb=\dimen181
-\pgf@xc=\dimen182
-\pgf@yc=\dimen183
-\pgf@xd=\dimen184
-\pgf@yd=\dimen185
+\pgf@x=\dimen177
+\pgf@y=\dimen178
+\pgf@xa=\dimen179
+\pgf@ya=\dimen180
+\pgf@xb=\dimen181
+\pgf@yb=\dimen182
+\pgf@xc=\dimen183
+\pgf@yc=\dimen184
+\pgf@xd=\dimen185
+\pgf@yd=\dimen186
 \w@pgf@writea=\write3
 \r@pgf@reada=\read2
-\c@pgf@counta=\count300
-\c@pgf@countb=\count301
-\c@pgf@countc=\count302
-\c@pgf@countd=\count303
-\t@pgf@toka=\toks38
-\t@pgf@tokb=\toks39
-\t@pgf@tokc=\toks40
-\pgf@sys@id@count=\count304
+\c@pgf@counta=\count302
+\c@pgf@countb=\count303
+\c@pgf@countc=\count304
+\c@pgf@countd=\count305
+\t@pgf@toka=\toks39
+\t@pgf@tokb=\toks40
+\t@pgf@tokc=\toks41
+\pgf@sys@id@count=\count306
  (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg
 File: pgf.cfg 2023-01-15 v3.1.10 (3.1.10)
 )
@@ -492,8 +501,8 @@ File: pgfsys-common-pdf.def 2023-01-15 v3.1.10 (3.1.10)
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.
 tex
 File: pgfsyssoftpath.code.tex 2023-01-15 v3.1.10 (3.1.10)
-\pgfsyssoftpath@smallbuffer@items=\count305
-\pgfsyssoftpath@bigbuffer@items=\count306
+\pgfsyssoftpath@smallbuffer@items=\count307
+\pgfsyssoftpath@bigbuffer@items=\count308
 )
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.
 tex
@@ -524,12 +533,12 @@ Package: pgfcore 2023-01-15 v3.1.10 (3.1.10)
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex)
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex
-\pgfmath@dimen=\dimen186
-\pgfmath@count=\count307
-\pgfmath@box=\box55
-\pgfmath@toks=\toks41
-\pgfmath@stack@operand=\toks42
-\pgfmath@stack@operation=\toks43
+\pgfmath@dimen=\dimen187
+\pgfmath@count=\count309
+\pgfmath@box=\box56
+\pgfmath@toks=\toks42
+\pgfmath@stack@operand=\toks43
+\pgfmath@stack@operation=\toks44
 )
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.tex)
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic.code
@@ -550,58 +559,58 @@ tex)
 thmetics.code.tex)
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex)
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
-\c@pgfmathroundto@lastzeros=\count308
+\c@pgfmathroundto@lastzeros=\count310
 ))
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfint.code.tex)
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.code.te
 x
 File: pgfcorepoints.code.tex 2023-01-15 v3.1.10 (3.1.10)
-\pgf@picminx=\dimen187
-\pgf@picmaxx=\dimen188
-\pgf@picminy=\dimen189
-\pgf@picmaxy=\dimen190
-\pgf@pathminx=\dimen191
-\pgf@pathmaxx=\dimen192
-\pgf@pathminy=\dimen193
-\pgf@pathmaxy=\dimen194
-\pgf@xx=\dimen195
-\pgf@xy=\dimen196
-\pgf@yx=\dimen197
-\pgf@yy=\dimen198
-\pgf@zx=\dimen199
-\pgf@zy=\dimen256
+\pgf@picminx=\dimen188
+\pgf@picmaxx=\dimen189
+\pgf@picminy=\dimen190
+\pgf@picmaxy=\dimen191
+\pgf@pathminx=\dimen192
+\pgf@pathmaxx=\dimen193
+\pgf@pathminy=\dimen194
+\pgf@pathmaxy=\dimen195
+\pgf@xx=\dimen196
+\pgf@xy=\dimen197
+\pgf@yx=\dimen198
+\pgf@yy=\dimen199
+\pgf@zx=\dimen256
+\pgf@zy=\dimen257
 )
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconstruct.
 code.tex
 File: pgfcorepathconstruct.code.tex 2023-01-15 v3.1.10 (3.1.10)
-\pgf@path@lastx=\dimen257
-\pgf@path@lasty=\dimen258
+\pgf@path@lastx=\dimen258
+\pgf@path@lasty=\dimen259
 )
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage.code
 .tex
 File: pgfcorepathusage.code.tex 2023-01-15 v3.1.10 (3.1.10)
-\pgf@shorten@end@additional=\dimen259
-\pgf@shorten@start@additional=\dimen260
+\pgf@shorten@end@additional=\dimen260
+\pgf@shorten@start@additional=\dimen261
 )
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.code.te
 x
 File: pgfcorescopes.code.tex 2023-01-15 v3.1.10 (3.1.10)
-\pgfpic=\box56
-\pgf@hbox=\box57
-\pgf@layerbox@main=\box58
-\pgf@picture@serial@count=\count309
+\pgfpic=\box57
+\pgf@hbox=\box58
+\pgf@layerbox@main=\box59
+\pgf@picture@serial@count=\count311
 )
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicstate.c
 ode.tex
 File: pgfcoregraphicstate.code.tex 2023-01-15 v3.1.10 (3.1.10)
-\pgflinewidth=\dimen261
+\pgflinewidth=\dimen262
 )
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransformation
 s.code.tex
 File: pgfcoretransformations.code.tex 2023-01-15 v3.1.10 (3.1.10)
-\pgf@pt@x=\dimen262
-\pgf@pt@y=\dimen263
-\pgf@pt@temp=\dimen264
+\pgf@pt@x=\dimen263
+\pgf@pt@y=\dimen264
+\pgf@pt@temp=\dimen265
 )
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.code.tex
 File: pgfcorequick.code.tex 2023-01-15 v3.1.10 (3.1.10)
@@ -617,13 +626,13 @@ File: pgfcorepathprocessing.code.tex 2023-01-15 v3.1.10 (3.1.10)
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.code.te
 x
 File: pgfcorearrows.code.tex 2023-01-15 v3.1.10 (3.1.10)
-\pgfarrowsep=\dimen265
+\pgfarrowsep=\dimen266
 )
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.code.tex
 File: pgfcoreshade.code.tex 2023-01-15 v3.1.10 (3.1.10)
-\pgf@max=\dimen266
-\pgf@sys@shading@range@num=\count310
-\pgf@shadingcount=\count311
+\pgf@max=\dimen267
+\pgf@sys@shading@range@num=\count312
+\pgf@shadingcount=\count313
 )
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.code.tex
 File: pgfcoreimage.code.tex 2023-01-15 v3.1.10 (3.1.10)
@@ -631,7 +640,7 @@ File: pgfcoreimage.code.tex 2023-01-15 v3.1.10 (3.1.10)
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.code.
 tex
 File: pgfcoreexternal.code.tex 2023-01-15 v3.1.10 (3.1.10)
-\pgfexternal@startupbox=\box59
+\pgfexternal@startupbox=\box60
 )
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.code.te
 x
@@ -650,15 +659,15 @@ File: pgfcorerdf.code.tex 2023-01-15 v3.1.10 (3.1.10)
 )))
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.code.tex
 File: pgfmoduleshapes.code.tex 2023-01-15 v3.1.10 (3.1.10)
-\pgfnodeparttextbox=\box60
+\pgfnodeparttextbox=\box61
 ) (/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.tex
 File: pgfmoduleplot.code.tex 2023-01-15 v3.1.10 (3.1.10)
 )
 (/usr/share/texlive/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-0-65
 .sty
 Package: pgfcomp-version-0-65 2023-01-15 v3.1.10 (3.1.10)
-\pgf@nodesepstart=\dimen267
-\pgf@nodesepend=\dimen268
+\pgf@nodesepstart=\dimen268
+\pgf@nodesepend=\dimen269
 )
 (/usr/share/texlive/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-1-18
 .sty
@@ -670,10 +679,10 @@ Package: pgfcomp-version-1-18 2023-01-15 v3.1.10 (3.1.10)
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex))
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
 Package: pgffor 2023-01-15 v3.1.10 (3.1.10)
-\pgffor@iter=\dimen269
-\pgffor@skip=\dimen270
-\pgffor@stack=\toks44
-\pgffor@toks=\toks45
+\pgffor@iter=\dimen270
+\pgffor@skip=\dimen271
+\pgffor@stack=\toks45
+\pgffor@toks=\toks46
 ))
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex
 Package: tikz 2023-01-15 v3.1.10 (3.1.10)
@@ -681,33 +690,33 @@ Package: tikz 2023-01-15 v3.1.10 (3.1.10)
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothandlers
 .code.tex
 File: pgflibraryplothandlers.code.tex 2023-01-15 v3.1.10 (3.1.10)
-\pgf@plot@mark@count=\count312
-\pgfplotmarksize=\dimen271
+\pgf@plot@mark@count=\count314
+\pgfplotmarksize=\dimen272
 )
-\tikz@lastx=\dimen272
-\tikz@lasty=\dimen273
-\tikz@lastxsaved=\dimen274
-\tikz@lastysaved=\dimen275
-\tikz@lastmovetox=\dimen276
-\tikz@lastmovetoy=\dimen277
-\tikzleveldistance=\dimen278
-\tikzsiblingdistance=\dimen279
-\tikz@figbox=\box61
-\tikz@figbox@bg=\box62
-\tikz@tempbox=\box63
-\tikz@tempbox@bg=\box64
-\tikztreelevel=\count313
-\tikznumberofchildren=\count314
-\tikznumberofcurrentchild=\count315
-\tikz@fig@count=\count316
+\tikz@lastx=\dimen273
+\tikz@lasty=\dimen274
+\tikz@lastxsaved=\dimen275
+\tikz@lastysaved=\dimen276
+\tikz@lastmovetox=\dimen277
+\tikz@lastmovetoy=\dimen278
+\tikzleveldistance=\dimen279
+\tikzsiblingdistance=\dimen280
+\tikz@figbox=\box62
+\tikz@figbox@bg=\box63
+\tikz@tempbox=\box64
+\tikz@tempbox@bg=\box65
+\tikztreelevel=\count315
+\tikznumberofchildren=\count316
+\tikznumberofcurrentchild=\count317
+\tikz@fig@count=\count318
 
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.code.tex
 File: pgfmodulematrix.code.tex 2023-01-15 v3.1.10 (3.1.10)
-\pgfmatrixcurrentrow=\count317
-\pgfmatrixcurrentcolumn=\count318
-\pgf@matrix@numberofcolumns=\count319
+\pgfmatrixcurrentrow=\count319
+\pgfmatrixcurrentcolumn=\count320
+\pgf@matrix@numberofcolumns=\count321
 )
-\tikz@expandcount=\count320
+\tikz@expandcount=\count322
 
 (/usr/share/texlive/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tik
 zlibrarytopaths.code.tex
@@ -724,15 +733,15 @@ Package: expl3 2024-01-22 L3 programming layer (loader)
 
 (/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
 File: l3backend-pdftex.def 2024-01-04 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count321
-\l__pdf_internal_box=\box65
+\l__color_backend_stack_int=\count323
+\l__pdf_internal_box=\box66
 ))
 Package: l3keys2e 2023-10-10 LaTeX2e option processing using LaTeX3 keys
 )
 Package: lipsum 2021-09-20 v2.7 150 paragraphs of Lorem Ipsum dummy text
-\g__lipsum_par_int=\count322
-\l__lipsum_a_int=\count323
-\l__lipsum_b_int=\count324
+\g__lipsum_par_int=\count324
+\l__lipsum_a_int=\count325
+\l__lipsum_b_int=\count326
 
 (/usr/share/texlive/texmf-dist/tex/latex/lipsum/lipsum.ltd.tex))
 (/usr/share/texlive/texmf-dist/tex/latex/caption/caption.sty
@@ -740,108 +749,108 @@ Package: caption 2023/08/05 v3.6o Customizing captions (AR)
 
 (/usr/share/texlive/texmf-dist/tex/latex/caption/caption3.sty
 Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
-\caption@tempdima=\dimen280
-\captionmargin=\dimen281
-\caption@leftmargin=\dimen282
-\caption@rightmargin=\dimen283
-\caption@width=\dimen284
-\caption@indent=\dimen285
-\caption@parindent=\dimen286
-\caption@hangindent=\dimen287
+\caption@tempdima=\dimen281
+\captionmargin=\dimen282
+\caption@leftmargin=\dimen283
+\caption@rightmargin=\dimen284
+\caption@width=\dimen285
+\caption@indent=\dimen286
+\caption@parindent=\dimen287
+\caption@hangindent=\dimen288
 Package caption Info: Standard document class detected.
 )
-\c@caption@flags=\count325
-\c@continuedfloat=\count326
+\c@caption@flags=\count327
+\c@continuedfloat=\count328
 Package caption Info: hyperref package is loaded.
 )
 (/usr/share/texlive/texmf-dist/tex/latex/caption/subcaption.sty
 Package: subcaption 2023/07/28 v1.6b Sub-captions (AR)
 Package caption Info: New subtype `subfigure' on input line 238.
-\c@subfigure=\count327
+\c@subfigure=\count329
 Package caption Info: New subtype `subtable' on input line 238.
-\c@subtable=\count328
+\c@subtable=\count330
 )
 (/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty
 Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
-\heavyrulewidth=\dimen288
-\lightrulewidth=\dimen289
-\cmidrulewidth=\dimen290
-\belowrulesep=\dimen291
-\belowbottomsep=\dimen292
-\aboverulesep=\dimen293
-\abovetopsep=\dimen294
-\cmidrulesep=\dimen295
-\cmidrulekern=\dimen296
-\defaultaddspace=\dimen297
-\@cmidla=\count329
-\@cmidlb=\count330
-\@aboverulesep=\dimen298
-\@belowrulesep=\dimen299
-\@thisruleclass=\count331
-\@lastruleclass=\count332
-\@thisrulewidth=\dimen300
+\heavyrulewidth=\dimen289
+\lightrulewidth=\dimen290
+\cmidrulewidth=\dimen291
+\belowrulesep=\dimen292
+\belowbottomsep=\dimen293
+\aboverulesep=\dimen294
+\abovetopsep=\dimen295
+\cmidrulesep=\dimen296
+\cmidrulekern=\dimen297
+\defaultaddspace=\dimen298
+\@cmidla=\count331
+\@cmidlb=\count332
+\@aboverulesep=\dimen299
+\@belowrulesep=\dimen300
+\@thisruleclass=\count333
+\@lastruleclass=\count334
+\@thisrulewidth=\dimen301
 )
 (/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty
 Package: array 2023/10/16 v2.5g Tabular extension package (FMi)
-\col@sep=\dimen301
-\ar@mcellbox=\box66
-\extrarowheight=\dimen302
-\NC@list=\toks46
-\extratabsurround=\skip63
-\backup@length=\skip64
-\ar@cellbox=\box67
+\col@sep=\dimen302
+\ar@mcellbox=\box67
+\extrarowheight=\dimen303
+\NC@list=\toks47
+\extratabsurround=\skip64
+\backup@length=\skip65
+\ar@cellbox=\box68
 )
 (/usr/share/texlive/texmf-dist/tex/latex/float/float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
-\c@float@type=\count333
-\float@exts=\toks47
-\float@box=\box68
-\@float@everytoks=\toks48
-\@floatcapt=\box69
+\c@float@type=\count335
+\float@exts=\toks48
+\float@box=\box69
+\@float@everytoks=\toks49
+\@floatcapt=\box70
 )
 (/usr/share/texlive/texmf-dist/tex/latex/moreverb/moreverb.sty
 Package: moreverb 2008/06/03 v2.3a `more' verbatim facilities
 
 (/usr/share/texlive/texmf-dist/tex/latex/tools/verbatim.sty
 Package: verbatim 2023-11-06 v1.5v LaTeX2e package for verbatim enhancements
-\every@verbatim=\toks49
-\verbatim@line=\toks50
+\every@verbatim=\toks50
+\verbatim@line=\toks51
 \verbatim@in@stream=\read3
 )
-\tab@position=\count334
-\tab@size=\count335
-\listing@line=\count336
+\tab@position=\count336
+\tab@size=\count337
+\listing@line=\count338
 )
 
-Package csquotes Warning: Load 'inputenc' before 'csquotes' on input line 192.
+Package csquotes Warning: Load 'inputenc' before 'csquotes' on input line 193.
 
 Package csquotes Info: Checking for multilingual support...
 Package csquotes Info: ... none found.
 LaTeX Font Info:    Trying to load font information for T1+lmss on input line 1
-92.
+93.
 (/usr/share/texmf/tex/latex/lm/t1lmss.fd
 File: t1lmss.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 ) (./main.aux)
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 192.
-LaTeX Font Info:    ... okay on input line 192.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 192.
-LaTeX Font Info:    ... okay on input line 192.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 192.
-LaTeX Font Info:    ... okay on input line 192.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 192.
-LaTeX Font Info:    ... okay on input line 192.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 192.
-LaTeX Font Info:    ... okay on input line 192.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 192.
-LaTeX Font Info:    ... okay on input line 192.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 192.
-LaTeX Font Info:    ... okay on input line 192.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 192.
-LaTeX Font Info:    ... okay on input line 192.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 192.
-LaTeX Font Info:    ... okay on input line 192.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 193.
+LaTeX Font Info:    ... okay on input line 193.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 193.
+LaTeX Font Info:    ... okay on input line 193.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 193.
+LaTeX Font Info:    ... okay on input line 193.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 193.
+LaTeX Font Info:    ... okay on input line 193.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 193.
+LaTeX Font Info:    ... okay on input line 193.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 193.
+LaTeX Font Info:    ... okay on input line 193.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 193.
+LaTeX Font Info:    ... okay on input line 193.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 193.
+LaTeX Font Info:    ... okay on input line 193.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 193.
+LaTeX Font Info:    ... okay on input line 193.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -879,17 +888,17 @@ LaTeX Font Info:    ... okay on input line 192.
 
 (/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count337
-\scratchdimen=\dimen303
-\scratchbox=\box70
-\nofMPsegments=\count338
-\nofMParguments=\count339
-\everyMPshowfont=\toks51
-\MPscratchCnt=\count340
-\MPscratchDim=\dimen304
-\MPnumerator=\count341
-\makeMPintoPDFobject=\count342
-\everyMPtoPDFconversion=\toks52
+\scratchcounter=\count339
+\scratchdimen=\dimen304
+\scratchbox=\box71
+\nofMPsegments=\count340
+\nofMParguments=\count341
+\everyMPshowfont=\toks52
+\MPscratchCnt=\count342
+\MPscratchDim=\dimen305
+\MPnumerator=\count343
+\makeMPintoPDFobject=\count344
+\everyMPtoPDFconversion=\toks53
 ) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
@@ -899,780 +908,383 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
 e
 ))
-Package hyperref Info: Link coloring ON on input line 192.
+Package hyperref Info: Link coloring ON on input line 193.
 
 (./main.out) (./main.out)
 \@outlinefile=\write4
 \openout4 = `main.out'.
 
-Package csquotes Info: Making character " active on input line 192.
+Package csquotes Info: Making character " active on input line 193.
 
 Couldn't patch \deferred@thm@head!
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: float package is loaded.
 Package caption Info: End \AtBeginDocument code.
 LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 2
-10.
+11.
 (/usr/share/texmf/tex/latex/lm/ot1lmr.fd
 File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OML+lmm on input line 2
-10.
+11.
 
 (/usr/share/texmf/tex/latex/lm/omllmm.fd
 File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 
-210.
+211.
 
 (/usr/share/texmf/tex/latex/lm/omslmsy.fd
 File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 
-210.
+211.
 
 (/usr/share/texmf/tex/latex/lm/omxlmex.fd
 File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <12> on input line 210.
+(Font)              <12> on input line 211.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <8> on input line 210.
+(Font)              <8> on input line 211.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 210.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 210
+(Font)              <6> on input line 211.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 211
 .
 
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 210
+LaTeX Font Info:    Trying to load font information for U+msb on input line 211
 .
 
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
 LaTeX Font Info:    Trying to load font information for U+lasy on input line 21
-0.
+1.
 
 (/usr/share/texlive/texmf-dist/tex/latex/base/ulasy.fd
 File: ulasy.fd 1998/08/17 v2.2e LaTeX symbol font definitions
 )
 LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <8> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 210.
-<images/AIMS_SA_Logo.pdf, id=95, 240.9pt x 76.84709pt>
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 211.
+<images/AIMS_SA_Logo.pdf, id=99, 240.9pt x 76.84709pt>
 File: images/AIMS_SA_Logo.pdf Graphic file (type pdf)
 <use images/AIMS_SA_Logo.pdf>
-Package pdftex.def Info: images/AIMS_SA_Logo.pdf  used on input line 210.
+Package pdftex.def Info: images/AIMS_SA_Logo.pdf  used on input line 211.
 (pdftex.def)             Requested size: 240.8994pt x 76.8469pt.
  [1
 
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/enc/
 dvips/lm/lm-ec.enc} <./images/AIMS_SA_Logo.pdf>] (./abstract.tex
-<images/signature.png, id=112, 2113.8975pt x 1186.4325pt>
+<images/signature.png, id=116, 2113.8975pt x 1186.4325pt>
 File: images/signature.png Graphic file (type png)
 <use images/signature.png>
 Package pdftex.def Info: images/signature.png  used on input line 42.
 (pdftex.def)             Requested size: 101.37883pt x 56.9055pt.
-
-Underfull \hbox (badness 10000) in paragraph at lines 42--42
-
- []
-
 ) [1
 
- <./images/signature.png>] (./main.toc
+ <./images/signature.png>]
+(./main.toc
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <10.95> on input line 3.
-)
+LaTeX Font Info:    Trying to load font information for U+euf on input line 19.
+
+ (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/ueuf.fd
+File: ueuf.fd 2013/01/14 v3.01 Euler Fraktur
+))
 \tf@toc=\write5
 \openout5 = `main.toc'.
 
- [2
+
+[2
 
 {/usr/share/texmf/fonts/enc/dvips/lm/lm-rm.enc}] (./chapter1.tex
  1.
-LaTeX Font Info:    Trying to load font information for TS1+lmss on input line 
-4.
-(/usr/share/texmf/tex/latex/lm/ts1lmss.fd
-File: ts1lmss.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-)
 
-Package amsfonts Warning: Obsolete command \frak; \mathfrak should be used inst
-ead on input line 13.
+Package natbib Warning: Citation `drinfeld1974elliptic' on page 1 undefined on 
+input line 18.
 
-LaTeX Font Info:    Trying to load font information for U+euf on input line 13.
 
-(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/ueuf.fd
-File: ueuf.fd 2013/01/14 v3.01 Euler Fraktur
-)
+Package natbib Warning: Citation `Goss1980PiAdicEisenstein' on page 1 undefined
+ on input line 18.
+
+
+Package natbib Warning: Citation `GEKELER2012127' on page 1 undefined on input 
+line 19.
+
+
+Package natbib Warning: Citation `Basson2024' on page 1 undefined on input line
+ 19.
+
+
 pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.37 I
-      ntroduced by Vladimir Drinfeld in 1974 to prove the Langlands conjectu...
-[1
+l.28 
+      [1
 
-{/usr/share/texmf/fonts/enc/dvips/lm/lm-ts1.enc}{/usr/share/texmf/fonts/enc/dvi
-ps/lm/lm-mathit.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathsy.enc}{/usr/sh
-are/texmf/fonts/enc/dvips/lm/lm-mathex.enc}]
-
-Package natbib Warning: Citation `GEKELER2012127' on page 2 undefined on input 
-line 37.
-
-
-Package natbib Warning: Citation `Basson2024' on page 2 undefined on input line
- 37.
-
-[2]
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.105 \begin{enumerate}[label=(\roman*)]
-                                        
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.107     \item $
-                 K\subsetneq\mathcal{O}\subsetneq F$.
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.109     \item $
-                 \forall x \in F$, we have $x\in \mathcal{O}$ or $x^{-1}\in\...
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
+{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathit.enc}{/usr/share/texmf/fonts/enc/
+dvips/lm/lm-mathex.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathsy.enc}]
+LaTeX Font Info:    Trying to load font information for TS1+lmss on input line 
+65.
+ (/usr/share/texmf/tex/latex/lm/ts1lmss.fd
+File: ts1lmss.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+) [2{/usr/share/texmf/fonts/enc/dvips/lm/lm-ts1.enc}]
 LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <10.95> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 118.
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.126     \begin{enumerate}[label=(\roman*)]
-                                            
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 111.
+ [3]
 
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.129      \item$
-                 \frak{p}$ is principal,
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
+Package natbib Warning: Citation `Lidl_Niederreiter_1994' on page 4 undefined o
+n input line 167.
 
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.130      \item i
-                  f $\frak{p}$ is of the form $\pi \mathcal{O}$ for some $\p...
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.131     \item $
-                 \mathcal{O}_\frak{p}$ is a principal ideal domain and every...
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.140     \begin{enumerate}[label=(\roman*)]
-                                            
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.143 \item $
-             \nu(xy)=\nu(x)+\nu(y)$
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.144 \item $
-             \nu(x+y)\geq\min(\nu(x),\nu(y))$
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.145 \item t
-             here is a $z\in F$ such that $\nu(z)=1$
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.146 \item  $
-              \nu(a)= 0$ $\forall a\neq 0, a\in K$
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-[3]
-
-Package natbib Warning: Citation `Lidl_Niederreiter_1996' on page 4 undefined o
-n input line 177.
-
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.232     \begin{enumerate}[label=(\roman*)]
-                                            
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.235     \item $
-                 \sum\limits_{s\in \mathbb{F}_q^*}s^{l}=\begin{cases}
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-[4]
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.239     \item F
-                 or $s\in \mathbb{F}^*_q$, $\prod\limits_{\substack{c\in \ma...
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 249--255
-
- []
-
-) (./chapter2.tex [5]
+[4]) (./chapter2.tex [5]
  2.
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.45     \begin{enumerate}[label=(\roman*)]
-                                           
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
 [6
 
 ]
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.48     \item t
-                he $u_i$ are distinct,
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.50     \item $
-                \sum\limits_i \lambda_i=n$,
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.52     \item i
-                f $\alpha$ is a root of $f$ then $v(\alpha)\in\{ -\mu_1, ......
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.54     \item f
-                or every $i$ the number of roots whose valuation is equal to...
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
 
 Package natbib Warning: Citation `Cassels_1986' on page 7 undefined on input li
-ne 58.
+ne 57.
 
 
 Package natbib Warning: Citation `neukirch1999ant' on page 7 undefined on input
- line 64.
+ line 63.
 
 
 Package natbib Warning: Citation `BoschGunzerRemmert1984' on page 7 undefined o
-n input line 74.
+n input line 73.
 
 
-Overfull \hbox (6.37277pt too wide) in paragraph at lines 76--78
-[][]\T1/lmss/bx/n/10.95 2.2.1 Def-i-ni-tion. []\T1/lmss/m/n/10.95 Let $\OML/lmm
-/m/it/10.95 K$\T1/lmss/m/n/10.95 , be a non-archimedian field, a Tate al-ge-bra
- $\OML/lmm/m/it/10.95 T[]$ \T1/lmss/m/n/10.95 over $\OML/lmm/m/it/10.95 K$ \T1/
-lmss/m/n/10.95 is de-fined $\OML/lmm/m/it/10.95 K\OMS/lmsy/m/n/10.95 h\OML/lmm/
-m/it/10.95 X[]; :::; X[]\OMS/lmsy/m/n/10.95 i \OT1/lmr/m/n/10.95 =
- []
+Package natbib Warning: Citation `Tian2016Rigid' on page 7 undefined on input l
+ine 116.
 
-[7]
 
-Package natbib Warning: Citation `BoschGunzerRemmert1984' on page 8 undefined o
-n input line 103.
+Package natbib Warning: Citation `Tian2016Rigid' on page 7 undefined on input l
+ine 127.
 
-[8]
+[7] [8]
 
 Package natbib Warning: Citation `Goss1998' on page 9 undefined on input line 2
-57.
+49.
+
+
+Package natbib Warning: Citation `Basson2024' on page 9 undefined on input line
+ 267.
 
 [9]
-Overfull \hbox (27.00237pt too wide) in paragraph at lines 279--280
-[][]\T1/lmss/bx/n/10.95 2.4.6 Def-i-ni-tion. []\T1/lmss/m/n/10.95 For $\OML/lmm
-/m/it/10.95 ! \OMS/lmsy/m/n/10.95 2 \OT1/lmr/m/n/10.95 
-[]$\T1/lmss/m/n/10.95 , we de-fine by $\OML/lmm/m/it/10.95 h\OT1/lmr/m/n/10.95 
-(\OML/lmm/m/it/10.95 !\OT1/lmr/m/n/10.95 ) = [] []\OMS/lmsy/m/n/10.95 fj\OML/lm
-m/m/it/10.95 l[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 !\OT1/lmr/m/n/10.95 )\O
-MS/lmsy/m/n/10.95 j \OT1/lmr/m/n/10.95 : \OML/lmm/m/it/10.95 H \OMS/lmsy/m/n/10
-.95 ^^Z \U/msb/m/n/10.95 P[]\OT1/lmr/m/n/10.95 (\U/msb/m/n/10.95 C\OT1/lmr/m/n/
-10.95 )[]\OMS/lmsy/m/n/10.95 g$
- []
 
-[10]
+Package natbib Warning: Citation `Basson2024' on page 10 undefined on input lin
+e 270.
 
-Package natbib Warning: Citation `Basson2024' on page 11 undefined on input lin
-e 354.
 
-) (./chapter3.tex [11]
+Package natbib Warning: Citation `Basson2024' on page 10 undefined on input lin
+e 273.
+
+
+Package natbib Warning: Citation `Basson2024' on page 10 undefined on input lin
+e 280.
+
+
+Package natbib Warning: Citation `Schneider1991' on page 10 undefined on input 
+line 299.
+
+
+Package natbib Warning: Citation `Basson2024' on page 10 undefined on input lin
+e 323.
+
+
+Package natbib Warning: Citation `Basson2024' on page 10 undefined on input lin
+e 326.
+
+) (./chapter3.tex [10]
  3.
-[12
+[11
 
-]
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.67 \begin{enumerate}[label=(\roman*)]
-                                       
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
+] [12]
 
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.68     \item  t
-                 he product converges uniformly on every bounded subset of $...
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
+Package natbib Warning: Citation `Goss1998' on page 13 undefined on input line 
+127.
 
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.70     \item$
-               e_{\Lambda}(z) = \sum\limits_{i\geq 0}\alpha_iz^{q^i}$ where ...
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
 
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.73     \item a
-                s a formal series $e_\Lambda^{-1}(z)=\sum\limits_{\lambda \i...
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.75     \item $
-                e_\Lambda(z)$ is analytic in $z$ on $\Omega$.
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
+Package natbib Warning: Citation `Goss1998' on page 13 undefined on input line 
+133.
 
 [13]
-
-Package natbib Warning: Citation `Goss1998' on page 14 undefined on input line 
-146.
+Overfull \hbox (9.63063pt too wide) in paragraph at lines 168--171
+\T1/lmss/m/n/10.95 are of the form $\OML/lmm/m/it/10.95 e[]\OT1/lmr/m/n/10.95 (
+[]\OML/lmm/m/it/10.95 ; [] ; []\OT1/lmr/m/n/10.95 )$ \T1/lmss/m/n/10.95 (a prod
+-uct that does not con-tain $\OML/lmm/m/it/10.95 ^^U[]; [] ; ^^U[]$ \T1/lmss/m/
+n/10.95 for some $\OML/lmm/m/it/10.95 ^^U[]; [] ; ^^U[]$\T1/lmss/m/n/10.95 )
+ []
 
 [14]
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.228     \begin{enumerate}[label=(\roman*)]
-                                            
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
 
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.231     \item   $
-                   S_{k,\Lambda}(X)=G_{k,\Lambda}(S_{1,\Lambda}(X))$, and fo...
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
+Package natbib Warning: Citation `Basson2024' on page 15 undefined on input lin
+e 266.
 
 [15]
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.233     \item  $
-                  G_{k,\Lambda}(X)=X(G_{k-1,\Lambda}+\alpha_1G_{k-q,\Lambda}...
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
 
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.235     \item $
-                 G_{k,\Lambda}$ is monic of degree k ;
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.237     \item  $
-                  G_{k,\Lambda}(0) = 0$;
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.239     \item   $
-                   k \leq q \Longrightarrow G_{k,\Lambda}=X^k $;
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.241     \item  $
-                  G_{pk,\Lambda}=(G_{k,\Lambda})^p,\,p=\text{char}(\mathbb{F...
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.243     \item $
-                 X^2G_{k,\Lambda}'(X)=kG_{k+1,\Lambda}$.
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
+Package natbib Warning: Citation `Basson2024' on page 16 undefined on input lin
+e 329.
 
 
 Package natbib Warning: Citation `Basson2024' on page 16 undefined on input lin
-e 293.
+e 334.
 
 
-Overfull \hbox (3.92833pt too wide) in paragraph at lines 293--295
-[][]\T1/lmss/bx/n/10.95 3.4.1 Propo-si-tion. []\T1/lmss/m/n/10.95 (\T1/lmss/bx/
-n/10.95 ?\T1/lmss/m/n/10.95 , Propo-si-tion 13.2) Let $\OML/lmm/m/it/10.95 f \O
-T1/lmr/m/n/10.95 : 
-[] \OMS/lmsy/m/n/10.95 ! \U/msb/m/n/10.95 C[]$ \T1/lmss/m/n/10.95 such that $\O
-ML/lmm/m/it/10.95 f\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 w\OT1/lmr/m/n/10.95 
-) = \OML/lmm/m/it/10.95 E[] \OT1/lmr/m/n/10.95 = [] [] []$\T1/lmss/m/n/10.95 ,
- []
+Package natbib Warning: Citation `Basson2024' on page 16 undefined on input lin
+e 341.
+
+
+Package natbib Warning: Citation `Basson2024' on page 16 undefined on input lin
+e 345.
+
+
+Package natbib Warning: Citation `Basson2024' on page 16 undefined on input lin
+e 352.
 
 [16]
 
 Package natbib Warning: Citation `Basson2024' on page 17 undefined on input lin
-e 343.
+e 372.
 
 
 Package natbib Warning: Citation `Basson2024' on page 17 undefined on input lin
-e 348.
-
-
-Package natbib Warning: Citation `Basson2024' on page 17 undefined on input lin
-e 355.
-
-
-Package natbib Warning: Citation `Basson2024' on page 17 undefined on input lin
-e 359.
+e 396.
 
 [17]
 
 Package natbib Warning: Citation `Basson2024' on page 18 undefined on input lin
-e 393.
+e 411.
 
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.423     \begin{enumerate}[label=(\roman*)]
-                                            
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
 
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.425     \item $
-                 (f|_{k,m}\gamma)(\omega)=f(\omega)$ for all $\gamma \in \Ga...
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
+Package natbib Warning: Citation `Basson2024' on page 18 undefined on input lin
+e 421.
 
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.427     \item $
-                 f$ is holomorphic on $\Omega^r$
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.429     \item $
-                 f$ is holomorphic at all cusps.
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-[18] [19]) (./chapter4.tex [20]
+[18]
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <10> on input line 499.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <7> on input line 499.
+) (./chapter4.tex [19]
  4.
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 1.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 1.
-
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <20.74> on input line 1.
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <14.4> on input line 1.
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.30     \begin{enumerate}[label=(\roman*)]
-                                           
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
 
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.31     \item  $
-                 e_A(X)=\tilde\pi^{-1}e_C(\tilde\pi zX)$
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
+Overfull \hbox (1.9289pt too wide) in paragraph at lines 44--45
+[][]\T1/lmss/bx/n/10.95 4.1.3 Def-i-ni-tion. []\T1/lmss/m/n/10.95 the log-a-rit
+hm $[][]$ (resp.$[][]$) as-so-ci-ated to $\OML/lmm/m/it/10.95 e[]$ \T1/lmss/m/n
+/10.95 (resp.$\OML/lmm/m/it/10.95 e[]$\T1/lmss/m/n/10.95 ) is de-fined by $[][]
+\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 e[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10
+.95 X\OT1/lmr/m/n/10.95 )) =
+ []
 
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.32     \item t
-                he $i$-th coefficient of $e_A$ is $\frac{\tilde\pi^{q^i-1}}{...
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
+[20
 
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.33     \item $
-                |\frac{\tilde\pi^{q^i-1}}{D_i}|=\begin{cases}
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
+] [21]
 
-[21
+Package natbib Warning: Citation `GEKELER2012127' on page 22 undefined on input
+ line 125.
 
-]
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.83     \begin{enumerate}[label=(\roman*)]
-                                           
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
 
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.84     \item $
-                \log_A(X)=\tilde\pi^{-1}\log_C(\tilde\pi X)$
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
+Package natbib Warning: Citation `GEKELER2012127' on page 22 undefined on input
+ line 148.
 
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.85     \item t
-                he $i$-th coefficient of $\log_A$ is $(-1)^i\frac{\pi^{q^i-1...
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
+[22] [23]
 
-! Missing number, treated as zero.
-<to be read again> 
-                   \c@* 
-l.86     \item $
-                |\frac{\tilde\pi^{q^i-1}}{L_i}|=1$
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-[22] [23] [24]
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10> on input line 290.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 290.
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 258.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 290.
+(hyperref)                removing `\Gamma' on input line 258.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 290.
+(hyperref)                removing `math shift' on input line 258.
+
+
+Package natbib Warning: Citation `GEKELER2012127' on page 24 undefined on input
+ line 261.
+
+[24]
+
+Package natbib Warning: Citation `GEKELER2012127' on page 25 undefined on input
+ line 303.
 
 
 Package natbib Warning: Citation `GEKELER2012127' on page 25 undefined on input
- line 293.
+ line 311.
+
+
+Package natbib Warning: Citation `GEKELER2012127' on page 25 undefined on input
+ line 315.
 
 [25]
-
-Package natbib Warning: Citation `GEKELER2012127' on page 26 undefined on input
- line 361.
-
-
-Package natbib Warning: Citation `GEKELER2012127' on page 26 undefined on input
- line 371.
-
-
-Package natbib Warning: Citation `GEKELER2012127' on page 26 undefined on input
- line 375.
-
-[26]
 LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <6> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 402.
- [27] [28] [29] [30]
-Overfull \hbox (5.71803pt too wide) in paragraph at lines 571--574
-[]\T1/lmss/m/n/10.95 so $\OMS/lmsy/m/n/10.95 j [] \OML/lmm/m/it/10.95 ^^L[] [][
-] \OMS/lmsy/m/n/10.95 ^^@ [] \OML/lmm/m/it/10.95 ^^L[]e[] [][] \OMS/lmsy/m/n/10
-.95 j ^^T []\OT1/lmr/m/n/10.95 (\OMS/lmsy/m/n/10.95 j\OML/lmm/m/it/10.95 ^^L[]e
-[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 az\OT1/lmr/m/n/10.95 )[]\OMS/lmsy/m/n
-/10.95 j\OML/lmm/m/it/10.95 ; \OT1/lmr/m/n/10.95 1)$
- []
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 340.
 
-[31]
-Underfull \hbox (badness 10000) in paragraph at lines 612--613
-
- []
-
-[32]
-Overfull \hbox (18.62453pt too wide) in paragraph at lines 674--682
-\T1/lmss/m/n/10.95 Now if $\OMS/lmsy/m/n/10.95 j[]\OML/lmm/m/it/10.95 z\OMS/lms
-y/m/n/10.95 j \OML/lmm/m/it/10.95 < \OMS/lmsy/m/n/10.95 j[]j$\T1/lmss/m/n/10.95
- , we have $\OMS/lmsy/m/n/10.95 j\OML/lmm/m/it/10.95 e[]\OT1/lmr/m/n/10.95 ([]\
-OML/lmm/m/it/10.95 z\OT1/lmr/m/n/10.95 )\OMS/lmsy/m/n/10.95 j \OML/lmm/m/it/10.
-95 < \OMS/lmsy/m/n/10.95 j\OML/lmm/m/it/10.95 e[]\OT1/lmr/m/n/10.95 ([])\OMS/lm
-sy/m/n/10.95 j$\T1/lmss/m/n/10.95 , and since $\OML/lmm/m/it/10.95 ^^L[] [][] <
- ^^L[] [][]$
- []
-
-[33]
-Overfull \hbox (18.79947pt too wide) detected at line 709
+Overfull \hbox (8.64221pt too wide) detected at line 362
 []
  []
 
+[26] [27]
+Overfull \hbox (4.41978pt too wide) detected at line 435
+[]
+ []
 
-Overfull \hbox (5.73947pt too wide) in paragraph at lines 711--713
-[]\T1/lmss/m/n/10.95 hence $\OMS/lmsy/m/n/10.95 j [][] ^^@ [][] j \OT1/lmr/m/n/
-10.95 = \OMS/lmsy/m/n/10.95 j\OT1/lmr/m/n/10.95 (1 \OMS/lmsy/m/n/10.95 ^^@ \OML
-/lmm/m/it/10.95 []\OT1/lmr/m/n/10.95 ) [][] \OMS/lmsy/m/n/10.95 j \OT1/lmr/m/n
-/10.95 = \OMS/lmsy/m/n/10.95 j [][] j$\T1/lmss/m/n/10.95 , 
+[28] [29] [30]
+Overfull \hbox (3.88928pt too wide) detected at line 513
+[] \OML/lmm/m/it/10.95 > [] \OT1/lmr/m/n/10.95 = []\OML/lmm/m/it/10.95 :
  []
 
 
-Overfull \hbox (81.77173pt too wide) in paragraph at lines 724--727
-\T1/lmss/m/n/10.95 thus $\OMS/lmsy/m/n/10.95 jj\OML/lmm/m/it/10.95 G[] [] \OMS/
-lmsy/m/n/10.95 jj[] \OML/lmm/m/it/10.95 > [] \OMS/lmsy/m/n/10.95 jj\OML/lmm/m/i
-t/10.95 G[] [] \OMS/lmsy/m/n/10.95 jj[]$ \T1/lmss/m/n/10.95 hence $\OMS/lmsy/m/
-n/10.95 jj [] \OML/lmm/m/it/10.95 G[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 t[
-]\OT1/lmr/m/n/10.95 (([] + \OML/lmm/m/it/10.95 s[]z\OT1/lmr/m/n/10.95 ))\OMS/lm
-sy/m/n/10.95 jj[] \OML/lmm/m/it/10.95 > [] \OMS/lmsy/m/n/10.95 jj [] \OML/lmm/m
-/it/10.95 G[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 t[]\OT1/lmr/m/n/10.95 (([]
- +
+Overfull \hbox (5.98784pt too wide) detected at line 518
+[] \OML/lmm/m/it/10.95 > [][]:
  []
 
-[34]
+
+Overfull \hbox (2.94617pt too wide) detected at line 528
+[] \OML/lmm/m/it/10.95 > [][]
+ []
+
+[31]
+Overfull \hbox (5.98804pt too wide) detected at line 561
+[] \OML/lmm/m/it/10.95 > [][]:
+ []
+
+[32] [33] [34]
 LaTeX Font Info:    Font shape `T1/lmss/bx/it' in size <10.95> not available
-(Font)              Font shape `T1/lmss/bx/sl' tried instead on input line 732.
+(Font)              Font shape `T1/lmss/bx/sl' tried instead on input line 607.
 
  [35] [36] [37]
-Overfull \hbox (3.35564pt too wide) in paragraph at lines 861--866
-[] \OML/lmm/m/it/10.95 j\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 ^^M; z\OT1/lmr/
-m/n/10.95 )[][] = [] []$ \T1/lmss/m/n/10.95 and since $\OML/lmm/m/it/10.95 c \O
-T1/lmr/m/n/10.95 = 0[]  \U/euf/m/n/10.95 n$
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 861--866
-
+Overfull \hbox (5.69864pt too wide) detected at line 694
+\OML/lmm/m/it/10.95 H[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 z\OT1/lmr/m/n/10
+.95 ) = [] [] (\OML/lmm/m/it/10.95 z\OT1/lmr/m/n/10.95 ) = [] [] \OML/lmm/m/it/
+10.95 j\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 ^^M; z\OT1/lmr/m/n/10.95 )[][]\O
+ML/lmm/m/it/10.95 :
  []
 
 
 Package natbib Warning: Citation `GEKELER2012127' on page 38 undefined on input
- line 874.
+ line 722.
 
-
-Overfull \hbox (10.54805pt too wide) in paragraph at lines 880--886
-[]\T1/lmss/m/n/10.95 From equa-tion [] $[] \OML/lmm/m/it/10.95 j\OT1/lmr/m/n/10
-.95 (\OML/lmm/m/it/10.95 ^^M; z\OT1/lmr/m/n/10.95 )[][] = [] []$
+[38]
+Overfull \hbox (21.0006pt too wide) detected at line 734
+[] [] [] \OT1/lmr/m/n/10 = [(\OML/lmm/m/it/10 N\OT1/lmr/m/n/10 ) : (\OML/lmm/m/
+it/10 N[]\OT1/lmr/m/n/10 )] [] []
  []
 
-) (./acknowledgement.tex [38]) (./main.bbl [39
+) (./Conclusion.tex [39]
+ 5.
+) (./acknowledgement.tex [40
+
+]) (./main.bbl [41
 
 ]
 LaTeX Font Info:    Trying to load font information for T1+lmr on input line 43
@@ -1684,48 +1296,48 @@ File: t1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 
 Package natbib Warning: There were undefined citations.
 
-[40
+[42
 
 ] (./main.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
  ***********
-
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 1E001740552E685DD60010F4B0DD7C9D;4516.
+(rerunfilecheck)             Checksum: 09B7DACB9168F47D2012C6E9400B234E;4518.
  ) 
 Here is how much of TeX's memory you used:
- 25568 strings out of 474222
- 468764 string characters out of 5748734
- 1957975 words of memory out of 5000000
- 47080 multiletter control sequences out of 15000+600000
- 643680 words of font info for 119 fonts, out of 8000000 for 9000
+ 25914 strings out of 474222
+ 474735 string characters out of 5748734
+ 1958975 words of memory out of 5000000
+ 47414 multiletter control sequences out of 15000+600000
+ 649222 words of font info for 121 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 90i,17n,93p,2784b,784s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 90i,17n,93p,2429b,764s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/euler/eufm10.pfb><
 /usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/euler/eufm7.pfb></usr
 /share/texmf/fonts/type1/public/lm/lmex10.pfb></usr/share/texmf/fonts/type1/pub
-lic/lm/lmmi10.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi6.pfb></usr/share
-/texmf/fonts/type1/public/lm/lmmi8.pfb></usr/share/texmf/fonts/type1/public/lm/
-lmr10.pfb></usr/share/texmf/fonts/type1/public/lm/lmr12.pfb></usr/share/texmf/f
-onts/type1/public/lm/lmr17.pfb></usr/share/texmf/fonts/type1/public/lm/lmr6.pfb
-></usr/share/texmf/fonts/type1/public/lm/lmr8.pfb></usr/share/texmf/fonts/type1
-/public/lm/lmss10.pfb></usr/share/texmf/fonts/type1/public/lm/lmss12.pfb></usr/
-share/texmf/fonts/type1/public/lm/lmss17.pfb></usr/share/texmf/fonts/type1/publ
-ic/lm/lmss8.pfb></usr/share/texmf/fonts/type1/public/lm/lmssbo10.pfb></usr/shar
-e/texmf/fonts/type1/public/lm/lmssbx10.pfb></usr/share/texmf/fonts/type1/public
-/lm/lmsso10.pfb></usr/share/texmf/fonts/type1/public/lm/lmsso8.pfb></usr/share/
-texmf/fonts/type1/public/lm/lmsy10.pfb></usr/share/texmf/fonts/type1/public/lm/
-lmsy6.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy8.pfb></usr/share/texlive
-/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-Output written on main.pdf (43 pages, 1059049 bytes).
+lic/lm/lmmi10.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi5.pfb></usr/share
+/texmf/fonts/type1/public/lm/lmmi6.pfb></usr/share/texmf/fonts/type1/public/lm/
+lmmi7.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi8.pfb></usr/share/texmf/f
+onts/type1/public/lm/lmr10.pfb></usr/share/texmf/fonts/type1/public/lm/lmr12.pf
+b></usr/share/texmf/fonts/type1/public/lm/lmr17.pfb></usr/share/texmf/fonts/typ
+e1/public/lm/lmr5.pfb></usr/share/texmf/fonts/type1/public/lm/lmr6.pfb></usr/sh
+are/texmf/fonts/type1/public/lm/lmr7.pfb></usr/share/texmf/fonts/type1/public/l
+m/lmr8.pfb></usr/share/texmf/fonts/type1/public/lm/lmss10.pfb></usr/share/texmf
+/fonts/type1/public/lm/lmss12.pfb></usr/share/texmf/fonts/type1/public/lm/lmss1
+7.pfb></usr/share/texmf/fonts/type1/public/lm/lmss8.pfb></usr/share/texmf/fonts
+/type1/public/lm/lmssbo10.pfb></usr/share/texmf/fonts/type1/public/lm/lmssbx10.
+pfb></usr/share/texmf/fonts/type1/public/lm/lmsso10.pfb></usr/share/texmf/fonts
+/type1/public/lm/lmsso8.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy10.pfb>
+</usr/share/texmf/fonts/type1/public/lm/lmsy5.pfb></usr/share/texmf/fonts/type1
+/public/lm/lmsy6.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy7.pfb></usr/sh
+are/texmf/fonts/type1/public/lm/lmsy8.pfb></usr/share/texlive/texmf-dist/fonts/
+type1/public/amsfonts/symbols/msbm10.pfb>
+Output written on main.pdf (45 pages, 1133225 bytes).
 PDF statistics:
- 767 PDF objects out of 1000 (max. 8388607)
- 662 compressed objects within 7 object streams
- 240 named destinations out of 1000 (max. 500000)
- 199 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 839 PDF objects out of 1000 (max. 8388607)
+ 719 compressed objects within 8 object streams
+ 245 named destinations out of 1000 (max. 500000)
+ 207 words of extra memory for PDF output out of 10000 (max. 10000000)
 

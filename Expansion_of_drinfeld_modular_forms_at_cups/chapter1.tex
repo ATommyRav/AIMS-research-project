@@ -1,48 +1,30 @@
 \chapter{Introduction}
-\section{Notation}
-\begin{itemize}
-  \item $\mathbb{F}_q$ : Finite field of size $q$.
-  \item $A=\mathbb{F}_q[T]$ : ring of polynomials over $\mathbb{F}_q$ in indeterminate $T$.
-  \item $K=\mathbb{F}_q(T):$ Fraction field of $\mathbb{F}_q[T]$.
-  \item $[i]=T^{q^i}-T$.
-  \item $D_i=\prod\limits_{j=1}^i[j]^{q^{i-j}}$ for $i>0$ and $D_0=1$
-  \item $L_i=\prod\limits_{j=1}^i[j]$ for $i>0$ and $L_0=1$
-  %\item $\sum',\prod'$: respectively sum and product without the elements that make the denominator vanish 
-  %\item $\mathbb{P}^1(K):$ projective line over $K$.
-  \item $\tau:$ Frobenius morphism defined by $\tau(x)=x^q$
-  \item $\Gamma{\frak{(n)}=\{\gamma \in \operatorname{GL}(2,A) |\gamma \equiv\begin{pmatrix} 1 & 0 \\0 & 1      
-  \end{pmatrix}} \text{ mod } \frak{n}\}$ for a fixed ideal $\frak{n}$
-  \item $\Gamma_0{\frak{(n)}=\{\gamma \in \operatorname{GL}(2,A) |\gamma \equiv\begin{pmatrix} * & *\\ 0 & *      
-  \end{pmatrix}} \text{ mod } \frak{n}\}$ for a fixed ideal $\frak{n}$
-  \item $y=o(x)$ means $|y|<|x|$ 
-\end{itemize}
 
-\liam{General comments: right now there are lots of spelling and grammar issues throughout the paper. If you need help fixing those, I recommend asking someone more familiar with English to help or using AI to help with editing (I'm not usre what the AIMS policy on AI usage is).}
+In the 1800s, the study of elliptic functions and theta functions revealed the importance of some function with a specific transformation behaviour under certain discrete groups of matrices. In the 1840s, Eisenstein with the introduction of Eisenstein series gave the first concrete example of such functions, which are now known as modular forms.
 
-\tommy{I'll try to get suggestions from AI for the grammar and the phrasing As for AIMS policy, i think it should be fine as long as I don't copy the output directly into the file and use my own explanations and ideas.}
-
-In the 1800s, the study of elliptic functions and theta functions revealed the importance of some function with a specific transformation under some discrete groups of matrices. In the 1840s, Eisenstein with the introduction of Eisenstein series gave the first concrete example of such functions, which are now known as modular forms.
-
-Classical modular forms are holomorphic functions on the upper half-plane and holomorphic at "cusps", and for a fixed subgroup $\Gamma$ of $SL(2,\mathbb{Z})$, they satisfy the particular symmetric property $f\left( \begin{pmatrix}
-        a & b\\ c & d
-    \end{pmatrix}\cdot z  \right)= (cz +d)^kf(z)$, for every element $\gamma=\begin{pmatrix}
-        a & b\\ c & d
-    \end{pmatrix}\in \Gamma$, where the action $\gamma\cdot z$ is defined as $\begin{pmatrix}
-        a & b\\ c & d
-    \end{pmatrix}\cdot z= \dfrac{az+b}{cz+d}$ and is called the Möbius transformation. As these holomorphic functions are pseudo-invariant by the Möbius action, they enjoy the property of being $\mathbb{Z}$-periodic thus allowing them to have a Fourier expansion in the analytic parameter $e^{i2\pi z}$, one of the important features of these expansions resides in the fact that their coefficients encode arithmetic information about elliptic curves, which is what the modularity theorem states. The theory of modular forms has been generalized over different global fields and local fields. While some analogous properties and definitions are immediate, in certain settings the definition of holomorphy especially at cusps can be more delicate. 
+Classical modular forms are holomorphic functions on the upper half-plane and holomorphic at the "cusps", and for a fixed subgroup $\Gamma$ of $SL(2,\mathbb{Z})$, they satisfy the particular symmetric property
+\[ f\left( \begin{pmatrix}
+    a & b\\ c & d
+\end{pmatrix}\cdot z  \right)= (cz +d)^kf(z) \]
+for every element $\gamma=\begin{pmatrix}
+    a & b\\ c & d
+\end{pmatrix}\in \Gamma$, where the action $\gamma\cdot z$ is defined as $\begin{pmatrix}
+    a & b\\ c & d
+\end{pmatrix}\cdot z= \dfrac{az+b}{cz+d}$ and is called the Möbius transformation. As these holomorphic functions are pseudo-invariant under the Möbius action, they enjoy the property of being $n\mathbb{Z}$-periodic for some $n\in \mathbb{N}$ thus allowing them to have a Fourier expansion in the analytic parameter $e^{i2\pi z}$. An important feature of these expansions is that their coefficients encode arithmetic information about elliptic curves. The theory of modular forms has been generalised to other global fields and to local fields. While some analogous properties and definitions are immediate, in certain settings the definition of holomorphy especially at cusps can be more delicate. 
 
 
 %The theory of modular forms plays a central role in modern Number Theory and Arithmetic geometry as the high degree of symmetry of these forms provides arithmetic information necessary for the study of elliptic curve and acts as a bridge between Number theory, Geometry and Harmonic analysis. 
 
-Introduced by Vladimir Drinfeld in 1974 to prove the Langlands conjectures for $GL_2$ over global function fields, Drinfeld modules serve as the function field analogue to elliptic curves. On the other hand, the foundational theory of rank 2 Drinfeld modular forms, analogous to classical modular forms defined over the Drinfeld upper half-plane, was established by the work of Goss and Gekeler in \cite{Gekeler1986} and \cite{Gekeler1988}. Some of this foundational work includes cusp expansions in parameter $t$ which leads to a better understanding of properties such as the distribution of their zeros and their vanishing order at cusps \cite{GEKELER2012127}. Later , F. Breuer , D. Basson and R. Pink \cite{Basson2024} developed the theory of higher rank Drinfeld modular forms where they generalised the expansion at cusps on the Drinfeld Period domain using $u$-expansion (called $t$-expansion in Gekeler's work) and defined holomorphy at cusps as having a non-negative vanishing order in those expansions.
+Drinfeld modules, introduced by Vladimir \cite{drinfeld1974elliptic} in 1974 to prove the Langlands conjectures for $GL_2$ over global function fields, serve as the function field analogue to elliptic curves. On the other hand, the foundational theory of rank-$2$ Drinfeld modular forms, analogous to classical modular forms defined over the Drinfeld upper half-plane, was established by \cite{Goss1980PiAdicEisenstein} and \cite{Gekeler1986}.
+Some of this foundational work includes cusps expansions in parameter $t$, \cite{Gekeler1988}, which provide a means to determine their vanishing order at these cusps. Moreover, such expansions have been used to study the zero distribution of Eisenstein series associated with certain arithmetic subgroups, including the principal congruence subgroup \cite{GEKELER2012127}, which contribute to a deeper understanding of the geometry of these forms and related objects. Later, F. Breuer , D. Basson and R. Pink \cite{Basson2024} developed the theory of higher rank Drinfeld modular forms where they generalised the expansion at cusps on the Drinfeld period domain using $u$-expansion (called $t$-expansion in Gekeler's work) and defined holomorphy at cusps as having a non-negative vanishing order in those expansions.
 
-The main new results of this project are the zero locations for certain partial Eisenstein series associated with congruence subgroups which are not covered by previous works. However, before discussing that result, we provide an introduction to the theory of Drinfeld modular forms and their expansion at cusps, while relating them to Drinfeld modules.
+The main new results of this research project are the zero locations for certain partial Eisenstein series associated with congruence subgroups that are not covered by previous work. However, before discussing these results, we provide an introduction to the theory of Drinfeld modular forms and their expansion at cusps, while relating them to Drinfeld modules.
 
-The outline is as follows:\newline
-The rest of chapter 1 will provide brief review of function field arithmetic and some identities that will be used later in this project.\newline
+The outline of this thesis is as follows:\newline
+The rest of Chapter 1 will provide the notation used in the thesis, followed by a brief review of function field arithmetic and some identities that will be used later in the later chapter.\newline
 Chapter 2 introduces Rigid analytic geometry, focusing only on necessary tools for the definition of Drinfeld modular forms.\newline
-In chapter 3, we define Drinfeld modules and Drinfeld modular forms for $GL(r,A)$ and establish that the coefficents of Drinfeld modules are rank $q^h-1$ modular forms for some $h$.\newline
-Through chapter 4, we introduce rank 2 partial Eisenstein series $E^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)$ for $\Gamma(\frak{n})$ and then construct $S^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)=\sum\limits_{s \in \mathbb{F}_q^*} E^{(k)}_{\left(s\frac{u_1}{N},\frac{u_2}{N}\right)}(z)$ (for $k$ of the form $q^h-1$) which will be shown to be modular forms for $\Gamma'=\{\gamma\in \operatorname{GL}(2,A)\mid \gamma\equiv \begin{pmatrix}a&0\\0&d\end{pmatrix} \left(\mod\frak{n}\right) \text{ and }a,d\in \mathbb{F}_q^*\}$ and then give and prove a Theorem on their zero locations analogous to Gekeler's result on partial Eisenstein series of $\Gamma(\frak{n})$, then we give a few other results on the zeros of $H^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)=\sum\limits_{\gamma \in \Gamma(\frak{n}) \setminus \Gamma_0(\frak{n})} \left(E^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}|\gamma\right)(z)$ which are modular forms for $\Gamma_0(\frak{n})$.
+In Chapter 3, we define Drinfeld modules and Drinfeld modular forms for $GL(r,A)$ and establish some well know resluts about them, such as the coefficients of Drinfeld modules being rank-$r$ modular forms of weight $q^h-1$ for some $h$.\newline
+Through Chapter 4, we introduce rank-$2$ partial Eisenstein series $E^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)$ for $\Gamma(\mathfrak{n})$ and then construct $S^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)=\sum_{s \in \mathbb{F}_q^*} E^{(k)}_{\left(s\frac{u_1}{N},\frac{u_2}{N}\right)}(z)$ (for $k$ of the form $q^h-1$) which will be shown to be modular forms for $\Gamma'=\left\{\gamma\in \operatorname{GL}(2,A)\middle| \gamma\equiv \begin{pmatrix}a&0\\0&d\end{pmatrix} \pmod{\mathfrak{n}} \text{ and }a,d\in \mathbb{F}_q^*\right\}$ and then give and prove a new theorem on their zero locations analogous to Gekeler's result on partial Eisenstein series of $\Gamma(\mathfrak{n})$, we then give a few other results on the zeros of $\displaystyle H^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)=\sum_{\gamma \in \Gamma(\mathfrak{n}) \setminus \Gamma_0(\mathfrak{n})} \left(E^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}\middle|\gamma\right)(z)$ which are modular forms for $\Gamma_0(\mathfrak{n})$.
 
 
 
@@ -50,13 +32,8 @@ Through chapter 4, we introduce rank 2 partial Eisenstein series $E^{(k)}_{\left
 \section{Classical modular form}
 %\subsection{modular form}
 
-\liam{This definition does not refer to $\Gamma$ again after defining it; fix it}
-
-\tommy{fixed}
-
-
 \begin{defn}
-    Let $\Gamma' < SL_2(\mathbb{Z})$, a modular form of weight $k$ is a holomorphic function $f : \mathbb{H} \to \mathbb{C}$, where $\mathbb{H}=\{z\in \mathbb{C}\mid\mathcal{I}m(z)>0\}$, such that $f\left( \begin{pmatrix}
+    Let $\Gamma' < SL_2(\mathbb{Z})$, a modular form of weight $k$ is a holomorphic function $f : \mathbb{H} \to \mathbb{C}$, where $\mathbb{H}=\left\{z\in \mathbb{C}\mid\mathcal{I}m(z)>0\right\}$, such that $f\left( \begin{pmatrix}
         a & b\\ c & d
     \end{pmatrix}\cdot z  \right)= (cz +d)^kf(z)$, where $\begin{pmatrix}
         a & b\\ c & d
@@ -80,17 +57,33 @@ Through chapter 4, we introduce rank 2 partial Eisenstein series $E^{(k)}_{\left
 
 
 \begin{exa}
-    the Eisenstein series of weight $2k $ is defined as $G_{2k}(\tau)=\sum\limits_{(a,b)\in\mathbb{Z}^2}\frac{1}{(az +b)^{2k}}$ is a modular form $SL_2(\mathbb{Z}).$
+    the Eisenstein series of weight $2k $ is defined as $G_{2k}(\tau)=\sum_{(a,b)\in\mathbb{Z}^2}\frac{1}{(az +b)^{2k}}$ is a modular form $SL_2(\mathbb{Z}).$
 \end{exa}
 \end{comment}
+\section{Notation}
+\begin{itemize}
+  \item $\mathbb{F}_q$ : Finite field of size $q$.
+  \item $A=\mathbb{F}_q[T]$ : ring of polynomials over $\mathbb{F}_q$ in the indeterminate $T$.
+  \item $K=\mathbb{F}_q(T):$ Fraction field of $\mathbb{F}_q[T]$.
+  \item ${[}i{]}=T^{q^i}-T$.
+  \item $D_i = \displaystyle \prod_{j=1}^i[j]^{q^{i-j}}$ for $i>0$ and $D_0=1$
+  \item $L_i = \displaystyle \prod_{j=1}^i[j]$ for $i>0$ and $L_0=1$
+  %\item $\sum',\prod'$: respectively sum and product without the elements that make the denominator vanish 
+  %\item $\mathbb{P}^1(K):$ projective line over $K$.
+  \item $\tau:$ Frobenius morphism defined by $\tau(x)=x^q$
+  \item $\Gamma{\mathfrak{(n)}}=\left\{\gamma \in \operatorname{GL}(2,A) \middle|\gamma \equiv\begin{pmatrix} 1 & 0 \\0 & 1      
+  \end{pmatrix} \text{ mod } \mathfrak{n}\right\}$ for a fixed ideal $\mathfrak{n}$
+  \item $\Gamma_0{\mathfrak{(n)}}=\left\{\gamma \in \operatorname{GL}(2,A) \,\middle|\, \gamma \equiv\begin{pmatrix} * & *\\ 0 & *      
+  \end{pmatrix} \text{ mod } \mathfrak{n}\right\}$ for a fixed ideal $\mathfrak{n}$
+  \item $y=o(x)$ means $|y|<|x|$ 
+\end{itemize}
 
-
-\section{Review on function field and polynomials}
-In the Drinfeld setting, we work over the function field $\mathbb{F}_q(T)$ (the analogue of $\mathbb{Q}$) for a fixed prime power $q$, Consequently, a field of positive characteristic. It is necessary to develop analytic and algebraic theory analogous to $\mathbb{C}$ in order to define the Drinfeld upper half-plane (the analogue of $\mathbb{H})$ and perform computations on it.
+\section{Review on function field arithmetic}
+In the Drinfeld setting, we work over the function field $\mathbb{F}_q(T)$ (the analogue of $\mathbb{Q}$) for a fixed prime power $q$, Consequently, we work over a field of positive characteristic. It is necessary to develop analytic and algebraic theory analogous to $\mathbb{C}$ in order to define the Drinfeld upper half-plane (the analogue of $\mathbb{H})$ and perform computations on it.
 Before elaborating on what Drinfeld modular forms are and their properties, we need to review and construct some tools and structures necessary for their definition.
 
 \begin{defn}\cite{Stichtenoth2009}
-    Let $K$ be a field, a field $F/K$ is called an algebraic function field if there exists $x\in F$ transcendental over $K$ such that $F$ is a finite extension of $K(x)$. $F$ is said to be a rational function field if $F=K(x)$.
+    Let $K$ be a field. A field $F/K$ is called an algebraic function field if there exists $x\in F$ transcendental over $K$ such that $F$ is a finite extension of $K(x)$. $F$ is said to be a rational function field if $F=K(x)$.
 \end{defn}
 \begin{rem}
     In this thesis, we consider only rational function fields.
@@ -101,7 +94,7 @@ Before elaborating on what Drinfeld modular forms are and their properties, we n
 \end{exa}
 
 \begin{defn}\cite{Stichtenoth2009}
-    A valuation ring $\mathcal{O}$ of a function field $F/K$ is a ring with the following properties :
+    A valuation ring $\mathcal{O}$ of a function field $F/K$ is a ring with the following properties
 \begin{enumerate}[label=(\roman*)]
      
     \item $K\subsetneq\mathcal{O}\subsetneq F$.
@@ -111,32 +104,30 @@ Before elaborating on what Drinfeld modular forms are and their properties, we n
 
 \end{defn}
 
-\begin{pro}\label{pro:valuation}
-    Let $\mathcal{O}$ be a valuation ring of $F/K$  then $\mathcal{O}$ is a local ring of maximal ideal $\frak{p}=\mathcal{O}\setminus \mathcal{O^*}$
+\begin{pro}\label{pro:valuation}\cite{Stichtenoth2009}
+    Let $\mathcal{O}$ be a valuation ring of $F/K$. Then, $\mathcal{O}$ is a local ring of maximal ideal $\mathfrak{p}=\mathcal{O}\setminus \mathcal{O^*}$, where $\mathcal{O}^*$ is the set of invertible elements of $\mathcal{O}$.
 \end{pro}
 \begin{proof}
-    We merly have to prove that $\mathcal{O}\setminus \mathcal{O}^*$ is closed under addition since it already has the multiplicative property of an ideal and every ideal is included in that set.
-    Let $x,y \in \mathcal{O}\setminus \mathcal{O}^*$, we have $\frac{x}{y}\in \mathcal{O}$ or $\frac{y}{x}\in \mathcal{O}$, suppose $\frac{y}{x}\in \mathcal{O}$ we have $x+y = x(1+\frac{y}{x})$ and since $x\in \mathcal{O}\setminus \mathcal{O}^{*}$ and $1+\frac{y}{x} \in \mathcal{O}$ we have $x+y \in \mathcal{O}\setminus \mathcal{O}^{*}$ thus $\frak{p}=\mathcal{O}\setminus\mathcal{O}^{*}$ is the maximal ideal.
+    We merely have to prove that $\mathcal{O}\setminus \mathcal{O}^*$ is closed under addition since it already has the multiplicative property of an ideal and every ideal is contained in that set.
+    Let $x,y \in \mathcal{O}\setminus \mathcal{O}^*$. We have $\frac{x}{y}\in \mathcal{O}$ or $\frac{y}{x}\in \mathcal{O}$, suppose $\frac{y}{x}\in \mathcal{O}$ we have $x+y = x(1+\frac{y}{x})$. Furthermore, since $x\in \mathcal{O}\setminus \mathcal{O}^{*}$ and $1+\frac{y}{x} \in \mathcal{O}$ we have $x+y \in \mathcal{O}\setminus \mathcal{O}^{*}$ thus $\mathfrak{p}=\mathcal{O}\setminus\mathcal{O}^{*}$ is the maximal ideal.
 \end{proof}
 \begin{rem}
-    The maximal ideal of a valuation ring is called its place; we denote by $\mathcal{O}_{\frak{p}}$ the valuation ring associated with the place $\frak{p}$. If $F/K$ is an algebraic function field $\mathcal{O}_\frak{p}$ is called a discrete valuation ring.
+    The maximal ideal of a valuation ring is called its place; we denote by $\mathcal{O}_{\mathfrak{p}}$ the valuation ring associated with the place $\mathfrak{p}$. If $F/K$ is an algebraic function field $\mathcal{O}_\mathfrak{p}$ is called a discrete valuation ring.
 \end{rem}
 \begin{pro}\cite[Theorem 1.1.6]{Stichtenoth2009}\label{pro:principal}
-    Let $\mathcal{O}_\frak{p}$ be a discrete valuation ring then we have:
-    \begin{enumerate}[label=(\roman*)]
-         
-    
-     \item$\frak{p}$ is principal, 
-     \item if $\frak{p}$ is of the form $\pi \mathcal{O}$ for some $\pi \in \mathcal{O}$ then for all $x\in F$, $x$ can be written as $x=w\pi^n$ where $w\in \mathcal{O}^*$,
-    \item $\mathcal{O}_\frak{p}$ is a principal ideal domain and every non-zero ideal $I$ is of the form $I=\pi^{n}\mathcal{O}_\frak{p}$.
+    Let $\mathcal{O}_\mathfrak{p}$ be a discrete valuation ring. Then, we have
+    \begin{enumerate}[label=(\roman*)]    
+     \item$\mathfrak{p}$ is principal, 
+     \item if $\mathfrak{p}$ is of the form $\pi \mathcal{O}$ for some $\pi \in \mathcal{O}$ then for all $x\in F$, $x$ can be written as $x=w\pi^n$ where $w\in \mathcal{O}^*$,
+    \item $\mathcal{O}_\mathfrak{p}$ is a principal ideal domain and every non-zero ideal $I$ is of the form $I=\pi^{n}\mathcal{O}_\mathfrak{p}$.
     \end{enumerate}
 \end{pro}
 
 \begin{rem}
-    For the maximal ideal $\frak{p}$ of a valuation ring $\mathcal{O}_\frak{p}$ we call $\pi \in \mathcal{O}_\frak{p}$ a uniformizer such that $(\pi)=\frak{p}$.  
+    For the maximal ideal $\mathfrak{p}$ of a valuation ring $\mathcal{O}_\mathfrak{p}$ we call $\pi \in \mathcal{O}_\mathfrak{p}$ a uniformizer such that $(\pi)=\mathfrak{p}$.  
 \end{rem}
 \begin{defn}\cite{Stichtenoth2009}
-    A discrete valuation of $F/K$ is a map $\nu_\frak{p}:F\to \mathbb{Z} \cup \infty$ such that :
+    A discrete valuation of $F/K$ is a map $\nu_\mathfrak{p}:F\to \mathbb{Z} \cup \infty$ such that:
     \begin{enumerate}[label=(\roman*)]
          
     
@@ -148,63 +139,60 @@ Before elaborating on what Drinfeld modular forms are and their properties, we n
 \end{defn}
 
 \begin{rem}
-    Valuation rings are naturally endowed with a discrete valuation $\nu_\frak{p}$
-    such that $\nu_\frak{p}(x)=n$ where $n$ is the unique $n$ such that $x=a\pi^n$ where $a\in \mathcal{O}_\frak{p}^*$.
+    Valuation rings are naturally endowed with a discrete valuation $\nu_\mathfrak{p}$
+    such that $\nu_\mathfrak{p}(x)=n$ where $n$ is the unique $n$ such that $x=a\pi^n$ where $a\in \mathcal{O}_\mathfrak{p}^*$.
 \end{rem}
 
 \begin{defn}\label{def:projetcive_line}
-    Let $K$ be a field, the projective space $\mathbb{P}^{n}(K)$ of dimension $n$ over $K$ is defined as the quotient set $({K^{n+1}\setminus \{(0,...,0)\}})/\sim$ where $(x_1,...,x_{n+1})\sim (y_1,...,y_{n+1})$ if there exists a $k\in K$ such that $(x_1,...,x_{n+1})=k(y_1,...,y_{n+1})$ (homogeneous coordinate, we generally write $(x_1:...:x_{n+1})$ to avoid confusion with the elements of $K^{n+1}$. The
- homogeneous coordinate $(x_1:...:x_{n+1})$ can be "normalised" by scaling the last coordinate as one :for $x_{n+1}\neq 0$, $(x_1:...:x_{n+1})=x_{n+1}(\frac{x_1}{x_{n+1}}:...:1)=(\frac{x_{1}}{x_{n+1}}:...:1)$, for $x_{n+1}=0$ the points $(x_1:...:x_n:0)$ are called the points at infinity, if we embed ourselves in $K^{n+1}$ the points of $\mathbb{P}^{n}(K)$ are lines, and the scaling can be seen intuitively  as "projecting" the point which is a line passing through the origin, to the intersection of those lines with the hyperplane defined as $\{(x_1,...,x_{n+1})\in K^{n+1}|x_{n+1}=1\}$.
+    Let $K$ be a field. The projective space $\mathbb{P}^{n}(K)$ of dimension $n$ over $K$ is defined as the quotient set $({K^{n+1}\setminus \left\{(0,\dotsc ,0)\right\}})/\sim$, where $(x_1,\dotsc ,x_{n+1})\sim (y_1,\dotsc ,y_{n+1})$ if there exists a $k\in K$ such that $(x_1,\dotsc ,x_{n+1})=k(y_1,\dotsc ,y_{n+1})$ (homogeneous coordinate). We generally write $(x_1:\dotsc :x_{n+1})$ to avoid confusion with the elements of $K^{n+1}$. The homogeneous coordinate $(x_1:\dotsb :x_{n+1})$ can be "normalised" by scaling the last coordinate as one. For $x_{n+1}\neq 0$, $(x_1:\dotsb :x_{n+1})=x_{n+1}\left(\frac{x_1}{x_{n+1}}:\dotsb :1\right)=\left(\frac{x_{1}}{x_{n+1}}:\dotsb :1\right)$, for $x_{n+1}=0$. The points $(x_1:\dotsb :x_n:0)$ are called the points at infinity. If we embed ourself in $K^{n+1}$ the points of $\mathbb{P}^{n}(K)$ are lines, and the scaling can be seen intuitively  as "projecting" the point which is a line passing through the origin, to the intersection of those lines with the hyperplane defined as $\left\{(x_1,\dotsc ,x_{n+1})\in K^{n+1}|x_{n+1}=1\right\}$.
 \end{defn}
 \begin{rem}
     The projective space of dimension one is called the projective line.
 \end{rem}
 \begin{rem}
-    Since a place is generated by only one element, we can associate it with a polynomial or an inverse of a polynomial in $T$.
-    If we embed ourselves in the projective space, we say that $\mathbb{F}_q(T)$ is the field of functions over the projective line $\mathbb{F}_q\cup\infty=\mathbb{P}^1(\mathbb{F}_q)$.
+    Since a place is generated by a single element, we can associate it with a polynomial or the reciprocal of a polynomial in $T$.
+    If we work in the projective space, we say that $\mathbb{F}_q(T)$ is the field of rational functions on the projective line $\mathbb{F}_q\cup\infty=\mathbb{P}^1(\mathbb{F}_q)$.
 \end{rem}
 
 \begin{pro}\label{pro:F_q_linear}
-    Let $f$ be a formal series such that $f$ is $\mathbb{F}_q$-linear as a map. then $f=\sum\limits_{i\geq 0}a_iX^{q^i}$ where $q=p^n$ and $p$ prime.
+    Let $f$ be an $\mathbb{F}_q$-linear formal power series. Then, $f=\sum_{i\geq 0}a_iX^{q^i}$ where $q=p^n$ and $p$ is prime.
 \end{pro}
 \begin{proof}
-    We have $f(X+Y)=f(X)+f(Y)$, so $f=\sum\limits_{i\geq 0}a_i(X+Y)^{k_i}=\sum\limits_{i\geq 0}a_i(X)^{k_i}+\sum\limits_{i\geq 0}a_i(Y)^{k_i}$ such that $a_i\neq 0$, from that, since only $(X+Y)^{k_i}$ can contribute to the monomial in $X,Y$ of degree $k_i$ on right side, we have $(X+Y)^{k_i}=X^{k_i}+Y^{k_i}$ 
-    therefore $\binom{k_i}{j}\equiv 0\mod p$ for $j\notin\{ k_i,0\}$ therefore we have $\binom{k_i}{1}=k_i\equiv0\mod p$ hence $pr_1=k_i$. Hence, $(X+Y)^{pr_1}=(X^p+Y^p)^{r_1}$. By doing the same reasoning, we get $r=pr_2$ thus $k_i=p^2r_2$ and by iterating this process, we finally get $k_i=p^m$.
-    \newline
-    Now since $f$ is $\mathbb{F}_q$ linear, we get $(\lambda X)^{p^m}=\lambda^{p^m}X^{p^m}$ for $\lambda \in \mathbb{F}_q$ so $\lambda$ is a root of $P=X^{p^m}-X$ so from finite field extension theory we get $\mathbb{F}_q=\mathbb{F}_{p^{n}}\subset \mathbb{F}_{p^m}$ and in particular $n|m$ this $k_i$ is of the form $p^{nt}=q^t$ proving the Proposition.    
+    We have $f(X+Y)=f(X)+f(Y)$. So, $f=\sum_{i\geq 0}a_i(X+Y)^{k_i}=\sum_{i\geq 0}a_i(X)^{k_i}+\sum_{i\geq 0}a_i(Y)^{k_i}$ such that $a_i\neq 0$. If $k_i=1$ we have $k_i=1=q^0$. If  $k_i\neq1$, since only $(X+Y)^{k_i}$ can contribute to the monomial in $X,Y$ of degree $k_i$ on the right-hand side, we have $(X+Y)^{k_i}=X^{k_i}+Y^{k_i}$. 
+    Therefore $\binom{k_i}{j}\equiv 0\mod p$ for $j\notin\left\{ k_i,0\right\}$. Then, we have $\binom{k_i}{1}=k_i\equiv0\mod p$ hence $pr_1=k_i$. Thus, $(X^{pr_1}+Y^{pr_1})=(X+Y)^{pr_1}=(X^p+Y^p)^{r_1}$. By repeating the argument for $r_1$ and iterating, we eventually get $k_i=p^m$.
+    Now since $f$ is $\mathbb{F}_q$ linear, we get $(\lambda X)^{p^m}=\lambda^{p^m}X^{p^m}$ for $\lambda \in \mathbb{F}_q$. So $\lambda$ is a root of $P=X^{p^m}-X$. Hence, by finite-field extension theory, $\mathbb{F}_q=\mathbb{F}_{p^{n}}\subset \mathbb{F}_{p^m}$; in particular $n|m$ this $k_i$ is of the form $p^{nt}=q^t$ which proves the Proposition.
 \end{proof}
 \begin{rem}
-    The field extension theory result used in the proof of the above Proposition is elementary: the argument of the proof uses uniqueness of root of polynomial in the algebraic closure for the inclusion $\mathbb{F}_{p^{n}}\subset \mathbb{F}_{p^m}$ and field extension being vector space over the base field for $n|m$. For the details, we refer the reader to  \cite{Lidl_Niederreiter_1996}.
+    The result from finite-field theory used in the proof of the above proposition is elementary. The argument of the proof uses the uniqueness of the root of a polynomial in the algebraic closure for the inclusion $\mathbb{F}_{p^{n}}\subset \mathbb{F}_{p^m}$ and the fact that s field extension is a vector space over its base field for $n\mid m$.
+    For the details, we refer the reader to  \cite{Lidl_Niederreiter_1994}.
 \end{rem}
 \begin{comment}
 \begin{pro}
-    We have $\prod\limits_{\substack{a\in A \\\deg(a)\leq n}}(a-X)=\sum\limits_{i=0}^{n+1}\ d_iX^{q^i}$
+    We have $\prod_{\substack{a\in A \\\deg(a)\leq n}}(a-X)=\sum_{i=0}^{n+1}\ d_iX^{q^i}$
 \end{pro}
 \begin{proof}
-    by induction,Let us pose $P_n(X)=\prod\limits_{\deg(a)\leq n}(a-X)$, 
+    by induction,Let us pose $P_n(X)=\prod_{\deg(a)\leq n}(a-X)$, 
     
     we have 
-    $P_0(X)=\prod\limits_{\deg(a)\leq 0}(a-X)=\prod\limits_{a\in\mathbb{F}_q}(a-X)$, since the roots of this polynomial all satisfy $a^q-a=0$ they are all roots of the polynomial $X^q-X$ therefore $P_0|X^q-X$ and since they have the same degree, we have $P_0=X^q-X$
+    $P_0(X)=\prod_{\deg(a)\leq 0}(a-X)=\prod_{a\in\mathbb{F}_q}(a-X)$, since the roots of this polynomial all satisfy $a^q-a=0$ they are all roots of the polynomial $X^q-X$ therefore $P_0|X^q-X$ and since they have the same degree, we have $P_0=X^q-X$
 
-    now suppose $P_{n-1}(X)=\prod\limits_{\substack{a\in A \\\deg(a)\leq n-1}}(a-X)=\sum\limits_{i=0}^{n-1}\ d_iX^{q^i}$,
+    now suppose $P_{n-1}(X)=\prod_{\substack{a\in A \\\deg(a)\leq n-1}}(a-X)=\sum_{i=0}^{n-1}\ d_iX^{q^i}$,
     
-    we have  $P_{n}(X)=\prod\limits_{\substack{a\in A \\\deg(a)\leq n\\}}(a-X)=\prod\limits_{c\in\mathbb{F}_q}\prod\limits_{\substack{a\in A \\\deg(b)\leq {n-1}}}(cT^{n}+b-X)$ 
+    and since $\prod_{\substack{a\in A \\\deg(b)\leq {n-1}}}(cT^n+b-X)=P_{n-1}(X-cT^n)$,
     
-    and since $\prod\limits_{\substack{a\in A \\\deg(b)\leq {n-1}}}(cT^n+b-X)=P_{n-1}(X-cT^n)$,
-    
-    we have $P_n(X)=\prod\limits_{c\in\mathbb{F}_q}P_{n-1}(X-cT^n)$ and by our induction hypothesis we have the power of $X$ in $P_{n-1}$ are of the form $q^i$ so $P_{n-1}$ is $\mathbb{F_q}$ linear so $P_{n-1}(X-cT^n)=P_{n-1}(X)-cP_{n-1}(T^{n})$ then we have
+    we have $P_n(X)=\prod_{c\in\mathbb{F}_q}P_{n-1}(X-cT^n)$ and by our induction hypothesis we have the power of $X$ in $P_{n-1}$ are of the form $q^i$ so $P_{n-1}$ is $\mathbb{F_q}$ linear so $P_{n-1}(X-cT^n)=P_{n-1}(X)-cP_{n-1}(T^{n})$ then we have
 
-    $P_n(X)=\prod\limits_{c\in\mathbb{F}_q}(P_{n-1}(X)-cP_{n-1}(T^{n}))$
+    $P_n(X)=\prod_{c\in\mathbb{F}_q}(P_{n-1}(X)-cP_{n-1}(T^{n}))$
     
     $P_{n}=\left(P_{n-1}(X)\right)^q-P_{n-1}(X)(P_{n-1}(T^{n}))^{q-1}$
 
     $P_{n}=P_{n-1}(X^q)-P_{n-1}(X)(P_{n-1}(T^{n}))^{q-1}$
     
-    hence $\prod\limits_{\deg(a)\leq n}(a-X)=P_n(X)=\sum\limits_{i=0}^{n+1}\ d_iX^{q^i}$
+    hence $\prod_{\deg(a)\leq n}(a-X)=P_n(X)=\sum_{i=0}^{n+1}\ d_iX^{q^i}$
     
 \end{proof}
 \begin{cor}
-    We have $X\prod\limits_{\substack{a\in A \\\deg(a)\leq n}}(1-\frac{X}{a})=\sum\limits_{i=0}^n\alpha_iX^{q^i}$ for some $\alpha_i\in K$
+    We have $X\prod_{\substack{a\in A \\\deg(a)\leq n}}(1-\frac{X}{a})=\sum_{i=0}^n\alpha_iX^{q^i}$ for some $\alpha_i\in K$
 \end{cor}
 \begin{proof}
     the resultat is immediate from 1.3.2
@@ -213,45 +201,41 @@ Before elaborating on what Drinfeld modular forms are and their properties, we n
 \end{comment}
 
 \begin{pro}\label{pro:formal_inverse}
-    Let $f(X)$ be formal series over some field $\mathbb{F}$, if $f(0)=0$ and $f'(0)\neq 0 $  then there exists a formal series $g(X)\in \mathbb{F}[[X]]$ such that $g(f(X))=f(g(X))=X$ (i.e., $g$ is the inverse of $f$).
+    Let $f(X)$ be formal power series over some field $\mathbb{F}$. If $f(0)=0$ and $f'(0)\neq 0 $  then there exists a formal series $g(X)\in \mathbb{F}[[X]]$ such that $g(f(X))=f(g(X))=X$ (i.e., $g$ is the inverse of $f$).
 \end{pro}
 \begin{proof}
-Since $f(0)=0\neq f'(0)$, we have :
-$f(X)=\sum\limits_{n\geq1} a_nX^n$ (we can assume without loss of generality that $a_1=1$)
+Since $f(0)=0\neq f'(0)$, we have 
+$f(X)=\sum_{n\geq1} a_nX^n$ (we can assume without loss of generality that $a_1=1$)
 Now let us construct the inverse $g(X)$ such that $f(g(X))=X$,
-\newline Set $g(X)=\sum\limits_{n\geq1} b_nX^n$,we  will construct the $b_i$ such that :
-$$f(g(X))= g(X) + a_2g(X)^2+...+a_ng(X)^n+...=X$$  
-In the above equation, we can see that the only terms which contribute to the coefficients of  $X$(on the right side of the equation) are the terms from $g(X)$ since $X^2$ divides $(g(X))^n $ for all $ n\geq2$. So we can determine $b_1$, now the terms which contribute to the coefficient of $X^n$ are at most the first $n-i$ coefficients of the $(g(X))^{i}$ which only depend on $b_1,...,b_{n-i} $,  so we get $P(b_1,...,b_n)=0\cdot X^n=0$ where $P$ is a finite degree polynomial which is also a polynomial of degree $1$ in $b_n$ (since $b_n$ appear only on the coefficient we get from $g(X)$ and not in the coefficient we get from the $g(X)^{n-j}$ with $j\neq 0$ because only the $n-j$ terms from $(g(X))^j$ can contribute the coefficient of a power of $X^n$ ) so we can compute $b_n$ by knowing $b_1,...,b_{n-1}$,in other words $b_n=Q(b_1,...,b_{n-1})$ where $Q\in K[X_1,...,X_{n-1}]$ hence we can compute all the coefficients $b_i$ recursively thus the construction of the inverse $g$ such that $f(g(X))=X$ 
-we have $f'(g(X))g'(X)=(f(g(X)))'=1$ so $g'(0)\neq 0$ and since $b_0=0$, from the above proof, there is a $g^{-1}(X)$ such that $g(g^{-1}(X))=X$ then $g(f(X))=g(f(g(g^{-1}(X))))=g(g^{-1}(X))=X$ hence $f(g(X))=g(f(X))=X$.  
+\newline Set $g(X)=\sum_{n\geq1} b_nX^n$,we  will construct the $b_i$ such that :
+$$f(g(X))= g(X) + a_2g(X)^2+\dotsb +a_ng(X)^n+\dotsb =X$$  
+In the above equation, we can see that the only terms which contribute to the coefficients of  $X$(on the right-hand side of the equation) are the terms from $g(X)$ since $X^2$ divides $(g(X))^n $ for all $ n\geq2$. Hence, we can determine $b_1$, now the terms which contribute to the coefficient of $X^n$ are at most the first $n-i$ coefficients of the $(g(X))^{i}$ which only depend on $b_1,\dotsc ,b_{n-i} $.  Thus, we get $P(b_1,\dotsc ,b_n)=0\cdot X^n=0$ where $P$ is a finite degree polynomial which is also a polynomial of degree $1$ in $b_n$ (since $b_n$ appears only in the coefficient we get from $g(X)$ and not in the coefficient we get from the $g(X)^{n-j}$ with $j\neq 0$ because only the $n-j$ terms from $(g(X))^j$ can contribute to the coefficient of a power of $X^n$). It follows that we can compute $b_n$ by knowing $b_1,\dotsc ,b_{n-1}$, in other words $b_n=Q(b_1,\dotsc ,b_{n-1})$ where $Q\in K[X_1,\dotsc ,X_{n-1}]$. Consequently, we can compute all the coefficients $b_i$ recursively, which construct a series $g$ with $f(g(X))=X$. 
+We have $f'(g(X))g'(X)=(f(g(X)))'=1$ so $g'(0)\neq 0$. Furthermore, since $b_0=0$, from the above proof, there is a $g^{-1}(X)$ such that $g(g^{-1}(X))=X$ then $g(f(X))=g(f(g(g^{-1}(X))))=g(g^{-1}(X))=X$ hence $f(g(X))=g(f(X))=X$.  
 \end{proof}
 \begin{rem}\label{rem:Fq_sum_q^i}
-     We can easily verify that $g$, the inverse of $f$ above, is $\mathbb{F}_q$-linear; hence, from Proposition \ref{pro:F_q_linear}, $g$ is also of the form $\sum\limits_{i\geq 0}\beta_iz^{q^i}$.
+     We can easily verify that $g$, the inverse of $f$ above, is $\mathbb{F}_q$-linear; hence, from Proposition \ref{pro:F_q_linear}, $g$ is also of the form $\sum_{i\geq 0}\beta_iz^{q^i}$.
 \end{rem}
 \begin{pro}\label{pro:group}
-    Let $l\in \mathbb{N}$ We have the following equality :
+    Let $l\in \mathbb{N}$. We have the following equalities :
     \begin{enumerate}[label=(\roman*)]
-         
-    
-    \item $\sum\limits_{s\in \mathbb{F}_q^*}s^{l}=\begin{cases}
-        -1 \text{   if } q-1| l \\
-        0 \text{    if } q-1 \nmid l
+    \item $ \displaystyle\sum_{s\in \mathbb{F}_q^*}s^{l}=\begin{cases}
+       -1 & \text{if } (q-1) \mid l, \\
+\phantom{-}0 & \text{if } (q-1) \nmid l.
     \end{cases}$
-    \item For $s\in \mathbb{F}^*_q$, $\prod\limits_{\substack{c\in \mathbb{F}^*_q\\c\neq s}}\left( X-cY \right)=\sum\limits_{i=0}^{q-2}(s)^{i}Y^iX^{q-2-i}$
+    \item For $s\in \mathbb{F}^*_q$, $ \displaystyle\prod_{\substack{c\in \mathbb{F}^*_q\\c\neq s}}\left( X-cY \right)=\sum_{i=0}^{q-2}(s)^{i}Y^iX^{q-2-i}$
     \end{enumerate}
 \end{pro}
 \begin{proof}
-
-
 For (i), %first we can assume that $l<q-1$ since $l$ can be written as $(q-1)l'+l_0$ by euclidean division and we will get $s^{l}=s^{l_0}$ 
-Suppose $q-1 \nmid l$, then $l$ can be written as $(q-1)l'+l_0$ where $0<l_0<q-1$. Since $\mathbb{F}_q^*$ is a cyclic group, there is a generator $g\in \mathbb{F}_q^*$ such that for all $s\in \mathbb{F}_q^*$, there is an $i\in\mathbb{N}$ such that $s=g^i$ and we have $g^l=g^{(q-1)l'+l_0}=g^{l_0}\neq 1$ so $\sum\limits_{s\in \mathbb{F}_q^*}s^{l}=\sum\limits_{i=0}^{q-2}(g^{l})^i=\frac{1-g^{l(q-1)}}{1-g^l}=\frac{1-1}{1-g^l}=0$.\newline Now suppose $q-1|l$, we have $s^l=1$ for all $s\in \mathbb{F}_q^*$ and $\sum\limits_{i=0}^{q-2}1=1+...+1=-1$ ($q-1$ times the sum of $1$).
+Suppose $q-1 \nmid l$. Then $l$ can be written as $(q-1)l'+l_0$ where $0<l_0<q-1$. Since $\mathbb{F}_q^*$ is a cyclic group, there is a generator $g\in \mathbb{F}_q^*$ such that for all $s\in \mathbb{F}_q^*$, there is an $i\in\mathbb{N}$ such that $s=g^i$ and we have $g^l=g^{(q-1)l'+l_0}=g^{l_0}\neq 1$. Hence, $\sum_{s\in \mathbb{F}_q^*}s^{l}=\sum_{i=0}^{q-2}(g^{l})^i=\frac{1-g^{l(q-1)}}{1-g^l}=\frac{1-1}{1-g^l}=0$.
 
-  For (ii) ,$\prod\limits_{\substack{c\in \mathbb{F}^*_q\\c\neq s}}\left( X-cY \right)=\frac{\prod\limits_{\substack{c\in \mathbb{F}_q}}\left( X-cY \right)}{X(X-sY)}$ but  we know that :\newline 
-  $\prod\limits_{\substack{c\in \mathbb{F}_q}}\left( X-cY \right)=Y^q\prod\limits_{\substack{c\in \mathbb{F}_q}}\left( \frac{X}{Y}-c \right)=Y^q\left( \frac{X^q}{Y^q}-\frac{X}{Y}\right)=X^q-XY^{q-1}=X(X^{q-1}-Y^{q-1})$ 
-  \newline
-  so $\prod\limits_{\substack{c\in \mathbb{F}_q}}\left( X-cY \right)=X(X^{q-1}-(sY)^{q-1})=X(X-sY)\sum\limits_{i=0}^{q-2}(s)^{i}Y^iX^{q-2-i}$
+Now suppose $q-1\mid l$. Then $s^l=1$ for all $s\in \mathbb{F}_q^*$ and $\sum_{i=0}^{q-2}1=1+\dotsb +1=-1$ (the sum of $q-1$ copies of $1$). 
+For (ii), $\prod_{\substack{c\in \mathbb{F}^*_q\\c\neq s}}\left( X-cY \right)=\frac{\prod_{\substack{c\in \mathbb{F}_q}}\left( X-cY \right)}{X(X-sY)}$ ,but  we know that 
+\[ \prod_{\substack{c\in \mathbb{F}_q}}\left( X-cY \right)=Y^q\prod_{\substack{c\in \mathbb{F}_q}}\left( \frac{X}{Y}-c \right) = Y^q\left( \frac{X^q}{Y^q}-\frac{X}{Y}\right)=X^q-XY^{q-1}=X(X^{q-1}-Y^{q-1}) \]
+so
+\[ \prod_{\substack{c\in \mathbb{F}_q}}\left( X-cY \right)=X(X^{q-1}-(sY)^{q-1}) = X(X-sY)\sum_{i=0}^{q-2}(s)^{i}Y^iX^{q-2-i} \]
 hence
-\newline
-$$\prod\limits_{\substack{c\in \mathbb{F}_q^*\\c\neq s}}\left( X-cY \right)=\frac{X(X-sY)\sum\limits_{i=0}^{q-2}(s)^{i}Y^iX^{q-2-i}}{X(X-sY)}=\sum\limits_{i=0}^{q-2}(s)^{i}Y^iX^{q-2-i}$$
+$$\prod_{\substack{c\in \mathbb{F}_q^*\\c\neq s}}\left( X-cY \right)=\frac{X(X-sY)\sum_{i=0}^{q-2}(s)^{i}Y^iX^{q-2-i}}{X(X-sY)}=\sum_{i=0}^{q-2}(s)^{i}Y^iX^{q-2-i}$$
 \end{proof}
 
 
@@ -266,14 +250,14 @@ and the line spacing, paragraph indentation,
 and paragraph spacing are set in the preamble for you, 
 according to AIMS house style.
 
-This is a textual citation \citet{shannon44}. And this is a parenthetical citation \citep{shannon44}. You probably want to use the latter more often.
+This is a textual citation \citet{shannon44}. Furthermore  this is a parenthetical citation \citep{shannon44}. You probably want to use the latter more often.
 
 \section{Moving On}
 Let's demonstrate a figure by looking at Fig.~\ref{bandwidth}. 
 
 \begin{figure}[!h]
 % Use "\centering" in floats (figure, table), but if you need to center
-% some text (why?) use "\begin{center}...\end{center}".
+% some text (why?) use "\begin{center}\dotsc \end{center}".
 \centering 
 % Figure environments same as 0.8 * \textwidth please
 % That does not necessarily mean the actual picture size,
