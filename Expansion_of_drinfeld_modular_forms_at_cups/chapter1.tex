@@ -1,8 +1,8 @@
 \chapter{Introduction}
 
-In the 1800s, the study of elliptic functions and theta functions revealed the importance of some function with a specific transformation behaviour under certain discrete groups of matrices. In the 1840s, Eisenstein with the introduction of Eisenstein series gave the first concrete example of such functions, which are now known as modular forms.
+In the 1800s, the study of elliptic functions and theta functions revealed the importance of some function with a specific transformation behaviour under certain discrete groups of matrices. In the 1840s, Eisenstein, with the introduction of Eisenstein series gave the first concrete example of such functions, which are now known as modular forms.
 
-Classical modular forms are holomorphic functions on the upper half-plane and holomorphic at the "cusps", and for a fixed subgroup $\Gamma$ of $SL(2,\mathbb{Z})$, they satisfy the particular symmetric property
+Classical modular forms are holomorphic functions on the upper half-plane and holomorphic at the "cusps", and for a fixed subgroup $\Gamma$ of $SL(2,\mathbb{Z})$, they satisfy the particular symmetry property
 \[ f\left( \begin{pmatrix}
     a & b\\ c & d
 \end{pmatrix}\cdot z  \right)= (cz +d)^kf(z) \]
@@ -10,13 +10,13 @@ for every element $\gamma=\begin{pmatrix}
     a & b\\ c & d
 \end{pmatrix}\in \Gamma$, where the action $\gamma\cdot z$ is defined as $\begin{pmatrix}
     a & b\\ c & d
-\end{pmatrix}\cdot z= \dfrac{az+b}{cz+d}$ and is called the Möbius transformation. As these holomorphic functions are pseudo-invariant under the Möbius action, they enjoy the property of being $n\mathbb{Z}$-periodic for some $n\in \mathbb{N}$ thus allowing them to have a Fourier expansion in the analytic parameter $e^{i2\pi z}$. An important feature of these expansions is that their coefficients encode arithmetic information about elliptic curves. The theory of modular forms has been generalised to other global fields and to local fields. While some analogous properties and definitions are immediate, in certain settings the definition of holomorphy especially at cusps can be more delicate. 
+\end{pmatrix}\cdot z= \dfrac{az+b}{cz+d}$ and is called the Möbius transformation. As these holomorphic functions are pseudo-invariant under the Möbius action, they enjoy the property of being $n\mathbb{Z}$-periodic for some $n\in \mathbb{N}$, thus allowing them to have a Fourier expansion in the analytic parameter $e^{i2\pi z}$. An important feature of these expansions is that their coefficients encode arithmetic information about elliptic curves. The theory of modular forms has been generalised to other global fields and to local fields. While some analogous properties and definitions are immediate, in certain settings the definition of holomorphy, especially at cusps, can be more delicate. 
 
 
 %The theory of modular forms plays a central role in modern Number Theory and Arithmetic geometry as the high degree of symmetry of these forms provides arithmetic information necessary for the study of elliptic curve and acts as a bridge between Number theory, Geometry and Harmonic analysis. 
 
-Drinfeld modules, introduced by Vladimir \cite{drinfeld1974elliptic} in 1974 to prove the Langlands conjectures for $GL_2$ over global function fields, serve as the function field analogue to elliptic curves. On the other hand, the foundational theory of rank-$2$ Drinfeld modular forms, analogous to classical modular forms defined over the Drinfeld upper half-plane, was established by \cite{Goss1980PiAdicEisenstein} and \cite{Gekeler1986}.
-Some of this foundational work includes cusps expansions in parameter $t$, \cite{Gekeler1988}, which provide a means to determine their vanishing order at these cusps. Moreover, such expansions have been used to study the zero distribution of Eisenstein series associated with certain arithmetic subgroups, including the principal congruence subgroup \cite{GEKELER2012127}, which contribute to a deeper understanding of the geometry of these forms and related objects. Later, F. Breuer , D. Basson and R. Pink \cite{Basson2024} developed the theory of higher rank Drinfeld modular forms where they generalised the expansion at cusps on the Drinfeld period domain using $u$-expansion (called $t$-expansion in Gekeler's work) and defined holomorphy at cusps as having a non-negative vanishing order in those expansions.
+Drinfeld modules, introduced by Vladimir \cite{drinfeld1974elliptic} in 1974 to prove the Langlands conjectures for $GL_2$ over global function fields, serve as the function field analogue to elliptic curves. Subsequently, the foundational theory of rank-$2$ Drinfeld modular forms, analogous to classical modular forms defined over the Drinfeld upper half-plane, was established by \cite{Goss1980PiAdicEisenstein} and \cite{Gekeler1986}.
+Some of this foundational work includes cusps expansions in the parameter $t$ \cite{Gekeler1988}, which provide a means to determine their vanishing order at these cusps. Moreover, such expansions have been used to study the zero distribution of Eisenstein series associated with certain arithmetic subgroups, including the principal congruence subgroup \cite{GEKELER2012127}, which contribute to a deeper understanding of the geometry of these forms and related objects. Later, F. Breuer , D. Basson and R. Pink \cite{Basson2024} developed the theory of higher rank Drinfeld modular forms, where they generalised the expansion at cusps on the Drinfeld period domain using the $u$-expansion (called $t$-expansion in Gekeler's work) and defined holomorphy at cusps as having a non-negative vanishing order in those expansions.
 
 The main new results of this research project are the zero locations for certain partial Eisenstein series associated with congruence subgroups that are not covered by previous work. However, before discussing these results, we provide an introduction to the theory of Drinfeld modular forms and their expansion at cusps, while relating them to Drinfeld modules.
 
@@ -118,16 +118,16 @@ Before elaborating on what Drinfeld modular forms are and their properties, we n
     Let $\mathcal{O}_\mathfrak{p}$ be a discrete valuation ring. Then, we have
     \begin{enumerate}[label=(\roman*)]    
      \item$\mathfrak{p}$ is principal, 
-     \item if $\mathfrak{p}$ is of the form $\pi \mathcal{O}$ for some $\pi \in \mathcal{O}$ then for all $x\in F$, $x$ can be written as $x=w\pi^n$ where $w\in \mathcal{O}^*$,
+     \item if $\mathfrak{p}$ is of the form $\pi \mathcal{O}$ for some $\pi \in \mathcal{O}$, then for all $x\in F$, $x$ can be written as $x=w\pi^n$ where $w\in \mathcal{O}^*$,
     \item $\mathcal{O}_\mathfrak{p}$ is a principal ideal domain and every non-zero ideal $I$ is of the form $I=\pi^{n}\mathcal{O}_\mathfrak{p}$.
     \end{enumerate}
 \end{pro}
 
 \begin{rem}
-    For the maximal ideal $\mathfrak{p}$ of a valuation ring $\mathcal{O}_\mathfrak{p}$ we call $\pi \in \mathcal{O}_\mathfrak{p}$ a uniformizer such that $(\pi)=\mathfrak{p}$.  
+    For the maximal ideal $\mathfrak{p}$ of a valuation ring $\mathcal{O}_\mathfrak{p}$, we call $\pi \in \mathcal{O}_\mathfrak{p}$ a uniformizer such that $(\pi)=\mathfrak{p}$.  
 \end{rem}
 \begin{defn}\cite{Stichtenoth2009}
-    A discrete valuation of $F/K$ is a map $\nu_\mathfrak{p}:F\to \mathbb{Z} \cup \infty$ such that:
+    A discrete valuation of $F/K$ is a map $\nu_\mathfrak{p}:F\to \mathbb{Z} \cup \{\infty\}$ such that:
     \begin{enumerate}[label=(\roman*)]
          
     
@@ -144,14 +144,14 @@ Before elaborating on what Drinfeld modular forms are and their properties, we n
 \end{rem}
 
 \begin{defn}\label{def:projetcive_line}
-    Let $K$ be a field. The projective space $\mathbb{P}^{n}(K)$ of dimension $n$ over $K$ is defined as the quotient set $({K^{n+1}\setminus \left\{(0,\dotsc ,0)\right\}})/\sim$, where $(x_1,\dotsc ,x_{n+1})\sim (y_1,\dotsc ,y_{n+1})$ if there exists a $k\in K$ such that $(x_1,\dotsc ,x_{n+1})=k(y_1,\dotsc ,y_{n+1})$ (homogeneous coordinate). We generally write $(x_1:\dotsc :x_{n+1})$ to avoid confusion with the elements of $K^{n+1}$. The homogeneous coordinate $(x_1:\dotsb :x_{n+1})$ can be "normalised" by scaling the last coordinate as one. For $x_{n+1}\neq 0$, $(x_1:\dotsb :x_{n+1})=x_{n+1}\left(\frac{x_1}{x_{n+1}}:\dotsb :1\right)=\left(\frac{x_{1}}{x_{n+1}}:\dotsb :1\right)$, for $x_{n+1}=0$. The points $(x_1:\dotsb :x_n:0)$ are called the points at infinity. If we embed ourself in $K^{n+1}$ the points of $\mathbb{P}^{n}(K)$ are lines, and the scaling can be seen intuitively  as "projecting" the point which is a line passing through the origin, to the intersection of those lines with the hyperplane defined as $\left\{(x_1,\dotsc ,x_{n+1})\in K^{n+1}|x_{n+1}=1\right\}$.
+    Let $K$ be a field. The projective space $\mathbb{P}^{n}(K)$ of dimension $n$ over $K$ is defined as the quotient set $({K^{n+1}\setminus \left\{(0,\dotsc ,0)\right\}})/\sim$, where $(x_1,\dotsc ,x_{n+1})\sim (y_1,\dotsc ,y_{n+1})$ if there exists a $k\in K$ such that $(x_1,\dotsc ,x_{n+1})=k(y_1,\dotsc ,y_{n+1})$ (homogeneous coordinates). We generally write $(x_1:\dotsc :x_{n+1})$ to avoid confusion with the elements of $K^{n+1}$. The homogeneous coordinate $(x_1:\dotsb :x_{n+1})$ can be "normalised" by scaling the last coordinate as one. For $x_{n+1}\neq 0$, $(x_1:\dotsb :x_{n+1})=x_{n+1}\left(\frac{x_1}{x_{n+1}}:\dotsb :1\right)=\left(\frac{x_{1}}{x_{n+1}}:\dotsb :1\right)$, for $x_{n+1}=0$. The points $(x_1:\dotsb :x_n:0)$ are called the points at infinity. If we embed ourself in $K^{n+1}$ the points of $\mathbb{P}^{n}(K)$ are lines, and the scaling can be seen intuitively  as "projecting" the point which is a line passing through the origin, to the intersection of those lines with the hyperplane defined as $\left\{(x_1,\dotsc ,x_{n+1})\in K^{n+1}|x_{n+1}=1\right\}$.
 \end{defn}
 \begin{rem}
     The projective space of dimension one is called the projective line.
 \end{rem}
 \begin{rem}
     Since a place is generated by a single element, we can associate it with a polynomial or the reciprocal of a polynomial in $T$.
-    If we work in the projective space, we say that $\mathbb{F}_q(T)$ is the field of rational functions on the projective line $\mathbb{F}_q\cup\infty=\mathbb{P}^1(\mathbb{F}_q)$.
+    If we work in the projective space, we say that $\mathbb{F}_q(T)$ is the field of rational functions on the projective line $\mathbb{F}_q\cup\{\infty\}=\mathbb{P}^1(\mathbb{F}_q)$.
 \end{rem}
 
 \begin{pro}\label{pro:F_q_linear}
@@ -163,7 +163,7 @@ Before elaborating on what Drinfeld modular forms are and their properties, we n
     Now since $f$ is $\mathbb{F}_q$ linear, we get $(\lambda X)^{p^m}=\lambda^{p^m}X^{p^m}$ for $\lambda \in \mathbb{F}_q$. So $\lambda$ is a root of $P=X^{p^m}-X$. Hence, by finite-field extension theory, $\mathbb{F}_q=\mathbb{F}_{p^{n}}\subset \mathbb{F}_{p^m}$; in particular $n|m$ this $k_i$ is of the form $p^{nt}=q^t$ which proves the Proposition.
 \end{proof}
 \begin{rem}
-    The result from finite-field theory used in the proof of the above proposition is elementary. The argument of the proof uses the uniqueness of the root of a polynomial in the algebraic closure for the inclusion $\mathbb{F}_{p^{n}}\subset \mathbb{F}_{p^m}$ and the fact that s field extension is a vector space over its base field for $n\mid m$.
+    The result from finite-field theory used in the proof of the above proposition is elementary. The argument of the proof uses the uniqueness of the root of a polynomial in the algebraic closure for the inclusion $\mathbb{F}_{p^{n}}\subset \mathbb{F}_{p^m}$ and the fact that a field extension is a vector space over its base field for $n\mid m$.
     For the details, we refer the reader to  \cite{Lidl_Niederreiter_1994}.
 \end{rem}
 \begin{comment}
