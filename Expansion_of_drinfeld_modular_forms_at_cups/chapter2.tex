@@ -1,10 +1,10 @@
 \chapter{Rigid analytic geometry}
-The core arguments for the results in Chapter 4 rely on non-Archimedean analysis (Section 2.1) and on the Drinfeld upper half-plane (Section 2.3). The rest of this chapter supplies only the minimal rigid-analytic language needed to define and understand the structure of the Drinfeld upper half-plane, Drinfeld period domain and Drinfeld modular forms, and to make the later constructions coherent and to establish in Chapter 3 that the coefficients of Drinfeld modules are Drinfeld modular forms. Some proofs and precise definitions of the general theory are omitted and standard references are given instead.
+The core arguments for the results in Chapter 4 rely on non-Archimedean analysis (Section 2.1) and on the Drinfeld upper half-plane (Section 2.3). The rest of this chapter supplies only the minimal rigid-analytic language needed to define and understand the structure of the Drinfeld upper half-plane, Drinfeld period domain and Drinfeld modular forms, and to make the later constructions coherent and to establish in Chapter 3 that the coefficients of Drinfeld modules are Drinfeld modular forms. Some proofs and precise definitions of the general theory are omitted, and standard references are given instead.
 \section{Non-Archimedean analysis}
 In this section, we equip $\mathbb{F}_q(T)$ with a metric, which will later allow us to define concepts analogous to holomorphy/analyticity in $\mathbb{C}$.
 
 \begin{defn}
-    Let $K$ be a field. An ultrametric norm $|.|$ on $K$ is a norm that satisfies for all $(x,y)\in K^2 $, $|x+y|\leq \max(|x|,|y|)$, in that context, $K$ is called a non-Archimedean valued field.
+    Let $K$ be a field. An ultrametric norm $|\cdot|$ on $K$ is a norm that satisfies for all $(x,y)\in K^2 $, $|x+y|\leq \max(|x|,|y|)$, in that context, $K$ is called a non-Archimedean valued field.
 \end{defn}
 \begin{pro}
     Let $ K$ be a non-Archimedean valued field and $x,y\in K$. If $|x| \neq |y|$, then $|x+y|=\max(|x|,|y|)$.    
@@ -33,14 +33,14 @@ In this section, we equip $\mathbb{F}_q(T)$ with a metric, which will later allo
     Since $\left|\cdot\right|$ is ultrametric, we can easily deduce that we have $|S_m-S_n|\leq \max_{n\leq k\leq m}\left\{ |a_k|\right\}$. In particular $|S_m-S_n|\leq \max_{n\leq k}\left\{ |a_k|\right\}$. Since $a_n \to 0 $, that maximum exists and it is attained by an element of the sequence, which we denote by $a_{\phi(n)}$. Therefore, $|S_m-S_n|\leq |a_{\phi(n)}|$. Furthermore, since $a_{\phi(n)}\in (a_n)_n$, we have $a_{\phi(n)}\to 0$ as $n \to \infty$. It follows that $S_n$ is Cauchy, and since $F$ is complete, $S_n$ converges. Hence the series $S$ converges.
 \end{proof}
 \begin{rem}
-    Proposition \ref{pro:rigid-convergence} ensures that, to rigorously define and verify convergence of power series in a complete valued field, it is sufficient to show that the general term tend to zero.
+    Proposition \ref{pro:rigid-convergence} ensures that, to rigorously define and verify convergence of power series in a complete valued field, it is sufficient to show that the general term tends to zero.
 \end{rem}
 \begin{defn}(Newton's polygon)
 Let $K$ be a field endowed with a non-Archimedean valuation $v$ and $f\in K[X]$ such that $f=\sum_{i=0}^{n}a_iX^i$. The Newton's polygon of $f$ is defined to be the lower boundary of the convex hull of the set of points $P_i=(i,\nu_K(a_i))$, omitting the indices $i$ with $a_i=0$.
     
 \end{defn}
 \begin{thm}\label{pro:polygon}
-    With the above notation, let $\mu_1,\dotsc ,\mu_r$ be the slopes of the line segments of the Newton's polygon of $f$ arranged in increasing order and $\lambda_1,\dotsc ,\lambda_r$ be the corresponding length of line segments projected onto the $x$-axis, we then have :
+    With the above notation, let $\mu_1,\dotsc ,\mu_r$ be the slopes of the line segments of the Newton's polygon of $f$ arranged in increasing order and $\lambda_1,\dotsc ,\lambda_r$ be the corresponding length of line segments projected onto the $x$-axis. we then have :
     \begin{enumerate}[label=(\roman*)]
          
     
@@ -48,7 +48,7 @@ Let $K$ be a field endowed with a non-Archimedean valuation $v$ and $f\in K[X]$ 
 
     \item $\sum_i \lambda_i=n$,
 
-    \item if $\alpha$ is a root of $f$ then $v(\alpha)\in\left\{ -\mu_1, \dotsc ,-\mu_r \right\}$, 
+    \item if $\alpha$ is a root of $f$ then $\nu_K(\alpha)\in\left\{ -\mu_1, \dotsc ,-\mu_r \right\}$, 
 
     \item for every $i$, the number of roots whose valuation is equal to $-\mu_i$ is at most $\lambda_i$ with equality if $f$ splits into the product of linear factor over $K$.
     \end{enumerate}
@@ -86,14 +86,14 @@ In this section, we try to make the definitions as simple and intuitive as possi
     A $K$-algebra $A$ is called affinoid if there is a surjective morphism of $K$-algebras from a Tate algebra $T_n$ onto $A$, in other words, an affinoid is a quotient of a Tate algebra.
 \end{defn}
 \begin{rem}
-    Intuitively, the elements of an affinoid algebra can be seen as a prototype of "analytic/holomorphic function". We will define more precisely later what analyticity means in rigid-analyytic sense.
+    Intuitively, the elements of an affinoid algebra can be seen as a prototype of "analytic/holomorphic function". We will define more precisely later what analyticity means in rigid-analytic sense.
 \end{rem}
 \begin{defn}
-    An affinoid space $X$ is the space of maximal ideals of an affinoid algebra $A$ ($X=Sp_m(A)$).
+    An affinoid space $X$ is the space of maximal ideals of an affinoid algebra $A$ ($X=Sp(A)$).
 \end{defn}
 
 \begin{rem}
-    Viewed as a set of maximal ideals, $X$ can be endowed, as in classical algebraic geometry, with the Zariski topology, in which the "functions" are elements of $A$ (so the prototype of "analytic function") and for $(X_i-a_i,\dotsc ,X_n-a_n) \in X$, that we associate with $a=(a_1,\dotsc ,a_n)$. $f$ evaluated at $a$ ($f(a)$) is the class of $f$ ($\bar{f}$)  in the residue field $A/(a)$ and the closed subset of the topology are defined as the set of zeros of a set of analytic functions which means that they are of the form $\left\{a\in X \mid \exists f_1,\dotsc ,f_m   \,, \forall i \in \left\{1,\dotsc ,m\right\} \,,  f_i(a)=0\right\}$ . As the Zariski topology is too coarse to define analyticity and the topology induced by the ultrametric norm is too fine, we need an intermediate topology, the Grothendieck topology, which is roughly the data of admissible open and admissible covering (to be defined later). A locally ringed space endowed with such topology and its structure sheaf of regular function is called a rigid analytic space.
+    Viewed as a set of maximal ideals, $X$ can be endowed, as in classical algebraic geometry, with the Zariski topology, in which the "functions" are elements of $A$ (so the prototype of "analytic function") and for $(X_i-a_i,\dotsc ,X_n-a_n) \in X$, that we associate with $a=(a_1,\dotsc ,a_n)$. $f$ evaluated at $a$ ($f(a)$) is the class of $f$ ($\bar{f}$)  in the residue field $A/(a)$ and the closed subset of the topology are defined as the set of zeros of a set of analytic functions which means that they are of the form $\left\{a\in X \mid \exists f_1,\dotsc ,f_m   \,, \forall i \in \left\{1,\dotsc ,m\right\} \,,  f_i(a)=0\right\}$ . As the Zariski topology is too coarse to define analyticity and the topology induced by the ultrametric norm is too fine, we need an intermediate topology, the Grothendieck topology, which is roughly the data of admissible open and admissible covering (to be defined later). A locally ringed space endowed with such topology and its structure sheaf of analytic functions is called a rigid analytic space.
 \end{rem}
 \begin{comment}
 \begin{defn}
@@ -114,7 +114,7 @@ The supremum norm is defined as $\left\|f\right\|_{\sup}=\sup_{x\in X}\left|f(x)
 
 
 \begin{defn}\cite{Tian2016Rigid}
-    A subset $U \subset Sp(A)$ is called an affinoid subdomain if there exists an injective morphism of affinoid $K$-spaces $i:S_p(A_U)\to Sp(A)$ such that $i(Sp(A_U))=U$ and for every morphism of affinoid $k$-spaces $f:Y\to X$ with $f(Y) \subset U$, there exists a unique $f': Y\to X'$ such that $i \circ f'=f$. 
+    A subset $U \subset Sp(A)$ is called an affinoid subdomain if there exists an injective morphism of affinoid $K$-spaces $i:X'=Sp(A_U)\to X=Sp(A)$ such that $i(Sp(A_U))=U$ and for every morphism of affinoid $K$-spaces $f:Y\to X$ with $f(Y) \subset U$, there exists a unique $f': Y\to X'$ such that $i \circ f'=f$. 
 \end{defn}
 \begin{comment}
 \begin{defn}\cite{Tian2016Rigid}
@@ -125,7 +125,7 @@ A rational affinoid of a space $X$ is a space $U$ such that there exist $f_1,\do
 \end{rem}
 \end{comment}
 \begin{defn}\cite{Tian2016Rigid}
-    An open subset $U\subset X$ is called an admissible if there exists a covering $\cup_{i}U_i=U$ by affinoid subdomains such that for every morphism $\varphi:Y \to X$ of affinoid $K$-spaces, the covering $(\varphi^{-1}(U_i)_i)$ of $Y$ admits a refinement by finitely many affinoid subdomains . A family of admissible subset of $X$ is called admissible covering if $\cup_i U_i=U$ and for any morphism of affinoid spaces $\varphi : Y\to X $ with $\varphi(Y) \subset U$ the covering $\varphi^{-1}(U_i)$ of $Y$ admits a refinement by finitely many affinoid subdomains.
+    An open subset $U\subset X$ is called admissible if there exists a covering $\cup_{i}U_i=U$ by affinoid subdomains such that for every morphism $\varphi:Y \to X$ of affinoid $K$-spaces, the covering $(\varphi^{-1}(U_i)_i)$ of $Y$ admits a refinement by finitely many affinoid subdomains . A family of admissible subsets of $X$ is called admissible covering if $\cup_i U_i=U$ and for any morphism of affinoid spaces $\varphi : Y\to X $ with $\varphi(Y) \subset U$ the covering $\varphi^{-1}(U_i)$ of $Y$ admits a refinement by finitely many affinoid subdomains.
 \end{defn}
 %\begin{pro}\label{pro:banach_tate}
  %   \cite[(Corollary   Chapter 5)]{BoschGunzerRemmert1984} $T_n$ is a Banach algebra %satisfying the maximum modulus principle and the Gauss norm $||.||$ and the supremum norm $||.||_{\sup}$ coincide  on $T_n$
@@ -265,7 +265,7 @@ For $r=2$, $\Omega^2$ is $\Omega$.
     Let $s\in =\mathbb{P}^{r-1}(\mathbb{C}_\infty)$. $s$ is said to be a cusp if there is $\gamma\in \operatorname{GL}(r,A)$ such that $s=\gamma\cdot\infty$, equivalently, $s\in \mathbb{P}^{r-1}(K)$.
 \end{defn}
 \begin{defn}\cite{Basson2024}
-    The norm on $\Omega^r$ is defined by: $|\omega|=\max_{1\leq i\leq r}|\omega_i|$, for $\omega=(\omega_1,\dotsc ,\omega_r)^{T}\in \Omega^r$, .
+    The norm on $\Omega^r$ is defined by: $|\omega|=\max_{1\leq i\leq r}|\omega_i|$, for $\omega=(\omega_1,\dotsc ,\omega_r)^{T}\in \Omega^r$.
 \end{defn}
 \begin{defn}\cite{Basson2024}
  For $\omega \in \Omega^r$, we define \[h(\omega)=\frac{1}{|\omega|}\inf\left\{\left|l_H(\omega)\right|:H \subset \mathbb{P}^{r-1}(\mathbb{C}_\infty) \text{ a $K_\infty$-rational hyperplane}\right\}\] where $l_H$ is a unimodular linear form (i.e., $\max_i|l_i|=1$) that defines $H$.

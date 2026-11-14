@@ -3,7 +3,7 @@
 \section{Lattice}
 \begin{defn}
     An $A$-lattice $\Lambda$ of $\mathbb{C}_\infty$ is a finitely generated $A$-submodule such that the intersection $\Lambda\cap B$ is finite for any bounded open subset $B$ of $\mathbb{C}_\infty$ of finite diameter.
-    We say that $\Lambda$ is of rank $r$ if $A$ is free of rank $r$ as an $A$-module.
+    We say that $\Lambda$ is of rank $r$ if $\Lambda$ is free of rank $r$ as an $A$-module.
 \end{defn}
 \begin{exa}
     Let $z\in \Omega$. We have $\Lambda_z:= zA+A$ is an $A$-lattice of rank $2$.
@@ -269,7 +269,7 @@ We first assume that the lattice is finite.
 
 \begin{proof}
     For $\omega \in \Omega^r$, we take a $\Omega_s^r$ such that $\omega\in\Omega_s^r$. Then, for $a\in A^r\setminus \left\{0\right\}$ we have $|a \cdot \omega|\geq q^{-s}|a|$. Then $\frac{1}{(q^{-s}|a|)^k}\geq\frac{1}{|a \cdot \omega|^k}$ . Therefore, for $\omega_s\in \Omega_s^r$, we have
-    \[f(\omega_s)-f_{n}(\omega_s)=\sum_{\substack{a\in{A^r}\\ n<\log_q|a|}} \frac{1}{(a \cdot \omega_s)^{k}}.\] So,  $\frac{1}{(q^{-s}q^n)^k}\ge |f(\omega_s)-f_n(\omega_s)|$. Thus, $f$ is the uniform limit of rational functions on $\Omega_s^r$, hence, analytic on $\Omega_s^r$. By taking the union for $n\geq s$, we get the analyticity on $\Omega^r$.
+    \[f(\omega_s)-f_{n}(\omega_s)=\sum_{\substack{a\in{A^r}\\ n<\log_q|a|}} \frac{1}{(a \cdot \omega_s)^{k}}.\] So,  $\frac{1}{(q^{-s}q^n)^k}\ge |f(\omega_s)-f_n(\omega_s)|$. Thus, $f$ is the uniform limit of a sequence of rational functions on $\Omega_s^r$, hence, analytic on $\Omega_s^r$. By taking the union for $n\geq s$, we get the analyticity on $\Omega^r$.
     \begin{comment}
         
     associated with $\Omega_{c,R}^r$ is a Banach space as a quotient of a Tate algebra Proposition \ref{pro:banach_tate}, we get that the limit is also an element of the affinoid algebra hence $f$ is analytic on $\Omega^r$
@@ -442,7 +442,7 @@ $t_{\Lambda_{\omega'}}(a_1\omega_1)={t_{\Lambda_{\omega'}}(\omega_1)^{q^{i_{\max
 
 
 \begin{rem}
-As we have seen in the section above, if we have a lattice $\Lambda_\tau=\tau_rA+\dotsb+\tau_{1}A$ we can associate,to the lattice, a Drinfeld module $\Phi^{\Lambda_\tau}$. Which means that the coefficients $l_i$ of $\Phi_a^{\Lambda_\tau}(z)=az+l_1(a,\Lambda_\tau)z^q+\dotsb+l_{r}(a,\Lambda_\tau)z^{q^r}$ are functions of $(\tau_1,\dotsc ,\tau_r)$ : $f(\tau_1,\dotsc ,\tau_r)$. Furthermore, since $\operatorname{GL}(r,A)\subset \text{Aut}(\Lambda_\tau)$, the lattice $\Lambda_\tau$ is geometrically invariant so intuitively, by the action of an element $\gamma\in \operatorname{GL}(r,A)$ the function $f(\gamma \cdot  z)$ should be equal to $f(z)$ times some scaling factor that will depend on how much the shift in the permutation of coordinate happened. 
+As we have seen in the section above, if we have a lattice $\Lambda_\tau=\tau_rA+\dotsb+\tau_{1}A$ we can associate,to the lattice, a Drinfeld module $\Phi^{\Lambda_\tau}$. Which means that the coefficients $l_i$ of $\Phi_a^{\Lambda_\tau}(z)=az+l_1(a,\Lambda_\tau)z^q+\dotsb+l_{r\deg a}(a,\Lambda_\tau)z^{q^{r\deg a}}$ are functions of $(\tau_1,\dotsc ,\tau_r)$ : $f(\tau_1,\dotsc ,\tau_r)$. Furthermore, since $\operatorname{GL}(r,A)\subset \text{Aut}(\Lambda_\tau)$, the lattice $\Lambda_\tau$ is geometrically invariant so intuitively, by the action of an element $\gamma\in \operatorname{GL}(r,A)$ the function $f(\gamma \cdot  z)$ should be equal to $f(z)$ times some scaling factor that will depend on how much the shift in the permutation of coordinate happened. 
 \end{rem}
 \begin{lem}\label{lem:modular}
     For $\gamma \in \operatorname{GL}(r,A)$ the coefficients $l_{i}(a,\Lambda_\tau)$ of Drinfeld module satisfy $l_{i}(a,{\Lambda_{\gamma.\tau}})=\left( {j(\gamma,\tau)} \right)^{q^{i}-1}l_{i}(a,\Lambda_\tau)$ for all $0\leq i\leq r\deg(a)$. 

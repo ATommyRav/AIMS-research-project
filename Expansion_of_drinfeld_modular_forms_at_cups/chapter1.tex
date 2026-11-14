@@ -144,7 +144,7 @@ Before elaborating on what Drinfeld modular forms are and their properties, we n
 \end{rem}
 
 \begin{defn}\label{def:projetcive_line}
-    Let $K$ be a field. The projective space $\mathbb{P}^{n}(K)$ of dimension $n$ over $K$ is defined as the quotient set $({K^{n+1}\setminus \left\{(0,\dotsc ,0)\right\}})/\sim$, where $(x_1,\dotsc ,x_{n+1})\sim (y_1,\dotsc ,y_{n+1})$ if there exists a $k\in K$ such that $(x_1,\dotsc ,x_{n+1})=k(y_1,\dotsc ,y_{n+1})$ (homogeneous coordinates). We generally write $(x_1:\dotsc :x_{n+1})$ to avoid confusion with the elements of $K^{n+1}$. The homogeneous coordinate $(x_1:\dotsb :x_{n+1})$ can be "normalised" by scaling the last coordinate as one. For $x_{n+1}\neq 0$, $(x_1:\dotsb :x_{n+1})=x_{n+1}\left(\frac{x_1}{x_{n+1}}:\dotsb :1\right)=\left(\frac{x_{1}}{x_{n+1}}:\dotsb :1\right)$, for $x_{n+1}=0$. The points $(x_1:\dotsb :x_n:0)$ are called the points at infinity. If we embed ourself in $K^{n+1}$ the points of $\mathbb{P}^{n}(K)$ are lines, and the scaling can be seen intuitively  as "projecting" the point which is a line passing through the origin, to the intersection of those lines with the hyperplane defined as $\left\{(x_1,\dotsc ,x_{n+1})\in K^{n+1}|x_{n+1}=1\right\}$.
+    Let $K$ be a field. The projective space $\mathbb{P}^{n}(K)$ of dimension $n$ over $K$ is defined as the quotient set $({K^{n+1}\setminus \left\{(0,\dotsc ,0)\right\}})/\sim$, where $(x_1,\dotsc ,x_{n+1})\sim (y_1,\dotsc ,y_{n+1})$ if there exists a $k\in K^{\times}$ such that $(x_1,\dotsc ,x_{n+1})=k(y_1,\dotsc ,y_{n+1})$ (homogeneous coordinates). We generally write $(x_1:\dotsc :x_{n+1})$ to avoid confusion with the elements of $K^{n+1}$. The homogeneous coordinate $(x_1:\dotsb :x_{n+1})$ can be "normalised" by scaling the last coordinate as one. For $x_{n+1}\neq 0$, $(x_1:\dotsb :x_{n+1})=x_{n+1}\left(\frac{x_1}{x_{n+1}}:\dotsb :1\right)=\left(\frac{x_{1}}{x_{n+1}}:\dotsb :1\right)$, for $x_{n+1}=0$. The points $(x_1:\dotsb :x_n:0)$ are called the points at infinity. If we embed ourself in $K^{n+1}$ the points of $\mathbb{P}^{n}(K)$ are lines, and the scaling can be seen intuitively  as "projecting" the point which is a line passing through the origin, to the intersection of those lines with the hyperplane defined as $\left\{(x_1,\dotsc ,x_{n+1})\in K^{n+1}|x_{n+1}=1\right\}$.
 \end{defn}
 \begin{rem}
     The projective space of dimension one is called the projective line.
@@ -201,7 +201,7 @@ Before elaborating on what Drinfeld modular forms are and their properties, we n
 \end{comment}
 
 \begin{pro}\label{pro:formal_inverse}
-    Let $f(X)$ be formal power series over some field $\mathbb{F}$. If $f(0)=0$ and $f'(0)\neq 0 $  then there exists a formal series $g(X)\in \mathbb{F}[[X]]$ such that $g(f(X))=f(g(X))=X$ (i.e., $g$ is the inverse of $f$).
+    Let $f(X)$ be a formal power series over some field $\mathbb{F}$. If $f(0)=0$ and $f'(0)\neq 0 $  then there exists a formal series $g(X)\in \mathbb{F}[[X]]$ such that $g(f(X))=f(g(X))=X$ (i.e., $g$ is the inverse of $f$).
 \end{pro}
 \begin{proof}
 Since $f(0)=0\neq f'(0)$, we have 
@@ -209,11 +209,11 @@ $f(X)=\sum_{n\geq1} a_nX^n$ (we can assume without loss of generality that $a_1=
 Now let us construct the inverse $g(X)$ such that $f(g(X))=X$,
 \newline Set $g(X)=\sum_{n\geq1} b_nX^n$,we  will construct the $b_i$ such that :
 $$f(g(X))= g(X) + a_2g(X)^2+\dotsb +a_ng(X)^n+\dotsb =X$$  
-In the above equation, we can see that the only terms which contribute to the coefficients of  $X$(on the right-hand side of the equation) are the terms from $g(X)$ since $X^2$ divides $(g(X))^n $ for all $ n\geq2$. Hence, we can determine $b_1$, now the terms which contribute to the coefficient of $X^n$ are at most the first $n-i$ coefficients of the $(g(X))^{i}$ which only depend on $b_1,\dotsc ,b_{n-i} $.  Thus, we get $P(b_1,\dotsc ,b_n)=0\cdot X^n=0$ where $P$ is a finite degree polynomial which is also a polynomial of degree $1$ in $b_n$ (since $b_n$ appears only in the coefficient we get from $g(X)$ and not in the coefficient we get from the $g(X)^{n-j}$ with $j\neq 0$ because only the $n-j$ terms from $(g(X))^j$ can contribute to the coefficient of a power of $X^n$). It follows that we can compute $b_n$ by knowing $b_1,\dotsc ,b_{n-1}$, in other words $b_n=Q(b_1,\dotsc ,b_{n-1})$ where $Q\in K[X_1,\dotsc ,X_{n-1}]$. Consequently, we can compute all the coefficients $b_i$ recursively, which construct a series $g$ with $f(g(X))=X$. 
+In the above equation, we can see that the only terms which contribute to the coefficients of  $X$(on the right-hand side of the equation) are the terms from $g(X)$ since $X^2$ divides $(g(X))^n $ for all $ n\geq2$. Hence, we can determine $b_1$, now the terms which contribute to the coefficient of $X^n$ are at most the first $n-i$ coefficients of the $(g(X))^{i}$ which only depend on $b_1,\dotsc ,b_{n-i} $.  Thus, we get $P(b_1,\dotsc ,b_n)=0\cdot X^n=0$, where $P$ is a finite degree polynomial which is also a polynomial of degree $1$ in $b_n$ (since $b_n$ appears only in the coefficient we get from $g(X)$ and not in the coefficient we get from the $g(X)^{n-j}$ with $j\neq 0$, because only the $n-j$ terms from $(g(X))^j$ can contribute to the coefficient of a power of $X^n$). It follows that we can compute $b_n$ by knowing $b_1,\dotsc ,b_{n-1}$, in other words $b_n=Q(b_1,\dotsc ,b_{n-1})$ where $Q\in K[X_1,\dotsc ,X_{n-1}]$. Consequently, we can compute all the coefficients $b_i$ recursively, which construct a series $g$ with $f(g(X))=X$. 
 We have $f'(g(X))g'(X)=(f(g(X)))'=1$ so $g'(0)\neq 0$. Furthermore, since $b_0=0$, from the above proof, there is a $g^{-1}(X)$ such that $g(g^{-1}(X))=X$ then $g(f(X))=g(f(g(g^{-1}(X))))=g(g^{-1}(X))=X$ hence $f(g(X))=g(f(X))=X$.  
 \end{proof}
 \begin{rem}\label{rem:Fq_sum_q^i}
-     We can easily verify that $g$, the inverse of $f$ above, is $\mathbb{F}_q$-linear; hence, from Proposition \ref{pro:F_q_linear}, $g$ is also of the form $\sum_{i\geq 0}\beta_iz^{q^i}$.
+     We can easily verify that $g$, the inverse of $f$ above, is $\mathbb{F}_q$-linear; hence, from Proposition \ref{pro:F_q_linear}, $g$ is also of the form $\sum_{i\geq 0}\beta_iX^{q^i}$.
 \end{rem}
 \begin{pro}\label{pro:group}
     Let $l\in \mathbb{N}$. We have the following equalities :
@@ -237,7 +237,9 @@ so
 hence
 $$\prod_{\substack{c\in \mathbb{F}_q^*\\c\neq s}}\left( X-cY \right)=\frac{X(X-sY)\sum_{i=0}^{q-2}(s)^{i}Y^iX^{q-2-i}}{X(X-sY)}=\sum_{i=0}^{q-2}(s)^{i}Y^iX^{q-2-i}$$
 \end{proof}
-
+\begin{defn}
+    An Arithmetic subgroup of $GL(2,K)$ is a subgroup commensurable with $GL(2,A)$
+\end{defn}
 
 
 \begin{comment}
