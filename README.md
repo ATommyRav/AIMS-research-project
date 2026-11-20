@@ -13,4 +13,4 @@ Finally, some explicit expansions of these modular forms at the cusps are comput
 In the first 3 chapter, we introduce the theory of Drinfeld modular froms (Goss and Gekeler) and arbitrary rank Drinfeld modular forms (Basson, Breuer, Pink) where the base ring is 
 $\mathbb{F}_q[T]$.
 In chapter 4, we give explicit expansion at infinity of rank-2 Drinfeld Eisenstein series and give a new result on the zero location of some Eisenstein series for non-principal congruence subgroup
-taking inspiration of the method Gekeler used to locate the zero of Eisensetein series. for the principal congreunce subgroup
+taking inspiration of the method Gekeler used to locate the zero of Eisensetein series for the principal congreunce subgroup.
