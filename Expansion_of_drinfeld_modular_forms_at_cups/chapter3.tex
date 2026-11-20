@@ -8,12 +8,6 @@
 \begin{exa}
     Let $z\in \Omega$. We have $\Lambda_z:= zA+A$ is an $A$-lattice of rank $2$.
 \end{exa}
-\begin{comment}
-\begin{rem}
-    We can see that for any $r$-dimensional $A$-lattice $\operatorname{GL}(r,A)$ acts transitively on the lattice 
-\end{rem}
-\end{comment}
-
 
 \section{Drinfeld modules}
 
@@ -42,12 +36,6 @@
 \begin{defn}\cite{Gekeler1986}
     Let $\Lambda=\omega_1A+\dotsb +\omega_rA$. The exponential function $e_\Lambda$ associated with lattice $\Lambda $ is defined as $e_{\Lambda}(z)=z\prod_{\lambda\in\Lambda \setminus \left\{0\right\}}\left(1-\frac{z}{\lambda}\right)$. 
 \end{defn}
-
-%\begin{rem}
-%    from %Proposition \ref{pro:expansion}  and 
-%    \cite[Proposition 13.10 ]{Basson2024} we know that $f$ is holomorphic at infinity. 
-%\end{rem}
-
 \begin{pro}\label{pro:e_propreties}With the notation from above, we have 
 \begin{enumerate}[label=(\roman*)]
     \item  the product converges uniformly on every bounded subset of $\mathbb{C}_\infty$
@@ -71,18 +59,8 @@
     
 hence $|(\prod_{n_0<\deg\lambda\leq m}(1-\frac{z}{\lambda})-1)|\to0$ as $n_0\to \infty$ so $e^{(n)}_\Lambda(z)$ is a uniform Cauchy sequence on the centred disk of radius r and $(i)$ follows from that
     (ii). We get from Corollary \ref{cor:infinite_sum_q^i} that $e_{\Lambda}(z) = \sum_{i\geq 0}\alpha_iz^{q^i}$ and $\alpha_i=\sum_{\substack{\left\{\lambda_{j_1},\dotsc ,\lambda_j{_{q^i-1}}\right\}\subset \Lambda\setminus\left\{0\right\}\\ j_1,\dotsc ,j_{q^i-1}\text{ distinct}}} \frac{1}{\lambda_{j_1}\dotsc \lambda_{j_{q^i-1}}}$
-    . We have that $\alpha_i$ is the limit of $\alpha_i ^{(n)}=\sum_{\substack{\left\{\lambda_{j_1},\dotsc ,\lambda_j{_{q^i-1}}\right\}\subset \Lambda\setminus\left\{0\right\}\\ j_1,\dotsc ,j_{q^i-1}\text{ distinct}\\  \deg(\lambda_{j_h})\leq n \text{ $\forall h$}}} \frac{1}{\lambda_{j_1}\dotsc \lambda_{j_{q^i-1}}}$ %where$wt(u)=\max\left\{a_i|u=a_1\omega_1+\dotsb+a_r\omega_r\right\}$,
+    . We have that $\alpha_i$ is the limit of $\alpha_i ^{(n)}=\sum_{\substack{\left\{\lambda_{j_1},\dotsc ,\lambda_j{_{q^i-1}}\right\}\subset \Lambda\setminus\left\{0\right\}\\ j_1,\dotsc ,j_{q^i-1}\text{ distinct}\\  \deg(\lambda_{j_h})\leq n \text{ $\forall h$}}} \frac{1}{\lambda_{j_1}\dotsc \lambda_{j_{q^i-1}}}$
 which shows the convergence.
-
-
-
-\begin{comment}    
-    (iii)  We just have to take a $c$ such that $c<1$ and $c<|\omega_i|$and if we consider  $\Omega^r_{c,R}=\left\{w\in \Omega^r |c<|\omega_j|_i, |\omega_j|<R\right\}\subset \mathbb{C}_\infty^r$ there is a $C_1$ such that $0<C_1<|a_w|=|a_1\omega_1+\dotsb+a_r\omega_r|$ where $w$ is the parameter of the lattice $\Lambda_\omega$ and $a_w\in\Lambda_\omega$ ,such $C_1$ exists because $\Omega_{|c|,R}^r$ is compact and $w\in\Omega_{c,R}$ and if that $C_1$ didn't exists we would have a convergent sequence $a_w^{(k)}=a_1^{(k)}\omega_1^{(k)}+\dotsb+a_r^{(k)}\omega_r^{(k)}$ such that $a^{(k)}_w$ tends to zero and since the $|\omega_i|$ are bounded below by $c$ and $K_\infty$-linearly independent we have the coefficient of $a_w^{(k)}$ tends to infinity so, if we take $M^{(k)}=\max_i\left\{a_i^{(k)}\right\}$ and pose $v^{(k)}_w=\frac{a_w^{(k)}}{M^{(k)}}$ so the $|\frac{a^{(k)_i}}{M^{(k)}}|$ are bounded and in $K_\infty$ therefore by Proposition \ref{pro:bounded_subconverge} we can extract a convergent subsequence $\frac{a^{(k_l)_i}}{M^{(k_l)}}\to\frac{a'_i}{M'}\in K_\infty$ (and by compactness $w^{(k_l)}\to \omega'\in\Omega_{c,R}$)
-    so we would have $0=\frac{a^{(k_l)_1}}{M^{(k_l)}}\omega_1'+\dotsb+\frac{a^{(k_l)_r}}{M^{(k_l)}}\omega_r'$ contradiction therefore there is such $0<C_1<|a_w|$
-    
-    and
-    we also have $\alpha_i^{(m)}(w)-\alpha_i^{(n)}(w)=\sum_{\substack{u\in{\Lambda^{q^i-1}}^*\\ n<\deg(u)\leq n\\u_h\neq u_k  \text{ for $h\neq k$} \text{ for }h\neq k\\ }}\prod_{j=1}^{q^i-1} \frac{1}{u_j}$ (i.e sum of product of inverse of element of $\Lambda$ with one element having at least a degree $n+1$) so  $\frac{1}{|T^{n-1}|C_1^{q^i-2}}\ge |\alpha_i^{(m)}(w)-\alpha_i(w)^{(n)}|$ so $\alpha_i^{(n)}$ are uniformly Cauchy and since the affinoid algebra associated with $\Omega_{c,R}^r$ is a Banach space as a quotient of a Tate algebra Proposition \ref{pro:banach_tate}, we get that the limit is also an element of the affinoid algebra .taking the union of all $\Omega_{c,R}^r$ we get that the coefficients are analytic on $\Omega_c^r=\left\{w\in \Omega^r |c<|\omega_j|_i\right\}$, and since they have a bounded supremum norm which by Proposition \ref{pro:banach_tate} coincide with the gauss norm, they have a bounded Gauss norm and by Proposition  so by Proposition \ref{pro:Riemann_extension_ Theorem} they are analytic at infinity.
-\end{comment}
 
     (iii) from (ii) and since $\alpha_0=1$, by taking the formal derivative of $e_\Lambda(z)$, we have $e_\Lambda '(z)=1$ however, from the product, we have $e_\Lambda ' (z)=\prod_{\lambda\in\Lambda \setminus \left\{0\right\}}\left(1-\frac{z}{\lambda}\right)-\sum_{\beta\neq 0}\frac{1}{\beta}z\prod_{\substack{\lambda\in\Lambda\setminus \left\{0\right\}\\ \lambda \neq \beta}}\left(1-\frac{z}{\lambda}\right)$ then :
     \[ \frac{1}{e_\Lambda(z)}=\frac{e_\Lambda'(z)}{e_\Lambda(z)}=\sum_{\lambda\in\Lambda } \frac{1}{z-\lambda} \]
@@ -120,16 +98,13 @@ Let $a\in A$. Consider the following commutative diagram:
     \draw[->] (A4) -- node[right] {$\Phi_a^\Lambda$} (B4);
 \end{tikzpicture}
 \]
-Here $a$ represents the multiplication by $a$,$\begin{aligned}\Phi^\Lambda:A &\to C\left\{\tau\right\}\\ a&\mapsto \Phi_a^\Lambda\end{aligned}$  is a morphism from $A$ to the ring of twisted polynomials $C\left\{\tau\right\}$ such that $\Phi_a^\Lambda$, by the commutative diagram, satisfies $\Phi_a^\Lambda(e_\Lambda(z))=e_\Lambda(az)$. Such $\Phi^\Lambda$ are called Drinfeld modules and their rank is the rank of the associated lattice $\Lambda$ and with respect to $\Phi$. %the additive group $\mathbb{G}_a(C)=C$ is equipped with a new structure of $A$-module such that $a*z=\Phi_a^\Lambda(z)$ for all $a\in A$ and $z\in C$.
+Here $a$ represents the multiplication by $a$,$\begin{aligned}\Phi^\Lambda:A &\to C\left\{\tau\right\}\\ a&\mapsto \Phi_a^\Lambda\end{aligned}$  is a morphism from $A$ to the ring of twisted polynomials $C\left\{\tau\right\}$ such that $\Phi_a^\Lambda$, by the commutative diagram, satisfies $\Phi_a^\Lambda(e_\Lambda(z))=e_\Lambda(az)$. Such $\Phi^\Lambda$ are called Drinfeld modules and their rank is the rank of the associated lattice $\Lambda$ and with respect to $\Phi$.
 
 \end{defn}
 \begin{pro}\label{pro:module_rank_degree}
   \cite[ Theorem 4.3.1]{Goss1998}  Let $\Phi^{\Lambda}$  be a Drinfeld module of rank $r$. Then, we have $\Phi_a^{\Lambda}(z)=az+l_1(a,\Lambda)z^q+\dotsb+l_{r.deg(a)}(a,\Lambda)z^{q^{r.deg(a)}}$.
 \end{pro}
 \begin{proof}
-     \begin{comment}
-     the proof can be found in \cite[ Theorem 4.3.1]{Goss1998}
-     \end{comment}
      The following is mostly adapted from \cite{Goss1998}. By expanding the left-hand side of the equality $\Phi^{\Lambda}_a(e_{\Lambda}(z))=e_{\Lambda}(az)$, we see that $\Phi_a^{\Lambda}(z)$ is a power series with only the $q^{i}$-th coefficient being non-zero. Therefore, the same holds for $\Phi_a(z)$; otherwise there would be a non-zero $mq^i$-th coefficient in $e_{\Lambda}(az)$.
      We now have to prove that \begin{equation} \label{eq:e_equation}        
      e_\Lambda(ax)=ae_{\Lambda}(x)\prod_{0\neq\alpha\in a^{-1}\Lambda/\Lambda}\left(1-\frac{e_{\Lambda}(x)}{e_\Lambda(\alpha)}\right).
@@ -160,7 +135,6 @@ We have the following Theorem.
         e_k(\lambda_1,\dotsc ,\lambda_n)&=\sum_{j=1}^k(-1)^{j+1}\lambda_i^je_{k-j} + e_{k}(\hat\lambda_i).
     \end{align*}
     Then, we have
-    % \allowdisplaybreaks
     \begin{align*}
         ne_k(\lambda_1,\dotsc ,\lambda_n)&=\sum_{i=1}^ne_k(\lambda_1,\dotsc ,\lambda_n)\\
         &=\sum_{i=1}^n\left(\sum_{j=1}^k(-1)^{j+1}\lambda_i^je_{k-j} + e_{k}(\hat\lambda_i)\right)\\
@@ -174,29 +148,9 @@ We have the following Theorem.
      and by noticing that $(-1)^{j+1}e_{k-j}=(-1)^{k+1}a_{k-j}$ we have the first identity.
 
 To prove the second identity, we just have to use the first identity for $n+k$ roots, where the last $k$ roots are set to be zero.
-\begin{comment}
-to prove the second equlity, we just have to notice that $\lambda_i^{n}+a_{1}\lambda_i^{n-1}+\dotsb+a_{n-1}\lambda_{i}+a_n=0$
-by multiplying the equality by $\lambda_i^{k-n}$ and summing over all $\lambda_i$, we get the second identity       
-\end{comment}
  \end{proof}
 
 We can generalise $S_k$ to power series, if we first suppose $\Lambda$ is finite of dimension $m$ over $\mathbb{F}_q$ take $e_\Lambda(X-z)$ which has $\left\{z+\lambda \mid \lambda \in \Lambda\right\}$ as set of zeros, we define $\tilde{f}(X)=(e(X^{-1}-z))X^{q^m}$ ``the inverse polynomial'' (the coefficient $a_i$ permutate with $a_{m-i}$) of $f(X)=e_\Lambda(X-z)=e^{-1}_\Lambda(z) \tilde{f}(X)$. We have $$\tilde{f}(X)=X^{q^m}e(z)+X^{q^m}e(X^{-1})=e(z)X^{q^m}+\sum_{i=0}^m\alpha_iX^{q^m-q^i}=t_\Lambda^{-1}(X^{q^m}+t_\Lambda\sum_{i=0}^m\alpha_iX^{q^m-q^i}).$$ Thus $f(X)=X^{q^m}-t_\Lambda\sum_{i=0}^m\alpha_iX^{q^m-q^i}$ So  with set of zero being $\left\{(z+\lambda)^{-1} | \lambda \in \Lambda\right\}$. So, by defining $S_{k,\Lambda}=\sum_{\lambda \in \Lambda}\frac{1}{(z+\lambda)^k}$ the set of zero of $f(X)$, by newton’s identity $\displaystyle S_{k}=t_\Lambda\sum_{\substack{i\\k-q^i\geq0}}a_iS_{k-q^i}$ where $a_0=1$ and the $a_i$ are the $q^i$-th coefficients of $e_\Lambda$. Furthermore, since the the sum $S_k$ converges for, (over an infinite lattice)  we can take the limit and generalise the identity for an infinite lattice.
-
-
-
-\begin{comment}
-    
-
-\begin{pro}
-    Let $\Lambda$ be an $\mathbb{F}_q$-lattice of $C$,denote $t(z)=t_{\Lambda}(z)=\sum_{\lambda \in \Lambda}\frac{1}{z-\lambda}$, we have :
-    $t_{\Lambda}(z)=e_{\lambda}^{-1}(z)$
-\end{pro}
-
-\begin{proof}
-    
-\end{proof}
-\end{comment}
-
 \begin{rem}
     From Proposition \ref{pro:e_propreties}, we have the following equality  
     $S_{1,\Lambda}(X)=\frac{1}{e_\Lambda(X)}$ .
@@ -255,14 +209,6 @@ We first assume that the lattice is finite.
 
 
 \section{Drinfeld modular form}
-
-\begin{comment}
-    
-\begin{rem}
-    For weak Drinfeld modular form, Proposition \ref{pro:laurent} guaranties that the above statement is enough to define at infinity analogue to the classical case
-\end{rem}
-\end{comment}
-
 \begin{pro}\label{pro:Eisenstein_analytic}\cite[Proposition 13.2]{Basson2024}
     Let $f:\Omega^{r}\to \mathbb{C}_\infty$ such that $f(\omega)=E_{k,\Lambda_\omega}=\lim_{n\to\infty}f_n$ where $f_n=\sum_{\substack{a\cdot \omega\in\Lambda_{\omega}\setminus \left\{0\right\}\\\log_q |a| \leq n}}\frac{1}{(a\cdot \omega)^k}$, $\omega=(\omega_1,\dotsc ,\omega_r)$ and $\Lambda_\omega=\omega_1A+\dotsb+\omega_rA$. Then, $f$ is analytic on $\Omega^{r}$.
 \end{pro}
@@ -270,51 +216,9 @@ We first assume that the lattice is finite.
 \begin{proof}
     For $\omega \in \Omega^r$, we take a $\Omega_s^r$ such that $\omega\in\Omega_s^r$. Then, for $a\in A^r\setminus \left\{0\right\}$ we have $|a \cdot \omega|\geq q^{-s}|a|$. Then $\frac{1}{(q^{-s}|a|)^k}\geq\frac{1}{|a \cdot \omega|^k}$ . Therefore, for $\omega_s\in \Omega_s^r$, we have
     \[f(\omega_s)-f_{n}(\omega_s)=\sum_{\substack{a\in{A^r}\\ n<\log_q|a|}} \frac{1}{(a \cdot \omega_s)^{k}}.\] So,  $\frac{1}{(q^{-s}q^n)^k}\ge |f(\omega_s)-f_n(\omega_s)|$. Thus, $f$ is the uniform limit of a sequence of rational functions on $\Omega_s^r$, hence, analytic on $\Omega_s^r$. By taking the union for $n\geq s$, we get the analyticity on $\Omega^r$.
-    \begin{comment}
-        
-    associated with $\Omega_{c,R}^r$ is a Banach space as a quotient of a Tate algebra Proposition \ref{pro:banach_tate}, we get that the limit is also an element of the affinoid algebra hence $f$ is analytic on $\Omega^r$
-    \end{comment}
 \end{proof}
-\begin{comment}
-
-\begin{pro}\label{pro:alpha_i}
-    Let $\Lambda_\omega=\omega_1A+\dotsb+\omega_rA$ and  $(\alpha_i^{(n)})_n$ defined by $\alpha_i= \lim_{n\to \infty}\alpha_i^{(n)} $ and $\alpha_i ^{(n)}(\omega)=\sum_{\substack{u\in\Lambda_\omega^{q^i-1}\setminus\left\{0\right\}\\ \deg(u)\leq n\\u_h\neq u_k  \text{ for $h\neq k$}}}\prod_{j=1}^{q^i-1} \frac{1}{u_j}$ and set $\alpha_i= \lim_{n\to \infty}\alpha_i^{(n)} $ we have  $\alpha_{i}=-\sum_{h=0}^{i-1}(-1)^{q^i-q^h+1}E_{q^i-q^h,\Lambda_\omega,}\alpha_{{h}}$.
-\end{pro}
-\begin{proof}
-     if we set $e^{(n)}_i$ such that $e^{(n)}_{q^i-1}=\alpha^{(n)}_i$ and $e^{(n)}_j=0$ for $j\neq q^i-1$ ,using Newton's identity, we get $({q^i-1})\alpha_{i}^{(n)}= ({q^i-1})e_{q^i-1}^{(n)}=\sum_{k=1}^{q^i-1}(-1)^{k+1}E_{k,\Lambda_\omega,n}e_{{q^i-1}-k}^{(n)}$, where $E_{j,n}=\sum_{\lambda\in\Lambda \setminus \left\{0\right\}}\frac{1}{\lambda^j}$
-
-     hence only the $E_{k,\Lambda_\omega,n}e_{{q^i-1}-k}^{(n)}$ where $k=q^i-q^h$ do not vanish since otherwise $e_{{q^i-1}-k}^{(n)}=0$
-thus $({q^i-1})\alpha_{i}^{(n)}=\sum_{h=0}^{i-1}(-1)^{q^i-q^h+1}E_{q^i-q^h,\Lambda_\omega,n}\alpha_{{h}}^{(n)}$
-
-by taking the limit, we get $({q^i-1})\alpha_{i}=\sum_{h=0}^{i-1}(-1)^{q^i-q^h+1}E_{q^i-q^h,\Lambda_\omega,}\alpha_{{h}}$
-
-since the $E_{q^i-q^h,\Lambda}$ are know to be analytic on $\Omega^r$ and from \ref{pro:Eisenstein_analytic} and at, by induction we get that the $\alpha_i$ are analytic on $\Omega^r$.
-\end{proof}
-\begin{thm}\label{thm:li}
-    Let $\Lambda=\Lambda_\omega$ a rank $r$ $A$-lattice and $l_n(a,\Lambda)$ be the $q^n$-th coefficeint of the $\Phi^\Lambda_a$ where $\Phi^\Lambda$ is the correspondant drinfeld module, then, we have $l_n(a,\Lambda)=\alpha_na^{q^n}-\sum_{i=0}^{n-1}l_{i}(a,\Lambda)\alpha_{n-i}^{q^i}$
-\end{thm}
-\allowdisplaybreaks
-\begin{proof}    
-We have :
-\begin{align*}
-    \Phi_a^{\Lambda_\tau}(e_{\Lambda_\tau}(z))&=e_{\Lambda_\tau}(az)\\
-    \sum_{i=0}^{r\deg (a)}l_{i}(a,\Lambda)\left( e_{\Lambda_{\tau}}(z) \right)^{q^{i}}&=\sum_{j\geq0}\alpha_{j}a^{q^j}z^{q^j}\\
-    \sum_{i=0}^{r\deg (a)}l_{i}(a,\Lambda)\left( \sum_{j\geq0}\alpha_{j}z^{q^j} \right)^{q^{i}}&=\sum_{j\geq0}\alpha_{j}a^{q^j}z^{q^j}\\
-    \sum_{i=0}^{r\deg (a)}l_{i}(a,\Lambda)\left( \sum_{j\geq0}\alpha_{j}^{q^i}z^{q^{j+i}} \right)&=\sum_{j\geq0}\alpha_{j}a^{q^j}z^{q^j}\\
-    \sum_{n \geq0}\left( \sum_{\substack{i+j=n\\j\geq 0 \\ 0\leq i \leq r\deg a}}l_{i}(a,\Lambda)\alpha_{j}^{q^i}\right)z^{q^{n}} &=\sum_{n\geq0}\alpha_{n}a^{q^n}z^{q^n}\\
-\end{align*}
-therefore $\sum_{\substack{i+j=n\\j\geq 0 \\ 0\leq i \leq r\deg a}}l_{i}(a,\Lambda)\alpha_{j}^{q^i}=\alpha_na^{q^n}$ hence $\sum_{i=0}^{n}l_{i}(a,\Lambda)\alpha_{n-i}^{q^i}=\alpha_na^{q^n}$ for $n\leq r\deg a$ and since $\alpha_0=1$ we have $l_n(a,\Lambda)=\alpha_na^{q^n}-\sum_{i=0}^{n-1}l_{i}(a,\Lambda)\alpha_{n-i}^{q^i}$
-
-\end{proof}
-\begin{rem}
-from \ref{pro:alpha_i} we recursively get that the $\alpha_i$ are polynomial in $E_{k,\Lambda_\omega}$ with coefficient as unit and we saw in proof of \ref{pro:Eisenstein_analytic} for $\omega$ in some $\Omega^r_n$ $|E_{k,\Lambda_\omega}|\leq \frac{1}{q^{kn}}$ hence $|\alpha_i|\leq \frac{1}{q^n}$ similarely from \ref{thm:li} we can recursively get that $|l_i(a,\Lambda_\omega)|\leq\frac{|a^{q^i}|}{|q^n|}$ for $i\leq r \deg a$ 
-\end{rem}
-    
-\end{comment}
-
 \begin{pro}\label{pro:alpha_analytic}
     Let $\Lambda_\omega=\omega_1A+\dotsb+\omega_rA$ and  $(\alpha_i^{(n)})_n$ defined by $\alpha_i= \lim_{n\to \infty}\alpha_i^{(n)} $ (defined in Proposition \ref{pro:e_propreties})
-    %\[ \alpha_i ^{(n)}(\omega)=\sum_{\substack{u\in\Lambda_\omega^{q^i-1}\setminus\left\{0\right\}\\ \deg(u)\leq n\\u_h\neq u_k  \text{ for $h\neq k$}}}\prod_{j=1}^{q^i-1} \frac{1}{u_j}. \]
     We have that the $\alpha_i$ are analytic on  $\Omega^r$.
 \end{pro}
 \begin{proof}
@@ -322,9 +226,9 @@ from \ref{pro:alpha_i} we recursively get that the $\alpha_i$ are polynomial in 
      Hence only the $E_{k,\Lambda_\omega,n}e_{{q^i-1}-k}^{(n)}$ where $k=q^i-q^h$ do not vanish since otherwise $e_{{q^i-1}-k}^{(n)}=0$.
 Thus $({q^i-1})\alpha_{i}^{(n)}=\sum_{h=0}^{i-1}(-1)^{q^i-q^h+1}E_{q^i-q^h,\Lambda_\omega,n}\alpha_{{h}}^{(n)}$.
 By taking the limit, we get \[({q^i-1})\alpha_{i}=\sum_{h=0}^{i-1}(-1)^{q^i-q^h+1}E_{q^i-q^h,\Lambda_\omega,}\alpha_{{h}}.\]
-Since the $E_{q^i-q^h,\Lambda}$ are known to be analytic on $\Omega^r$ (Proposition \ref{pro:Eisenstein_analytic}) %and at infinity (Proposition \ref{pro:expansion})
+Since the $E_{q^i-q^h,\Lambda}$ are known to be analytic on $\Omega^r$ (Proposition \ref{pro:Eisenstein_analytic}) 
 , by induction we get that the $\alpha_i$ are 
-analytic on $\Omega^r$. %and at infinity.
+analytic on $\Omega^r$. 
 \end{proof}
 \begin{defn}\cite{Basson2024}
     Let $\Gamma$ be an arithmetic subgroup of $\operatorname{GL}(r,A)$ denote by $U(K)=\begin{pmatrix}
@@ -350,7 +254,6 @@ analytic on $\Omega^r$. %and at infinity.
     \end{rem}
 \end{pro}
 \begin{defn}\cite{Basson2024}
-    %A Holomorphic $\Gamma_U$-invariant function $f$ on $\Omega^r $ is said to be holomorphic at infinity if it admits an expansion in the parameter $t_{\Lambda_{w}}$ where $\Lambda_{w}$ is of rank $r$ and its vanishing order in $t_{\Lambda_{w}}$ is greater or equal than zero.
     Let $f:\Omega^r\to \mathbb{C}_\infty$, a $\Gamma_{U}$-invariant holomorphic function and $f_n$ be its coefficients in the $u$-expansion from Proposition \ref{pro:u-exp}. Then, the order at infinity of $f$ is \[\text{ord}_{\Gamma_U}(f):=\inf\left\{n\in \mathbb{Z}| f_n(\omega')\neq 0 \text{ for some } \omega'\in \Omega^{r-1}\right\}\in \mathbb{Z}\cup\left\{\pm \infty\right\}\]
     The function f is called holomorphic at infinity if $\text{ord}_{\Gamma_U}(f)\geq 0$.
  \end{defn}
@@ -372,39 +275,15 @@ We have $\displaystyle S_{k,\Lambda}(\omega_1)=\sum_{\lambda\in \Lambda }\frac{1
 The following proof of convergence of the expansion above is mostly adapted from \cite{Basson2024}. Consider $\Omega_n^r$ for some $n$. Let $\omega=(\omega_1,\omega')^{T}\in \Omega_n^r$.   
 From equation \eqref{eq:e_equation}, we get \[t_{\Lambda_{\omega'}}{(a_1\omega_1)}=\frac{t_{\Lambda_{\omega'}}(\omega_1)}{a_1}\prod_{0\neq\alpha\in {a_1}^{-1}\Lambda_{\omega'}/\Lambda_{\omega'}}\frac{t_{\Lambda_{\omega'}}(\omega_1)e_{\Lambda_{\omega'}}(\alpha)}{t_{\Lambda_{\omega'}}(\omega_1)e_{\Lambda_{\omega'}}(\alpha)-1}.\]
 
-We can take a representative $\alpha=\alpha_2\omega_2+\dotsb+\alpha_r\omega_r\in {a_1}^{-1}\Lambda_{\omega'}/\Lambda_{\omega'}$ such that $|\alpha_i|\leq 1$ and we have  $|\alpha|=|\alpha_2\omega_2+\dotsb+\alpha_{r}\omega_{r}|\leq\max_{2\leq i \leq r}|\alpha_i||\omega_i|\leq|\omega'|$.%\liam{What is $n$?}
+We can take a representative $\alpha=\alpha_2\omega_2+\dotsb+\alpha_r\omega_r\in {a_1}^{-1}\Lambda_{\omega'}/\Lambda_{\omega'}$ such that $|\alpha_i|\leq 1$ and we have  $|\alpha|=|\alpha_2\omega_2+\dotsb+\alpha_{r}\omega_{r}|\leq\max_{2\leq i \leq r}|\alpha_i||\omega_i|\leq|\omega'|$.
 Furthermore, since $|\omega'|\leq q^n$, by Lemma \ref{lem:|omega|_leq_q^n}, we have $|\alpha|\leq q^{n}$ but  we have for $\lambda \in A^{r-1}\setminus\{0\}$ , $\lambda_{\omega'}=\lambda \cdot \omega=\lambda_2\omega_2+\dotsb+\lambda_{r}\omega_{r} \in \Lambda_{\omega'}$, and by Proposition \ref{pro:geq_1} $|\lambda_{\omega'}| \geq |\lambda|q^{-n}$, hence $|\frac{\alpha}{\lambda_{\omega'}}|\leq\frac{q^{2n}}{|\lambda|}$ and for $|\lambda|$ large enough $\frac{q^{2n}}{|\lambda|}\leq1$. Thus  \[|e_{\Lambda_{\omega'}}(\alpha)|\leq \prod_{\substack{\lambda\in A^{r-1}\setminus\{0\}\\|\lambda| \leq q^{2n} }}\frac{q^{2n}}{|\lambda|}= C_n.\]
-So, if we take $t_{\Lambda_{\omega'}}(\omega_1)\leq (2C_n)^{-1}$, we get \[|t_{\Lambda_{\omega'}}{(a_1\omega_1)}|\leq(2C_n)^{-1}2^{-[{a_1}^{-1}\Lambda_{\omega'}:\Lambda_{\omega'}]}q^{-\log_q|a_1|}=(2C_n)^{-1}2^{-q^{(r-1)\deg {a_1}}}q^{-\log_q|a_1|}.\] Thus, we get the uniform convergence of $t_{\Lambda_{\omega}}(a_1\omega_1)$ on $B(0,(2C_n)^{-1})\times\Omega^{r-1}_n$. From Propsition \ref{pro:goss} and Proposition \ref{pro:alpha_analytic} we recursively get that the coefficients of $G_k$ are analytic. By taking the union we get that the expansion converges locally uniformly on a tubular neighbourhood of $\bigcup_{n\geq1} B(0,(2C_n)^{-1})\times\Omega^{r-1}_n$. Since $G_k(X)$ is divisible by $X$, we get that the vanishing order of $E_{k,\Lambda_\omega}$ at infinity is $\geq 0$. Hence, %and  by unicity of the expansion (Proposition \ref{pro:u-exp}),
+So, if we take $t_{\Lambda_{\omega'}}(\omega_1)\leq (2C_n)^{-1}$, we get \[|t_{\Lambda_{\omega'}}{(a_1\omega_1)}|\leq(2C_n)^{-1}2^{-[{a_1}^{-1}\Lambda_{\omega'}:\Lambda_{\omega'}]}q^{-\log_q|a_1|}=(2C_n)^{-1}2^{-q^{(r-1)\deg {a_1}}}q^{-\log_q|a_1|}.\] Thus, we get the uniform convergence of $t_{\Lambda_{\omega}}(a_1\omega_1)$ on $B(0,(2C_n)^{-1})\times\Omega^{r-1}_n$. From Propsition \ref{pro:goss} and Proposition \ref{pro:alpha_analytic} we recursively get that the coefficients of $G_k$ are analytic. By taking the union we get that the expansion converges locally uniformly on a tubular neighbourhood of $\bigcup_{n\geq1} B(0,(2C_n)^{-1})\times\Omega^{r-1}_n$. Since $G_k(X)$ is divisible by $X$, we get that the vanishing order of $E_{k,\Lambda_\omega}$ at infinity is $\geq 0$. Hence, 
 $E_{k,\Lambda_\omega}$ is analytic at infinity.
-\begin{comment}    
-From equation \eqref{eq:e_equation}, we get \[t_{\Lambda_{\omega'}}{(a_1\omega_1)}=\frac{t_{\Lambda_{\omega'}}(\omega_1)}{a}\prod_{0\neq\alpha\in a^{-1}\Lambda_{\omega'}/\Lambda_{\omega'}}\frac{t_{\Lambda_{\omega'}}(\omega_1)e_{\Lambda_{\omega'}}(\alpha)}{t_{\Lambda_{\omega'}}(\omega_1)e_{\Lambda_{\omega'}}(\alpha)-1}.\]
-
-We can take a representative $\alpha=\alpha_2\omega_2+\dotsb+\alpha_r\omega_r\in a^{-1}\Lambda_{\omega'}/\Lambda_{\omega'}$ such that $|\alpha_i|\leq 1$ and we have  $|\alpha|=|\alpha_2\omega_2+\dotsb+\alpha_{r}\omega_{r}|\leq\max_{2\leq i \leq r}|\alpha_i||\omega_i|\leq|\omega'|$. Furthermore, since $|\omega'|\leq q^n$, by Lemma \ref{lem:|omega|_leq_q^n}, we have $|\alpha|\leq q^{n}$ but  we have for $\lambda \in A^{r-1}$ , $\lambda_{\omega'}=\lambda \cdot \omega=\lambda_2\omega_2+\dotsb+\lambda_{r}\omega_{r} \in \Lambda_{\omega'}$, and by Proposition \ref{pro:geq_1} $|\lambda_{\omega'}| \geq |\lambda|q^{-n}$, hence $|\frac{\alpha}{\lambda_{\omega'}}|\leq\frac{q^{2n}}{|\lambda|}\leq1$. Thus  \[|e_{\Lambda_{\omega'}}(\alpha)|\leq \prod_{\substack{\lambda\in A^{r-1}\\|\lambda| \leq q^{2n} }}\frac{q^{2n}}{|\lambda|}= C_n,\]
-
-so if we take $t_{\Lambda_{\omega}}(\omega_1)\leq (2C_n)^{-1}$ we get the uniform convergence of $t_{\Lambda_{\omega}}(a_1\omega_1)$ on $B(0,(2C_n)^{-1})\times\Omega^{r-1}_n$. From Propsition \ref{pro:goss} and Proposition \ref{pro:alpha_analytic} we recursively get that the coefficient of $G_k$ are analytic. By taking the union we get that the expansion converges locally uniformly on a tubular of $\bigcup_{n\geq1} B(0,(2C_n)^{-1})\times\Omega^{r-1}_n$. Since $G_k(X)$ is divisible by $X$, we get that the vanshing order at infinity is positive. Hence, %and  by unicity of the expansion (Proposition \ref{pro:u-exp}),
-$E_{k,\Lambda_\omega}$ is analytic at infinity.
-\end{comment}
-\begin{comment}
-    
-from \ref{eq:e_equation}, we get $t_{\Lambda_{\omega'}(a_1\omega_1)}=\frac{t_{\Lambda_{\omega'}}(\omega_1)}{a}\prod_{0\neq\alpha\in a^{-1}\Lambda_{\omega'}/\Lambda_{w}}\frac{t_{\Lambda_{\omega'}}(\omega_1)e_{\Lambda_{\omega'}}(\alpha)}{t_{\Lambda_{\omega'}}(\omega_1)e_{\Lambda_{\omega'}}(\alpha)-1}$
-
-we have $|\alpha|=|\alpha_1\omega_1+\dotsb+\alpha_{r-1}\omega_{r-1}|\leq\max_{1\leq i \leq r-1}|\alpha_i||\omega_i|\leq|\omega'|$ since $|\alpha_i|\leq1$ and since $|\omega'|\leq q^n$ by lemmq
-\end{comment}
 \end{proof}
 \begin{rem}
-    We can generalise Eisenstein series into partial Eisenstein series that we will define for rank 2 later. %the arguments of the proof of the analyticity on $\Omega^r$ and at infinity are similar but more complicated than those given above,
+    We can generalise Eisenstein series into partial Eisenstein series that we will define for rank 2 later.
     The complete proof can be found in \cite{Basson2024}. 
-\end{rem} 
-
-\begin{comment}
-    
-For the analycity at infinity ,\newline since $t_{\Lambda_{\omega'}}(a_1\omega_1)=(\Phi_a^{\Lambda_{\omega'}}(t_{\Lambda_{\omega'}}(\omega_1)^{-1}))^{-1}$
-
-$t_{\Lambda_{\omega'}}(a_1\omega_1)={t_{\Lambda_{\omega'}}(\omega_1)^{q^{i_{\max}}}}{l_{i_{\max}}(a,\Lambda_{\omega'})}^{-1}(\sum_{i=0}^{r\deg a}\frac{l_{i}(a,\Lambda_{\omega'})t_{\Lambda_{\omega'}}(\omega_1)^{-q^i}}{{l_{i_{\max}}(a,\Lambda_{\omega'})t_{\Lambda_{\omega'}}(\omega_1)^{-q^{i_{\max}}}}})^{-1}$  where $i_{\max = }\arg\max_{0\leq i \leq r \deg a}{l_{i}(a,\Lambda_{\omega'})} $hence $G_{k,\Lambda_{\omega'}}$ is divisible by $t_{\Lambda_{\omega'}}$ we get that the vanishing order at $t_\Lambda=0$ of $\sum_{a_1\in A\setminus \left\{0\right\}}G_{k,\Lambda_{\omega'}}(t_{\Lambda_{\omega'}}(a_1\omega_1))$ is greater than zero, hence $E_{k,\Lambda_\omega}$ is analytic at infinity if and only if $E_{k,\Lambda_{\omega'}}$ is analytic at infinity, by induction, since $E_{k,\omega_rA}$ is constant as we fix $\omega_r$ in projective coordinate, we get that $E_{k,\Lambda_\omega}$ is analytic at infinity.
-
-\end{comment}    
-
-
+\end{rem}    
 \begin{defn}
     Let $f:\Omega^r\to \mathbb{C}_\infty$, a holomorphic $\Gamma_U$ invariant function and $\gamma \in \operatorname{GL}(r,A)$. We define the slash operator $|_{k,m}\gamma$ by the action $(f|_{k,m}\gamma)(\omega)=\det (\gamma)^{m}j(\gamma,\omega)^{-k}f(\gamma \cdot \omega)$. $f$ is said to be analytic at all cusps if $\text{ord}_{\gamma^{-1}\Gamma\gamma\cap U(A)}(f|_{k,m}\gamma)\geq 0$ for all $\gamma\in GL(r,A) $. 
 \end{defn}
@@ -425,22 +304,7 @@ $t_{\Lambda_{\omega'}}(a_1\omega_1)={t_{\Lambda_{\omega'}}(\omega_1)^{q^{i_{\max
     $ E_k(z)=\sum_{(0,0)\neq(a,b)\in A^2}\frac{1}{(az+b)^k} $
     is a rank $2$ modular form of weight $k$, where $k\equiv 0 \mod q-1$ and type $0$ for the full group $\operatorname{GL}(2,A)$  whose holomorphy is proved in Proposition \ref{pro:Eisenstein_analytic} and holomorphy at infinity is proved by its expansion in Proposition \ref{pro:expansion}.
 \end{exa}
-\begin{comment}
-    \begin{rem}
-    we can have Drinfeld modular form $f$ of higher rank $r$ defined similar as above : $f:\Omega^{r-1}\to C$ such that (i)$f(\gamma z)=\frac{j(\gamma,z)^k}{(\text{det }\gamma)^m}f(z)$ where $\gamma=(a_{ij})_{1\leq i,j\leq r} \in \Gamma$ and $\Gamma$ would be an arithmetic subgroup of $\operatorname{GL}(r,A)$ instead of $\operatorname{GL}(2,A)$ and $j(\gamma,z)= a_{r1}z_1+\dotsb+a_{rr}z_r$ (we can take $z_r=1$ by scaling as for projective geometry).
-\end{rem}
-\end{comment}
-
-\begin{comment}
-
-\end{comment}
-
-
 \section{Relation between Drinfeld module and Drinfeld modular form }
-
-
-
-
 \begin{rem}
 As we have seen in the section above, if we have a lattice $\Lambda_\tau=\tau_rA+\dotsb+\tau_{1}A$ we can associate,to the lattice, a Drinfeld module $\Phi^{\Lambda_\tau}$. Which means that the coefficients $l_i$ of $\Phi_a^{\Lambda_\tau}(z)=az+l_1(a,\Lambda_\tau)z^q+\dotsb+l_{r\deg a}(a,\Lambda_\tau)z^{q^{r\deg a}}$ are functions of $(\tau_1,\dotsc ,\tau_r)$ : $f(\tau_1,\dotsc ,\tau_r)$. Furthermore, since $\operatorname{GL}(r,A)\subset \text{Aut}(\Lambda_\tau)$, the lattice $\Lambda_\tau$ is geometrically invariant so intuitively, by the action of an element $\gamma\in \operatorname{GL}(r,A)$ the function $f(\gamma \cdot  z)$ should be equal to $f(z)$ times some scaling factor that will depend on how much the shift in the permutation of coordinate happened. 
 \end{rem}
@@ -460,30 +324,6 @@ Then
 $$\sum_{i=0}^{r\deg (a)}l_{i}(a,\Lambda_\tau)\left( e_{\Lambda_{\tau}}(z) \right)^{q^{i}}-l_{i}(a,{\Lambda_{\gamma.\tau}})j(\gamma,\tau)\left( \frac{e_{\Lambda_{\tau}}(z)}{j(\gamma,\tau)} \right)^{q^{i}}=0.$$
 So
 $$\sum_{i=0}^{r\deg (a)}\left(l_{i}(a,\Lambda_\tau)-l_{i}(a,{\Lambda_{\gamma.\tau}})\left( \frac{1}{j(\gamma,\tau)} \right)^{q^{i}-1}\right)\left(e_{\Lambda_{\tau}}(z)\right)^{q^i}=0.$$
-
-\begin{comment}
-    
-$e_{{\Lambda_{\gamma.\tau}}}(\frac{z}{j(\gamma,\tau)}))=\frac{z}{\,j(\gamma,\tau)}\prod_{a\in\Lambda_{\gamma.\tau}}\left(1-\frac{z}{a\,j(\gamma,\tau)}\right)=\frac{z}{\,j(\gamma,\tau)}\prod_{a\in\Lambda_{\tau}}\left(1-\frac{z}{a}\right)=j(\gamma,\tau)^{-1}e_{\Lambda_{\tau}}(z)$
-
-so we have : $\Phi_a^{\Lambda\tau}(e_{\Lambda_{\tau}}(z))=j(\gamma,\tau)\Phi_a^{\Lambda_{\gamma.\tau}} \left(j(\gamma,\tau)^{-1}e_{\Lambda_{\tau}}(z)\right)$
-
-$a\left( e_{\Lambda_{\tau}}(z) \right)+l_1(a,\Lambda_\tau)\left( e_{\Lambda_{\tau}}(z) \right)^q+\dotsb+l_{r\text{ deg}(a)}(a,\Lambda)\left( e_{\Lambda_{\tau}}(z) \right)^{q^{r\text{ deg}(a)}}$
-$=$
-
-$aj(\gamma,\tau)\left( \frac{e_{\Lambda_{\tau}}(z)}{j(\gamma,\tau)} \right)+l_1(a,{\Lambda_{\gamma.\tau}})j(\gamma,\tau)\left( \frac{e_{\Lambda_{\tau}}(z)}{j(\gamma,\tau)} \right)^q+\dotsb+l_{r\text{ deg}(a)}(a,{\Lambda_{\gamma.\tau}})j(\gamma,\tau)\left( \frac{e_{\Lambda_{\tau}}(z)}{j(\gamma,\tau)} \right)^{q^{r\text{ deg}(a)}}$,
-
-then 
-
-$\left(ae_{\Lambda_{\tau}}(z)-ae_{\Lambda_{\tau}}(z)\right)+\left(l_1(a,\Lambda_\tau)\left( e_{\Lambda_{\tau}}(z) \right)^q-l_1(a,{\Lambda_{\gamma.\tau}})j(\gamma,\tau)\left( \frac{e_{\Lambda_{\tau}}(z)}{j(\gamma,\tau)} \right)^q\right)+\dotsb $
-
-$+(l_{r\text{ deg}(a)}(a,\Lambda_\tau)\left( e_{\Lambda_{\tau}}(z) \right)^{q^{r\text{ deg}(a)}}-l_{r\text{ deg}(a)}(a,{\Lambda_{\gamma.\tau}})j(\gamma,\tau)\left( \frac{e_{\Lambda_{\tau}}(z)}{j(\gamma,\tau)} \right)^{q^{r\text{ deg}(a)}})=0$,
-
-so
-
-$(l_1(a,\Lambda_\tau)-l_1(a,{\Lambda_{\gamma.\tau}})\left( \frac{1}{j(\gamma,\tau)} \right)^{q-1})\left( e_{\Lambda_{\tau}}(z) \right)^q+\dotsb $
-
-$+(l_{r\text{ deg}(a)}(a,\Lambda_\tau)\left( e_{\Lambda_{\tau}}(z) \right)-l_{r\text{ deg}(a)}(a,{\Lambda_{\gamma.\tau}})\left( \frac{1}{j(\gamma,\tau)} \right)^{q^{r\text{ deg}(a)}-1})({e_{\Lambda_{\tau}}(z)})^{q^{r\text{ deg}(a)}}= 0$ .
-\end{comment}
  If we regard the left-hand side of the equation as a polynomial in $e_{\Lambda_{\tau}}(z)$, that polynomial  has infinitely many solutions $e_{\Lambda_{\tau}}(z_0)$ which forces the left-hand side of the equation to be the null polynomial, so we have $l_{i}(a,\Lambda_\tau)-l_{i}(a,{\Lambda_{\gamma.\tau}})\left( \frac{1}{j(\gamma,\tau)} \right)^{q^{i}-1}=0$ for all $0\leq i\leq r\deg(a)$.
 Thus $l_{i}(a,{\Lambda_{\gamma.\tau}})=\left( {j(\gamma,\tau)} \right)^{q^{i}-1}l_{i}(a,\Lambda_\tau)$ for all $0\leq i\leq r\deg(a)$. It follows that the $l_{i}(a,\Lambda_\tau)$ are modular for $\operatorname{GL}(r,A) $.    
 \end{proof}
@@ -505,84 +345,10 @@ We have
 \end{align*}}
 therefore $\sum_{\substack{i+j=n\\j\geq 0 \\ 0\leq i \leq r\deg a}}l_{i}(a,\Lambda_\tau)\alpha_{j}^{q^i}=\alpha_na^{q^n}$ hence $\sum_{i=0}^{n}l_{i}(a,\Lambda_\tau)\alpha_{n-i}^{q^i}=\alpha_na^{q^n}$ for $n\leq r\deg a$.  Furthermore, since $\alpha_0=1$, we have $l_n(a,\Lambda_\tau)=\alpha_na^{q^n}-\sum_{i=0}^{n-1}l_{i}(a,\Lambda_\tau)\alpha_{n-i}^{q^i}$.
 Hence  the analyticity in $\Omega^r$ and at cusps of $l_n(a,\Lambda_\tau)$ is induced recursively by the $l_i(a,\Lambda_\tau)$ and $\alpha_j$ for $i<n$ and $j \leq n$. Thus, the $l_n(a,\Lambda_\tau)$ are analytic on $\Omega$ and analytic at infinity. Since, by Lemma \ref{lem:modular}, they are invariant under $|_{q^n-1,0}\gamma$ for $\gamma \in GL(r,A)$, they are rank $r$ modular forms of weight $q^n-1$ and type $0$.
-\begin{comment}
-as the coefficient of the $z^{q^i}$ in $e_{\Lambda_\tau}(az)$ are holomorphic on $\Omega^r$ and at infinity in the variable $\tau$ proprostion \ref{pro:e_propreties} ,by
-
-    (because for some $c$ they are uniform limit on $\Omega_c$ of bounded sequence of sum of finite product of element of the form $\frac{1}{\lambda}$ where $\lambda\in\Lambda_\tau$, which means the coefficient of $e_{\Lambda_\tau}(az)$ are of the form $\alpha_{a,i}= \lim_{n\to \infty}\alpha_i^{(n)} $ where $\alpha_{a,i} ^{(n)}=\left(\sum_{\substack{u\in\Lambda^{q^i-1}\\ \deg(u)\leq n\\u_h\neq u_k  \text{ for $h\neq k$}}}\prod_{j=1}^{q^i-1} \frac{1}{u_j}\right)a^{q^i}$)
-
-developing the expression on the left we can see that expression $z$ only have $l_0$ as its coefficient (out of the $l_i$) hence $l_0$ is analytic on $\Omega$ and at infinity then the coefficient $z^q$ is of the form $l_1+l_0\alpha_1$ hence $l_1$ is analytic on $\Omega$ and at infinity and by doing this reasoning for the rest of the $l_i$ we get the coefficient of $z^{q^i}$ is  $l_i+\sum_{j=0}^{i-1}l_j\alpha_j'$ more precisely $\sum_{k=0}^{i}l_k\alpha_{i-k}^{q^{k}}=\alpha_i$ to get $l_n$ hence each $l_i$ is analytic on $\Omega$ and and at infinity and since they are modular for $\operatorname{GL}(r,A) $, they are modular form
-\end{comment}
 \end{proof}
-
-\begin{comment}
-    
-\begin{thm}
-    The coefficient of Drinfeld module are modular form 
-\end{thm}
-\begin{proof}
-    The result is immediate since we showed
-\end{proof}
-\end{comment}
 
 \begin{rem}
     From now on, we will focus entirely on Drinfeld modular form rank 2 and weight $k\equiv 0 \pmod{q-1}$ and particularly on weight $q^h-1$ Eisenstein series as we have seen earlier that they are very important.
 \end{rem}
-\begin{comment}
-    
-\lipsum[1]
-\[ e_\Lambda(z) = z \prod_{\lambda \in \Lambda} \left(1-\frac{z}{\lambda}\right) \]
-
-\begin{thm}[My Theorem2]
-This is my Theorem2.
-\end{thm}
-\begin{proof}
-And it has no proof2.
-\end{proof}
-
-Lorum ipsum.
-
-\section{See?}
-
-\lipsum[1]
-
-\begin{thm}[My Theorem2]
-This is my Theorem2.
-\end{thm}
-\begin{proof}
-And it has no proof2.
-\end{proof}
-
-\lipsum[1]
-
-\begin{align} % do not use eqnarray. 
-\label{2ya}
-x & = y + y\\
-\label{2yb}
-& = 2y
-\end{align}
-Equations \eqref{2ya} and \eqref{2yb} are trivial.
-
-\section{Numbering in AIMS essays}
-
-Here is a conjecture:
-
-\begin{conj}
-The washing operation has fixed points.
-\end{conj}
-
-And here is an example:
-
-\begin{exa}
-5 Rand coin.
-\end{exa}
-
-\subsection{This is a subsection}
-
-\lipsum[1]
-
-\section{This is a section}
-
-\lipsum[1]
-\end{comment}
 
 

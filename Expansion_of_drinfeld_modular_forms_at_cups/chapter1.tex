@@ -10,10 +10,7 @@ for every element $\gamma=\begin{pmatrix}
     a & b\\ c & d
 \end{pmatrix}\in \Gamma$, where the action $\gamma\cdot z$ is defined as $\begin{pmatrix}
     a & b\\ c & d
-\end{pmatrix}\cdot z= \dfrac{az+b}{cz+d}$ and is called the Möbius transformation. As these holomorphic functions are pseudo-invariant under the Möbius action, they enjoy the property of being $n\mathbb{Z}$-periodic for some $n\in \mathbb{N}$, thus allowing them to have a Fourier expansion in the analytic parameter $e^{i2\pi z}$. An important feature of these expansions is that their coefficients encode arithmetic information about elliptic curves. The theory of modular forms has been generalised to other global fields and to local fields. While some analogous properties and definitions are immediate, in certain settings the definition of holomorphy, especially at cusps, can be more delicate. 
-
-
-%The theory of modular forms plays a central role in modern Number Theory and Arithmetic geometry as the high degree of symmetry of these forms provides arithmetic information necessary for the study of elliptic curve and acts as a bridge between Number theory, Geometry and Harmonic analysis. 
+\end{pmatrix}\cdot z= \dfrac{az+b}{cz+d}$ and is called the Möbius transformation. As these holomorphic functions are pseudo-invariant under the Möbius action, they enjoy the property of being $n\mathbb{Z}$-periodic for some $n\in \mathbb{N}$, thus allowing them to have a Fourier expansion in the analytic parameter $e^{i2\pi z}$. An important feature of these expansions is that their coefficients encode arithmetic information about elliptic curves. The theory of modular forms has been generalised to other global fields and to local fields. While some analogous properties and definitions are immediate, in certain settings the definition of holomorphy, especially at cusps, can be more delicate.
 
 Drinfeld modules, introduced by Vladimir \cite{drinfeld1974elliptic} in 1974 to prove the Langlands conjectures for $GL_2$ over global function fields, serve as the function field analogue to elliptic curves. Subsequently, the foundational theory of rank-$2$ Drinfeld modular forms, analogous to classical modular forms defined over the Drinfeld upper half-plane, was established by \cite{Goss1980PiAdicEisenstein} and \cite{Gekeler1986}.
 Some of this foundational work includes cusps expansions in the parameter $t$ \cite{Gekeler1988}, which provide a means to determine their vanishing order at these cusps. Moreover, such expansions have been used to study the zero distribution of Eisenstein series associated with certain arithmetic subgroups, including the principal congruence subgroup \cite{GEKELER2012127}, which contribute to a deeper understanding of the geometry of these forms and related objects. Later, F. Breuer , D. Basson and R. Pink \cite{Basson2024} developed the theory of higher rank Drinfeld modular forms, where they generalised the expansion at cusps on the Drinfeld period domain using the $u$-expansion (called $t$-expansion in Gekeler's work) and defined holomorphy at cusps as having a non-negative vanishing order in those expansions.
@@ -25,41 +22,6 @@ The rest of Chapter 1 will provide the notation used in the thesis, followed by 
 Chapter 2 introduces Rigid analytic geometry, focusing only on necessary tools for the definition of Drinfeld modular forms.\newline
 In Chapter 3, we define Drinfeld modules and Drinfeld modular forms for $GL(r,A)$ and establish some well know resluts about them, such as the coefficients of Drinfeld modules being rank-$r$ modular forms of weight $q^h-1$ for some $h$.\newline
 Through Chapter 4, we introduce rank-$2$ partial Eisenstein series $E^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)$ for $\Gamma(\mathfrak{n})$ and then construct $S^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)=\sum_{s \in \mathbb{F}_q^*} E^{(k)}_{\left(s\frac{u_1}{N},\frac{u_2}{N}\right)}(z)$ (for $k$ of the form $q^h-1$) which will be shown to be modular forms for $\Gamma'=\left\{\gamma\in \operatorname{GL}(2,A)\middle| \gamma\equiv \begin{pmatrix}a&0\\0&d\end{pmatrix} \pmod{\mathfrak{n}} \text{ and }a,d\in \mathbb{F}_q^*\right\}$ and then give and prove a new theorem on their zero locations analogous to Gekeler's result on partial Eisenstein series of $\Gamma(\mathfrak{n})$, we then give a few other results on the zeros of $\displaystyle H^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}(z)=\sum_{\gamma \in \Gamma(\mathfrak{n}) \setminus \Gamma_0(\mathfrak{n})} \left(E^{(k)}_{\left(\frac{u_1}{N},\frac{u_2}{N}\right)}\middle|\gamma\right)(z)$ which are modular forms for $\Gamma_0(\mathfrak{n})$.
-
-
-
-\begin{comment}
-\section{Classical modular form}
-%\subsection{modular form}
-
-\begin{defn}
-    Let $\Gamma' < SL_2(\mathbb{Z})$, a modular form of weight $k$ is a holomorphic function $f : \mathbb{H} \to \mathbb{C}$, where $\mathbb{H}=\left\{z\in \mathbb{C}\mid\mathcal{I}m(z)>0\right\}$, such that $f\left( \begin{pmatrix}
-        a & b\\ c & d
-    \end{pmatrix}\cdot z  \right)= (cz +d)^kf(z)$, where $\begin{pmatrix}
-        a & b\\ c & d
-    \end{pmatrix}$ $\in \Gamma'$ and $\begin{pmatrix}
-        a & b\\ c & d
-    \end{pmatrix}\cdot z= \dfrac{az+b}{cz+d}$ 
-    that action is called the Möbius transformation and $f$ is also holomorphic at all cusps.
-\end{defn}
-\begin{rem}
-    An intuitive way to see the Möbius transformation is to  see it as the normalized action of a matrix on the projective line $\mathbb{P}^1(\mathbb{C})$ (Definition \ref{def:projetcive_line}):
-     $\begin{pmatrix}
-        a & b\\ c & d
-    \end{pmatrix}\begin{pmatrix}
-     z \\ 1   
-    \end{pmatrix}=\begin{pmatrix}
-        
-    {az+b} \\ {cz+d}\end{pmatrix}= \begin{pmatrix}
-        
-    \frac{az+b}{cz+d}\\ 1 \end{pmatrix}$. 
-\end{rem}
-
-
-\begin{exa}
-    the Eisenstein series of weight $2k $ is defined as $G_{2k}(\tau)=\sum_{(a,b)\in\mathbb{Z}^2}\frac{1}{(az +b)^{2k}}$ is a modular form $SL_2(\mathbb{Z}).$
-\end{exa}
-\end{comment}
 \section{Notation}
 \begin{itemize}
   \item $\mathbb{F}_q$ : Finite field of size $q$.
@@ -68,8 +30,6 @@ Through Chapter 4, we introduce rank-$2$ partial Eisenstein series $E^{(k)}_{\le
   \item ${[}i{]}=T^{q^i}-T$.
   \item $D_i = \displaystyle \prod_{j=1}^i[j]^{q^{i-j}}$ for $i>0$ and $D_0=1$
   \item $L_i = \displaystyle \prod_{j=1}^i[j]$ for $i>0$ and $L_0=1$
-  %\item $\sum',\prod'$: respectively sum and product without the elements that make the denominator vanish 
-  %\item $\mathbb{P}^1(K):$ projective line over $K$.
   \item $\tau:$ Frobenius morphism defined by $\tau(x)=x^q$
   \item $\Gamma{\mathfrak{(n)}}=\left\{\gamma \in \operatorname{GL}(2,A) \middle|\gamma \equiv\begin{pmatrix} 1 & 0 \\0 & 1      
   \end{pmatrix} \text{ mod } \mathfrak{n}\right\}$ for a fixed ideal $\mathfrak{n}$
@@ -166,40 +126,6 @@ Before elaborating on what Drinfeld modular forms are and their properties, we n
     The result from finite-field theory used in the proof of the above proposition is elementary. The argument of the proof uses the uniqueness of the root of a polynomial in the algebraic closure for the inclusion $\mathbb{F}_{p^{n}}\subset \mathbb{F}_{p^m}$ and the fact that a field extension is a vector space over its base field for $n\mid m$.
     For the details, we refer the reader to  \cite{Lidl_Niederreiter_1994}.
 \end{rem}
-\begin{comment}
-\begin{pro}
-    We have $\prod_{\substack{a\in A \\\deg(a)\leq n}}(a-X)=\sum_{i=0}^{n+1}\ d_iX^{q^i}$
-\end{pro}
-\begin{proof}
-    by induction,Let us pose $P_n(X)=\prod_{\deg(a)\leq n}(a-X)$, 
-    
-    we have 
-    $P_0(X)=\prod_{\deg(a)\leq 0}(a-X)=\prod_{a\in\mathbb{F}_q}(a-X)$, since the roots of this polynomial all satisfy $a^q-a=0$ they are all roots of the polynomial $X^q-X$ therefore $P_0|X^q-X$ and since they have the same degree, we have $P_0=X^q-X$
-
-    now suppose $P_{n-1}(X)=\prod_{\substack{a\in A \\\deg(a)\leq n-1}}(a-X)=\sum_{i=0}^{n-1}\ d_iX^{q^i}$,
-    
-    and since $\prod_{\substack{a\in A \\\deg(b)\leq {n-1}}}(cT^n+b-X)=P_{n-1}(X-cT^n)$,
-    
-    we have $P_n(X)=\prod_{c\in\mathbb{F}_q}P_{n-1}(X-cT^n)$ and by our induction hypothesis we have the power of $X$ in $P_{n-1}$ are of the form $q^i$ so $P_{n-1}$ is $\mathbb{F_q}$ linear so $P_{n-1}(X-cT^n)=P_{n-1}(X)-cP_{n-1}(T^{n})$ then we have
-
-    $P_n(X)=\prod_{c\in\mathbb{F}_q}(P_{n-1}(X)-cP_{n-1}(T^{n}))$
-    
-    $P_{n}=\left(P_{n-1}(X)\right)^q-P_{n-1}(X)(P_{n-1}(T^{n}))^{q-1}$
-
-    $P_{n}=P_{n-1}(X^q)-P_{n-1}(X)(P_{n-1}(T^{n}))^{q-1}$
-    
-    hence $\prod_{\deg(a)\leq n}(a-X)=P_n(X)=\sum_{i=0}^{n+1}\ d_iX^{q^i}$
-    
-\end{proof}
-\begin{cor}
-    We have $X\prod_{\substack{a\in A \\\deg(a)\leq n}}(1-\frac{X}{a})=\sum_{i=0}^n\alpha_iX^{q^i}$ for some $\alpha_i\in K$
-\end{cor}
-\begin{proof}
-    the resultat is immediate from 1.3.2
-\end{proof}
-
-\end{comment}
-
 \begin{pro}\label{pro:formal_inverse}
     Let $f(X)$ be a formal power series over some field $\mathbb{F}$. If $f(0)=0$ and $f'(0)\neq 0 $  then there exists a formal series $g(X)\in \mathbb{F}[[X]]$ such that $g(f(X))=f(g(X))=X$ (i.e., $g$ is the inverse of $f$).
 \end{pro}
@@ -226,7 +152,7 @@ We have $f'(g(X))g'(X)=(f(g(X)))'=1$ so $g'(0)\neq 0$. Furthermore, since $b_0=0
     \end{enumerate}
 \end{pro}
 \begin{proof}
-For (i), %first we can assume that $l<q-1$ since $l$ can be written as $(q-1)l'+l_0$ by euclidean division and we will get $s^{l}=s^{l_0}$ 
+For (i), 
 Suppose $q-1 \nmid l$. Then $l$ can be written as $(q-1)l'+l_0$ where $0<l_0<q-1$. Since $\mathbb{F}_q^*$ is a cyclic group, there is a generator $g\in \mathbb{F}_q^*$ such that for all $s\in \mathbb{F}_q^*$, there is an $i\in\mathbb{N}$ such that $s=g^i$ and we have $g^l=g^{(q-1)l'+l_0}=g^{l_0}\neq 1$. Hence, $\sum_{s\in \mathbb{F}_q^*}s^{l}=\sum_{i=0}^{q-2}(g^{l})^i=\frac{1-g^{l(q-1)}}{1-g^l}=\frac{1-1}{1-g^l}=0$.
 
 Now suppose $q-1\mid l$. Then $s^l=1$ for all $s\in \mathbb{F}_q^*$ and $\sum_{i=0}^{q-2}1=1+\dotsb +1=-1$ (the sum of $q-1$ copies of $1$). 
@@ -240,45 +166,4 @@ $$\prod_{\substack{c\in \mathbb{F}_q^*\\c\neq s}}\left( X-cY \right)=\frac{X(X-s
 \begin{defn}
     An Arithmetic subgroup of $GL(2,K)$ is a subgroup commensurable with $GL(2,A)$
 \end{defn}
-
-
-\begin{comment}
-
-Explain the context of your research project topic, so that the
-topic itself appears motivated, natural and important.
-
-Paragraphs are separated by blank lines in the \LaTeX\ code, 
-and the line spacing, paragraph indentation,
-and paragraph spacing are set in the preamble for you, 
-according to AIMS house style.
-
-This is a textual citation \citet{shannon44}. Furthermore  this is a parenthetical citation \citep{shannon44}. You probably want to use the latter more often.
-
-\section{Moving On}
-Let's demonstrate a figure by looking at Fig.~\ref{bandwidth}. 
-
-\begin{figure}[!h]
-% Use "\centering" in floats (figure, table), but if you need to center
-% some text (why?) use "\begin{center}\dotsc \end{center}".
-\centering 
-% Figure environments same as 0.8 * \textwidth please
-% That does not necessarily mean the actual picture size,
-% it is a guideline for the environment which could contain
-% 2 or more pictures! Be consistent and follow the guidelines
-% provided in your sources.
-\includegraphics[width=0.8\textwidth]{images/bandwidth-colour.png}
-\caption{Planning community bandwidth sharing costs. 
-  Note caption capitalization.}
-\label{bandwidth} 
-% if you move the label it breaks the reference numbering; 
-% always have it *after* the caption.
-\end{figure}
-
-Remember how to include code with {\tt verbatim} 
-and to fix the tabs in {\sf python} in a verbatim environment? 
-It may be best to have an `include' command for code, 
-not to have to re-edit it all the time.
-\verbatimtabinput{code/mycode.py}
-    
-\end{comment}
 
