@@ -1,0 +1,126 @@
+\begin{thebibliography}{14}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Basson et~al.(2024)Basson, Breuer, and Pink]{Basson2024}
+Basson, D., Breuer, F., and Pink, R.
+\newblock \emph{Drinfeld Modular Forms of Arbitrary Rank}, volume 304 of
+  \emph{Memoirs of the American Mathematical Society}.
+\newblock American Mathematical Society, Providence, RI, 2024.
+\newblock ISBN 978-1-4704-7223-8.
+\newblock \href{https://doi.org/10.1090/memo/1531}{doi:10.1090/memo/1531}.
+
+\bibitem[Bosch et~al.(1984)Bosch, G{\"u}ntzer, and
+  Remmert]{BoschGunzerRemmert1984}
+Bosch, S., G{\"u}ntzer, U., and Remmert, R.
+\newblock \emph{Non-Archimedean Analysis: A Systematic Approach to Rigid
+  Analytic Geometry}, volume 261 of \emph{Grundlehren der mathematischen
+  Wissenschaften}.
+\newblock Springer-Verlag, Berlin, Heidelberg, 1984.
+\newblock ISBN 978-3-540-12546-4.
+\newblock
+  \href{https://doi.org/10.1007/978-3-642-52229-1}{doi:10.1007/978-3-642-52229-1}.
+
+\bibitem[Cassels(1986)]{Cassels_1986}
+Cassels, J. W.~S.
+\newblock \emph{Local Fields}.
+\newblock London Mathematical Society Student Texts. Cambridge University
+  Press, 1986.
+\newblock ISBN 9781139171885.
+\newblock
+  \href{https://doi.org/10.1017/CBO9781139171885}{doi:10.1017/CBO9781139171885}.
+
+\bibitem[Drinfeld()]{drinfeld1974elliptic}
+Drinfeld, V.~G.
+\newblock Elliptic modules.
+\newblock URL
+  \url{https://web.archive.org/web/20140514081431/http://people.virginia.edu/~mah7cd/Foundations/Drinfeld%20-%20Elliptic%20Modules.pdf}.
+
+\bibitem[Gekeler(1986)]{Gekeler1986}
+Gekeler, E.-U.
+\newblock \emph{Drinfeld Modular Curves}, volume 1231 of \emph{Lecture Notes in
+  Mathematics}.
+\newblock Springer, Berlin, Heidelberg, 1986.
+\newblock ISBN 978-3-540-17201-7.
+\newblock \href{https://doi.org/10.1007/BFb0072692}{doi:10.1007/BFb0072692}.
+\newblock Softcover ISBN: 978-3-540-17201-7, eBook ISBN: 978-3-540-47386-2.
+
+\bibitem[Gekeler(1988)]{Gekeler1988}
+Gekeler, E.-U.
+\newblock On the coefficients of drinfeld modular forms.
+\newblock \emph{Inventiones Mathematicae}, 93\penalty0 (3):\penalty0 667--700,
+  1988.
+\newblock \href{https://doi.org/10.1007/BF01410204}{doi:10.1007/BF01410204}.
+
+\bibitem[Gekeler(2012)]{GEKELER2012127}
+Gekeler, E.-U.
+\newblock Zeroes of eisenstein series for principal congruence subgroups over
+  rational function fields.
+\newblock \emph{Journal of Number Theory}, 132\penalty0 (1):\penalty0 127--143,
+  2012.
+\newblock ISSN 0022-314X.
+\newblock
+  \href{https://doi.org/10.1016/j.jnt.2011.07.008}{doi:10.1016/j.jnt.2011.07.008}.
+
+\bibitem[Goss(1980)]{Goss1980PiAdicEisenstein}
+Goss, D.
+\newblock {$\pi$-adic Eisenstein series for function fields}.
+\newblock \emph{Compositio Mathematica}, 41\penalty0 (1):\penalty0 3--38, 1980.
+\newblock URL \url{https://www.numdam.org/item/CM_1980__41_1_3_0/}.
+
+\bibitem[Goss(1998)]{Goss1998}
+Goss, D.
+\newblock \emph{Basic Structures of Function Field Arithmetic}, volume~35 of
+  \emph{Ergebnisse der Mathematik und ihrer Grenzgebiete}.
+\newblock Springer, Berlin, Heidelberg, 1998.
+\newblock ISBN 978-3-540-63541-3.
+\newblock
+  \href{https://doi.org/10.1007/978-3-642-61480-4}{doi:10.1007/978-3-642-61480-4}.
+\newblock Softcover ISBN: 978-3-540-63541-3, eBook ISBN: 978-3-642-61480-4.
+
+\bibitem[Lidl and Niederreiter(1994)]{Lidl_Niederreiter_1994}
+Lidl, R. and Niederreiter, H.
+\newblock \emph{Introduction to Finite Fields and their Applications}.
+\newblock Cambridge University Press, 2 edition, 1994.
+\newblock ISBN 9781139172769.
+\newblock
+  \href{https://doi.org/10.1017/CBO9781139172769}{doi:10.1017/CBO9781139172769}.
+
+\bibitem[Neukirch(1999)]{neukirch1999ant}
+Neukirch, J.
+\newblock \emph{Algebraic Number Theory}, volume 322 of \emph{Grundlehren der
+  mathematischen Wissenschaften}.
+\newblock Springer, Berlin, Heidelberg, 1999.
+\newblock
+  \href{https://doi.org/10.1007/978-3-662-03983-0}{doi:10.1007/978-3-662-03983-0}.
+\newblock Translated from the German by Norbert Schappacher.
+
+\bibitem[Schneider and Stuhler(1991)]{Schneider1991}
+Schneider, P. and Stuhler, U.
+\newblock The cohomology of {$p$}-adic symmetric spaces.
+\newblock \emph{Inventiones Mathematicae}, 105\penalty0 (1):\penalty0 47--122,
+  1991.
+\newblock \href{https://doi.org/10.1007/BF01232257}{doi:10.1007/BF01232257}.
+
+\bibitem[Stichtenoth(2009)]{Stichtenoth2009}
+Stichtenoth, H.
+\newblock \emph{Algebraic Function Fields and Codes}, volume 254 of
+  \emph{Graduate Texts in Mathematics}.
+\newblock Springer, Berlin, Heidelberg, 2 edition, 2009.
+\newblock ISBN 978-3-540-76877-7.
+\newblock
+  \href{https://doi.org/10.1007/978-3-540-76878-4}{doi:10.1007/978-3-540-76878-4}.
+\newblock Hardcover ISBN: 978-3-540-76877-7, Softcover ISBN: 978-3-642-09556-6,
+  eBook ISBN: 978-3-540-76878-4.
+
+\bibitem[Tian(2016)]{Tian2016Rigid}
+Tian, Y.
+\newblock Introduction to rigid geometry.
+\newblock Lecture notes, University of Bonn, 2016.
+\newblock Available at
+  \url{https://math.bu.edu/people/yangzhe/Tian_RigidGeometry.pdf}.
+
+\end{thebibliography}
