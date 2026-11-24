@@ -1,4 +1,4 @@
-This repository contain my AIMS research project on Drinfeld modular fom
+This repository contain my AIMS research project on Drinfeld modular fom (Cusp-expansion-of-Drinfeld-modular-forms.pdf)
 
 # Title : Cusp expansion of Drinfeld modular forms
 
